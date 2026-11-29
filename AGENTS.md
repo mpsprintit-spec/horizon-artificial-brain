@@ -37,3 +37,16 @@ Evaluate in this exact order:
 **Analogi pengarah:** Kita tidak meminta setiap batu bata membuktikan bahwa ia sudah menjadi rumah; kita menguji apakah batu bata itu menjalankan fungsi yang dibutuhkan untuk membangun rumah.
 
 This is a reporting and acceptance standard for staged, falsifiable development, not permission to ignore failed experiments or fabricate results.
+
+
+## Permanent Horizon standards (proposed supplement)
+
+Read these repository-local standards before any Horizon research, engine implementation, training, audit or continuation:
+
+- [Standing development and education policy](docs/standards/STANDING_DEVELOPMENT_AND_EDUCATION_POLICY.md)
+- [Horizon Engine Standard — HES-1.0](docs/standards/HES-1.0.md)
+- [Horizon Training Standard — HTS-1.0](docs/standards/HTS-1.0.md)
+
+Treat engine quality, education adequacy, and learned knowledge quality as separate verdicts. Use mature mathematical design, equal-work profiling and performance optimization without degrading information or valid knowledge. Education must include demonstration, evidence-based correction of errors, varied practice, independent evaluation and prospective transfer tests; do not merely expose Horizon to datasets and test it. Learning must accumulate across lessons on the authenticated Brain lineage. The proposed supplement requires owner approval and a versioned program amendment before it changes a locked protocol. HKS is not yet formalized.
+
+Always read the current authorized program protocol and authenticated continuation registry. This policy does not authorize engine changes, stage advancement, deployment, canonical promotion or merging. Preserve the existing policy above and its local acceptance criteria.
