@@ -37,3 +37,22 @@ Evaluate in this exact order:
 **Analogi pengarah:** Kita tidak meminta setiap batu bata membuktikan bahwa ia sudah menjadi rumah; kita menguji apakah batu bata itu menjalankan fungsi yang dibutuhkan untuk membangun rumah.
 
 This is a reporting and acceptance standard for staged, falsifiable development, not permission to ignore failed experiments or fabricate results.
+
+
+## Permanent Horizon standards (proposed supplement)
+
+Read these repository-local standards before any Horizon research, engine implementation, training, audit or continuation:
+
+- [Standing development and education policy](docs/standards/STANDING_DEVELOPMENT_AND_EDUCATION_POLICY.md)
+- [Horizon Engine Standard — HES-1.0](docs/standards/HES-1.0.md)
+- [Horizon Training Standard — HTS-1.0](docs/standards/HTS-1.0.md)
+
+Treat engine quality, education adequacy, and learned knowledge quality as separate verdicts. Use mature mathematical design, equal-work profiling and performance optimization without degrading information or valid knowledge. Education must include demonstration, evidence-based correction of errors, varied practice, independent evaluation and prospective transfer tests; do not merely expose Horizon to datasets and test it. Learning must accumulate across lessons on the authenticated Brain lineage. The proposed supplement requires owner approval and a versioned program amendment before it changes a locked protocol. HKS is not yet formalized.
+
+Always read the current authorized program protocol and authenticated continuation registry. This policy does not authorize engine changes, stage advancement, deployment, canonical promotion or merging. Preserve the existing policy above and its local acceptance criteria.
+
+## Mandatory neural authority and knowledge responsibility
+
+Engine provides universal mathematical laws, native learning operations, numerical calculations, structural dependency traversal and integrity safeguards. The neural network must learn cognitive knowledge and context-dependent decisions: what knowledge may be wrong, why, which evidence is credible or missing, what correction is justified, and when learning or maturation is needed. Do not encode these learned responsibilities as fixed task-specific decisions, hypotheses, truth labels, maturity scores or an external controller. Teacher demonstrations and verified corrections are legitimate HTS instruction, not proof of autonomous neural understanding. Contradictions do not automatically establish error. Preserve evidence, context, uncertainty and provenance; never silently replace historical evidence or valid knowledge.
+
+Perform the Neural Authority & Knowledge Responsibility Audit specified in [standing policy section 1.1](docs/standards/STANDING_DEVELOPMENT_AND_EDUCATION_POLICY.md#11-neural-authority-and-knowledge-responsibility-mandatory-design-and-audit-rule) for every relevant change. Identify decision origin, native reachability, causal evidence, feedback, and remaining authority gaps in existing engineering reports. Preserve engine admission, mathematical contracts, resource limits and transaction integrity. Do not claim learned choice from forced execution. Keep reception and mature-knowledge use responsive while allowing useful additional computation for maturation. These rules do not authorize research-stage advancement, engine promotion, or merging.
