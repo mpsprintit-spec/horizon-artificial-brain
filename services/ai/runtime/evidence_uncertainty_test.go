@@ -81,7 +81,20 @@ func TestEvidenceUncertaintySingleRepeatedBalancedAndThought(t *testing.T) {
 			}
 		}
 		got := uncertaintyProbe(t, r, at.Add(time.Second))
-		confidences = append(confidences, got.Answer.Confidence)
+		a := got.Answer.PredictionAssessment
+		if len(a.Alternatives) != 1 || !slices.Equal(a.Alternatives[0].NodeIDs, []knowledge.NodeID{r.brain.Registry.Get("b").ID}) {
+			t.Fatal(a)
+		}
+		confidences = append(confidences, a.Alternatives[0].Probability)
+		if count == 1 {
+			if a.Scope != "learned-next-population" || len(a.NodeIDs) != 0 || len(got.Answer.NodeIDs) != 0 || got.Answer.Confidence != 0 || a.Alternatives[0].Probability > knowledge.PopulationContinuationConfidence {
+				t.Fatal("weak observation released", a)
+			}
+			continue
+		}
+		if got.Answer.Confidence != a.Alternatives[0].Probability {
+			t.Fatal("strong selection mismatch")
+		}
 		if got.Answer.PredictionAssessment.Scope != "learned-next-population" || !slices.Equal(got.Answer.PredictionAssessment.NodeIDs, []knowledge.NodeID{r.brain.Registry.Get("b").ID}) {
 			t.Fatal("confidence scope or selected neural forecast missing")
 		}
@@ -115,7 +128,10 @@ func TestEvidenceUncertaintySingleRepeatedBalancedAndThought(t *testing.T) {
 			t.Fatal("thought manufactured outcome evidence or certainty")
 		}
 	}
-	got.Answer.PredictionAssessment.NodeIDs[0] = 999999
+	if len(want.Alternatives) != 2 || (len(want.NodeIDs) > 0) != (max(want.Alternatives[0].Probability, want.Alternatives[1].Probability) > knowledge.PopulationContinuationConfidence) {
+		t.Fatal(want)
+	}
+	got.Answer.PredictionAssessment.Alternatives[0].NodeIDs[0] = 999999
 	if reflect.DeepEqual(got.Answer.PredictionAssessment, r.activation.PredictionAssessment(at, knowledge.CurrentDynamics)) {
 		t.Fatal("answer forecast aliases live continuation")
 	}

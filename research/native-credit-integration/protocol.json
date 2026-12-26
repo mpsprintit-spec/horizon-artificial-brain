@@ -1,0 +1,32 @@
+{
+  "parent": "8d83d458a51763747ec224ab62f3ad464602b445",
+  "stages": [0, 1, 5, 10, 25, 50, 100],
+  "development_cases": 24,
+  "held_cases": 64,
+  "boundary_cases": 16,
+  "missing_cases": 8,
+  "cost_per_forecast": 0.04,
+  "utility_precision": 0.065,
+  "min_binding_precision": 0.95,
+  "min_binding_recall": 0.95,
+  "min_held_accuracy": 0.8,
+  "min_integration_gain": 0.1,
+  "min_ablated_drop": 0.1,
+  "near_band": [0.045, 0.16],
+  "far_band": [0.46, 0.65],
+  "boundary_band": [0.24, 0.33],
+  "primary_tie_tolerance": 0.000001,
+  "generator_seed": 620261216,
+  "selection": "one CognitiveProcess, L1 affordances and bindings, V6 learned net utility in E/G",
+  "comparison": {
+    "A": "no outcome fitting; established L1 selection",
+    "B": "native V6 fitting with magnitude removed from recorded inputs; established L1 selection",
+    "C": "native V6 fitting with full consumed input and ordered physical observations, without validating the pairing; established L1 selection",
+    "D": "same native V6 fitting and inputs as C, through validated receipts; established L1 selection",
+    "E": "same learned parameters as D, with native use of validated forecasts in selection",
+    "F": "same end checkpoint and evaluation as E, with use of estimates ablated",
+    "G": "value fitting with wrong physical outcomes from other episodes; same native selection path as E"
+  },
+  "stop_rule": "all seven measurements, no further attempts after two diagnostics on the same blocker; held panels opened only after final stage",
+  "associations": "common neutral calibration enumerates every available operation equally; one runtime-selected physical choice per educational episode shared across treatments"
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "contrast-development-000",
+    "group": "development",
+    "heat": [
+      -0.5143,
+      -0.4035
+    ],
+    "fluid": {
+      "id": "contrast-development-000-flow",
+      "start": [
+        -0.4249,
+        -0.1445
+      ],
+      "stroke": 0.1376,
+      "dwell": -0.5262,
+      "meter": -0.611,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-001",
+    "group": "development",
+    "heat": [
+      0.4192,
+      0.4903
+    ],
+    "fluid": {
+      "id": "contrast-development-001-flow",
+      "start": [
+        0.509,
+        0.3192
+      ],
+      "stroke": 0.2572,
+      "dwell": 0.353,
+      "meter": 0.583,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-002",
+    "group": "development",
+    "heat": [
+      0.4542,
+      0.5216
+    ],
+    "fluid": {
+      "id": "contrast-development-002-flow",
+      "start": [
+        -0.2491,
+        0.0645
+      ],
+      "stroke": 0.1967,
+      "dwell": -0.1675,
+      "meter": -0.84,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-003",
+    "group": "development",
+    "heat": [
+      -0.3261,
+      -0.416
+    ],
+    "fluid": {
+      "id": "contrast-development-003-flow",
+      "start": [
+        0.3757,
+        -0.0886
+      ],
+      "stroke": -0.4601,
+      "dwell": 0.3974,
+      "meter": 0.369,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-004",
+    "group": "development",
+    "heat": [
+      -0.4863,
+      -0.4082
+    ],
+    "fluid": {
+      "id": "contrast-development-004-flow",
+      "start": [
+        -0.4704,
+        -0.3953
+      ],
+      "stroke": 0.2314,
+      "dwell": 0.2305,
+      "meter": 0.634,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-005",
+    "group": "development",
+    "heat": [
+      0.4172,
+      0.632
+    ],
+    "fluid": {
+      "id": "contrast-development-005-flow",
+      "start": [
+        0.174,
+        0.297
+      ],
+      "stroke": 0.2424,
+      "dwell": -0.6555,
+      "meter": 0.701,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-006",
+    "group": "development",
+    "heat": [
+      0.2917,
+      0.1211
+    ],
+    "fluid": {
+      "id": "contrast-development-006-flow",
+      "start": [
+        -0.2054,
+        0.1478
+      ],
+      "stroke": 0.6133,
+      "dwell": 0.0233,
+      "meter": -0.653,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-007",
+    "group": "development",
+    "heat": [
+      -0.3139,
+      -0.3797
+    ],
+    "fluid": {
+      "id": "contrast-development-007-flow",
+      "start": [
+        0.5168,
+        0.0993
+      ],
+      "stroke": -0.1958,
+      "dwell": -0.4619,
+      "meter": 0.091,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-008",
+    "group": "development",
+    "heat": [
+      -0.3977,
+      -0.5022
+    ],
+    "fluid": {
+      "id": "contrast-development-008-flow",
+      "start": [
+        -0.3384,
+        0.184
+      ],
+      "stroke": 0.3676,
+      "dwell": 0.5923,
+      "meter": -0.384,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-009",
+    "group": "development",
+    "heat": [
+      0.2062,
+      0.186
+    ],
+    "fluid": {
+      "id": "contrast-development-009-flow",
+      "start": [
+        0.5147,
+        0.2801
+      ],
+      "stroke": 0.3463,
+      "dwell": 0.0533,
+      "meter": 0.311,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-010",
+    "group": "development",
+    "heat": [
+      0.3486,
+      0.2719
+    ],
+    "fluid": {
+      "id": "contrast-development-010-flow",
+      "start": [
+        -0.1331,
+        -0.4036
+      ],
+      "stroke": 0.1579,
+      "dwell": -0.3879,
+      "meter": 0.463,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-011",
+    "group": "development",
+    "heat": [
+      -0.3684,
+      -0.2221
+    ],
+    "fluid": {
+      "id": "contrast-development-011-flow",
+      "start": [
+        0.2469,
+        0.3995
+      ],
+      "stroke": 0.6124,
+      "dwell": 0.0765,
+      "meter": -0.074,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-012",
+    "group": "development",
+    "heat": [
+      -0.1353,
+      -0.3348
+    ],
+    "fluid": {
+      "id": "contrast-development-012-flow",
+      "start": [
+        -0.1261,
+        0.2502
+      ],
+      "stroke": 0.3188,
+      "dwell": -0.2056,
+      "meter": 0.619,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-013",
+    "group": "development",
+    "heat": [
+      0.3271,
+      0.5171
+    ],
+    "fluid": {
+      "id": "contrast-development-013-flow",
+      "start": [
+        0.4607,
+        -0.1229
+      ],
+      "stroke": 0.6714,
+      "dwell": -0.4287,
+      "meter": -0.777,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-014",
+    "group": "development",
+    "heat": [
+      0.3983,
+      0.2498
+    ],
+    "fluid": {
+      "id": "contrast-development-014-flow",
+      "start": [
+        -0.3162,
+        0.5006
+      ],
+      "stroke": -0.0639,
+      "dwell": -0.1418,
+      "meter": -0.623,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-015",
+    "group": "development",
+    "heat": [
+      -0.3503,
+      -0.4621
+    ],
+    "fluid": {
+      "id": "contrast-development-015-flow",
+      "start": [
+        0.4491,
+        -0.1458
+      ],
+      "stroke": 0.1077,
+      "dwell": -0.4656,
+      "meter": 0.712,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-016",
+    "group": "development",
+    "heat": [
+      -0.3407,
+      -0.3826
+    ],
+    "fluid": {
+      "id": "contrast-development-016-flow",
+      "start": [
+        -0.2497,
+        0.2828
+      ],
+      "stroke": -0.6611,
+      "dwell": -0.6099,
+      "meter": 0.585,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-017",
+    "group": "development",
+    "heat": [
+      0.2919,
+      0.2048
+    ],
+    "fluid": {
+      "id": "contrast-development-017-flow",
+      "start": [
+        0.1613,
+        -0.1108
+      ],
+      "stroke": 0.2923,
+      "dwell": -0.2191,
+      "meter": 0.298,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-018",
+    "group": "development",
+    "heat": [
+      0.4515,
+      0.3281
+    ],
+    "fluid": {
+      "id": "contrast-development-018-flow",
+      "start": [
+        -0.2372,
+        0.3919
+      ],
+      "stroke": 0.2774,
+      "dwell": 0.4815,
+      "meter": 0.513,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-019",
+    "group": "development",
+    "heat": [
+      -0.4179,
+      -0.2836
+    ],
+    "fluid": {
+      "id": "contrast-development-019-flow",
+      "start": [
+        0.4299,
+        -0.066
+      ],
+      "stroke": -0.1798,
+      "dwell": 0.0657,
+      "meter": 0.491,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-020",
+    "group": "development",
+    "heat": [
+      -0.1935,
+      -0.2186
+    ],
+    "fluid": {
+      "id": "contrast-development-020-flow",
+      "start": [
+        -0.4581,
+        0.1676
+      ],
+      "stroke": 0.2936,
+      "dwell": -0.1944,
+      "meter": -0.234,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-021",
+    "group": "development",
+    "heat": [
+      0.3784,
+      0.5328
+    ],
+    "fluid": {
+      "id": "contrast-development-021-flow",
+      "start": [
+        0.3202,
+        0.1119
+      ],
+      "stroke": 0.2877,
+      "dwell": -0.4605,
+      "meter": -0.161,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-022",
+    "group": "development",
+    "heat": [
+      0.4097,
+      0.293
+    ],
+    "fluid": {
+      "id": "contrast-development-022-flow",
+      "start": [
+        -0.266,
+        0.2083
+      ],
+      "stroke": -0.0029,
+      "dwell": 0.5316,
+      "meter": 0.511,
+      "group": "development",
+      "role": ""
+    }
+  },
+  {
+    "id": "contrast-development-023",
+    "group": "development",
+    "heat": [
+      -0.2847,
+      -0.4138
+    ],
+    "fluid": {
+      "id": "contrast-development-023-flow",
+      "start": [
+        0.2967,
+        -0.4033
+      ],
+      "stroke": -0.1723,
+      "dwell": -0.5097,
+      "meter": -0.818,
+      "group": "development",
+      "role": ""
+    }
+  }
+]

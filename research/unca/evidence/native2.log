@@ -1,0 +1,10 @@
+=== RUN   TestReconstructedSensorOnly
+    unca_reconstruction_test.go:94: sensor-only matched=9 changed=9 bothReleased=5 changedAfterAblation=0
+--- PASS: TestReconstructedSensorOnly (20.03s)
+=== RUN   TestReconstructedSynapticFlow
+    unca_reconstruction_test.go:133: arm=0 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:133: arm=1 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:168: downstream activation factual/ablated=[0.7993499255466745 0.6115287955525677] swapped/ablated=[0.6115287955525677 0.6115287955525677]
+--- PASS: TestReconstructedSynapticFlow (16.44s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	36.501s

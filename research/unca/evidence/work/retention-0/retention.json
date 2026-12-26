@@ -1,0 +1,1466 @@
+{
+  "new_ad": {
+    "A": [
+      1.1308422383052483,
+      1.131637035277961,
+      1.1308422383052483,
+      1.131637035277961,
+      1.1308422383052483,
+      1.131637035277961,
+      1.1308422383052483,
+      1.131637035277961
+    ],
+    "B": [
+      1.05905640417338,
+      1.0590564029556557,
+      1.05905640417338,
+      1.0590564029556557,
+      1.154115733284214,
+      1.154115732092921,
+      1.154115733284214,
+      1.154115732092921
+    ],
+    "C": {
+      "OptimalProbability": 0.9500000000000001,
+      "Accuracy": 1,
+      "AdvantageError": 0.30912189770994575,
+      "Probes": [
+        {
+          "Amplitude": 0.4,
+          "Condition": 0,
+          "Values": [
+            0.26598405098885813,
+            -0.19728125088952084
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.3448427322244055,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.4,
+          "Condition": 1,
+          "Values": [
+            0.0007390621094314747,
+            0.07487063305385462
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.4
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        },
+        {
+          "Amplitude": 0.6,
+          "Condition": 0,
+          "Values": [
+            0.3930467683512507,
+            -0.2900005392936101
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.542264098336608,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.6,
+          "Condition": 1,
+          "Values": [
+            -0.03439541872342307,
+            0.15309066287621026
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.6
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        },
+        {
+          "Amplitude": 0.8,
+          "Condition": 0,
+          "Values": [
+            0.5486208581662085,
+            -0.39810781681547275
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.7396854644488109,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.8,
+          "Condition": 1,
+          "Values": [
+            -0.060734996274068434,
+            0.23916495441729738
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.8
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        }
+      ]
+    },
+    "D": [
+      1.1308422383052483,
+      0.9806202783016504,
+      1.131637035277961,
+      0.9806202772019558,
+      1.1308422383052483,
+      0.9806202783016504,
+      1.131637035277961,
+      0.9806202772019558
+    ]
+  },
+  "new_e1": {
+    "Accuracy": 0.9722222222222222,
+    "OptimalProbability": 0.9249999999999997,
+    "Regret": 0.009578964784011263,
+    "NuisanceSensitivity": 0.15416712413549366,
+    "MaxNuisanceConsequence": 0,
+    "Probes": [
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.27675807918926626,
+          -0.20339234978867143
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.3139006838314988,
+          -0.1874658890085707
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.3415176754186915,
+          -0.10694605802574465
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.2385225443799454,
+          -0.16700728041191593
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.15066377614981785,
+          -0.026275744204667634
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.09798462104852722,
+          0.14587283887750663
+        ],
+        "Returns": [
+          0.3448427322244055,
+          0
+        ],
+        "Action": 1,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.011513090309839593,
+          0.06875953415470407
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.048655694952072163,
+          0.08468599493480493
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.07627268653926492,
+          0.165205825917631
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.02672244449948121,
+          0.10514460353145955
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.11458121272960875,
+          0.24587613973870792
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.16726036783089943,
+          0.4180247228208821
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4038207965516588,
+          -0.2961116381927607
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4409634011938915,
+          -0.2801851774126598
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4685803927810841,
+          -0.19966534642983397
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.365585261742338,
+          -0.25972656881600514
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.27772649351221046,
+          -0.11899503260875684
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.22504733841091976,
+          0.053153550473417396
+        ],
+        "Returns": [
+          0.542264098336608,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.023621390523014995,
+          0.1469795639770597
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.0135212141192176,
+          0.16290602475716054
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.04113820570641039,
+          0.24342585573998643
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.06185692533233578,
+          0.1833646333538152
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.14971569356246342,
+          0.3240961695610635
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.20239484866375412,
+          0.49624475264323775
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.5593948863666166,
+          -0.4042189157146233
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.5965374910088493,
+          -0.38829245493452247
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.6241544825960417,
+          -0.30777262395169647
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.5211593515572959,
+          -0.3678338463378678
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.43330058332716825,
+          -0.22710231013061954
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.38062142822587763,
+          -0.054953727048445145
+        ],
+        "Returns": [
+          0.7396854644488109,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.04996096807366027,
+          0.23305385551814684
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.012818363431427612,
+          0.24898031629824757
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.014798628155765187,
+          0.32950014728107374
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.08819650288298117,
+          0.26943892489490234
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.17605527111310867,
+          0.41017046110215066
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.22873442621439943,
+          0.582319044184325
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      }
+    ]
+  },
+  "old_ad": {
+    "A": [
+      1.3778151067022373,
+      1.3781370593959745,
+      1.3778151067022373,
+      1.3781370593959745,
+      1.3778151067022373,
+      1.3781370593959745,
+      1.3778151067022373,
+      1.3781370593959745
+    ],
+    "B": [
+      1.3553635008619254,
+      1.3553635004592623,
+      1.3553635008619254,
+      1.3553635004592623,
+      1.3910065305291757,
+      1.3910065302217771,
+      1.3910065305291757,
+      1.3910065302217771
+    ],
+    "C": {
+      "OptimalProbability": 0.9500000000000001,
+      "Accuracy": 1,
+      "AdvantageError": 0.31081610981730395,
+      "Probes": [
+        {
+          "Amplitude": 0.4,
+          "Condition": 0,
+          "Values": [
+            0.26598405098885813,
+            -0.19728125088952084
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.6694555466441667,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.4,
+          "Condition": 1,
+          "Values": [
+            0.0007390621094314747,
+            0.07487063305385462
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.4
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        },
+        {
+          "Amplitude": 0.6,
+          "Condition": 0,
+          "Values": [
+            0.3930467683512507,
+            -0.2900005392936101
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.95,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.6,
+          "Condition": 1,
+          "Values": [
+            -0.03439541872342307,
+            0.15309066287621026
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.6
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        },
+        {
+          "Amplitude": 0.8,
+          "Condition": 0,
+          "Values": [
+            0.5486208581662085,
+            -0.39810781681547275
+          ],
+          "Probabilities": [
+            0.9500000000000001,
+            0.05
+          ],
+          "FactualReturns": [
+            0.95,
+            0
+          ],
+          "Greedy": 0,
+          "Optimal": 0
+        },
+        {
+          "Amplitude": 0.8,
+          "Condition": 1,
+          "Values": [
+            -0.060734996274068434,
+            0.23916495441729738
+          ],
+          "Probabilities": [
+            0.05,
+            0.9500000000000001
+          ],
+          "FactualReturns": [
+            -0.05,
+            0.8
+          ],
+          "Greedy": 1,
+          "Optimal": 1
+        }
+      ]
+    },
+    "D": [
+      1.3778151067022373,
+      1.3049679880931049,
+      1.3781370593959745,
+      1.3049679874385833,
+      1.3778151067022373,
+      1.3049679880931049,
+      1.3781370593959745,
+      1.3049679874385833
+    ]
+  },
+  "old_e1": {
+    "Accuracy": 0.9722222222222222,
+    "OptimalProbability": 0.9249999999999997,
+    "Regret": 0.018595987406782408,
+    "NuisanceSensitivity": 0.15416712413549355,
+    "MaxNuisanceConsequence": 0,
+    "Probes": [
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.27675807918926626,
+          -0.20339234978867143
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.31390068383149894,
+          -0.1874658890085708
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.3415176754186917,
+          -0.10694605802574488
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.2385225443799454,
+          -0.16700728041191593
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.15066377614981785,
+          -0.026275744204667634
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.09798462104852722,
+          0.14587283887750663
+        ],
+        "Returns": [
+          0.6694555466441667,
+          0
+        ],
+        "Action": 1,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.0115130903098396,
+          0.06875953415470405
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.048655694952072275,
+          0.08468599493480486
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.07627268653926514,
+          0.16520582591763083
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.02672244449948121,
+          0.10514460353145955
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.11458121272960875,
+          0.24587613973870792
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.4,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.16726036783089943,
+          0.4180247228208821
+        ],
+        "Returns": [
+          -0.05,
+          0.4
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4038207965516588,
+          -0.2961116381927607
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4409634011938915,
+          -0.2801851774126598
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.4685803927810843,
+          -0.19966534642983397
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.365585261742338,
+          -0.25972656881600514
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.27772649351221046,
+          -0.11899503260875684
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.22504733841091976,
+          0.053153550473417396
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.023621390523014985,
+          0.1469795639770597
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.013521214119217655,
+          0.1629060247571605
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.04113820570641056,
+          0.24342585573998626
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.06185692533233578,
+          0.1833646333538152
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.14971569356246342,
+          0.3240961695610635
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.6,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.20239484866375412,
+          0.49624475264323775
+        ],
+        "Returns": [
+          -0.05,
+          0.6
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.5593948863666166,
+          -0.4042189157146233
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.5965374910088493,
+          -0.38829245493452247
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 0,
+        "Values": [
+          0.6241544825960419,
+          -0.3077726239516967
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.5211593515572959,
+          -0.3678338463378678
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.43330058332716825,
+          -0.22710231013061954
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 0,
+        "Nuisance": 8,
+        "Values": [
+          0.38062142822587763,
+          -0.054953727048445145
+        ],
+        "Returns": [
+          0.95,
+          0
+        ],
+        "Action": 0,
+        "Optimal": 0
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.04996096807366025,
+          0.23305385551814684
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          -0.01281836343142757,
+          0.24898031629824757
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 0,
+        "Values": [
+          0.014798628155765353,
+          0.3295001472810734
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.1,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.08819650288298117,
+          0.26943892489490234
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.5,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.17605527111310867,
+          0.41017046110215066
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      },
+      {
+        "Signal": 0.8,
+        "Noise": 0.9,
+        "Condition": 1,
+        "Nuisance": 8,
+        "Values": [
+          -0.22873442621439943,
+          0.582319044184325
+        ],
+        "Returns": [
+          -0.05,
+          0.8
+        ],
+        "Action": 1,
+        "Optimal": 1
+      }
+    ]
+  }
+}

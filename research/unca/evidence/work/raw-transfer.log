@@ -1,0 +1,12 @@
+=== RUN   TestArchivedRawTransfer
+    unca_paired_sensor_test.go:204: channel=0 intensity=0.8 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=0 intensity=0.8 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=0 intensity=0.4 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=0 intensity=0.4 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=6 intensity=0.8 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=6 intensity=0.8 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=6 intensity=0.4 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=6 intensity=0.4 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+--- PASS: TestArchivedRawTransfer (26.13s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	26.147s

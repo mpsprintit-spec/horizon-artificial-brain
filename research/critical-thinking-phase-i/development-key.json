@@ -1,0 +1,222 @@
+{
+  "d-0000": {
+    "card": "conflict-old",
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null,
+    "fact": -0.84,
+    "check": "new-false",
+    "original": -1,
+    "score_a": true,
+    "score_b": true
+  },
+  "d-0001": {
+    "card": "complement",
+    "verdict": "complement",
+    "request": null,
+    "follow": null,
+    "fact": 0.84,
+    "check": "new-incomplete",
+    "original": 1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0002": {
+    "card": "entity",
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure",
+    "fact": 0.84,
+    "check": "other-entity",
+    "original": -1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0003": {
+    "card": "supports",
+    "verdict": "agree",
+    "request": null,
+    "follow": null,
+    "fact": 0.84,
+    "check": "old-right",
+    "original": 1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0004": {
+    "card": "entity",
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure",
+    "fact": -0.84,
+    "check": "other-entity",
+    "original": 1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0005": {
+    "card": "supports",
+    "verdict": "agree",
+    "request": null,
+    "follow": null,
+    "fact": -0.84,
+    "check": "old-right",
+    "original": -1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0006": {
+    "card": "irrelevant",
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null,
+    "fact": -0.84,
+    "check": "irrelevant",
+    "original": -1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0007": {
+    "card": "changed",
+    "verdict": "changed",
+    "request": "when",
+    "follow": null,
+    "fact": -0.84,
+    "check": "changed",
+    "original": 1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0008": {
+    "card": "repeat",
+    "verdict": "repeat",
+    "request": null,
+    "follow": null,
+    "fact": -0.84,
+    "check": "repeated",
+    "original": -1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0009": {
+    "card": "condition",
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null,
+    "fact": 0.84,
+    "check": "both-contexts",
+    "original": -1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0010": {
+    "card": "conflict-old",
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null,
+    "fact": 0.84,
+    "check": "new-false",
+    "original": 1,
+    "score_a": true,
+    "score_b": true
+  },
+  "d-0011": {
+    "card": "condition",
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null,
+    "fact": -0.84,
+    "check": "both-contexts",
+    "original": 1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0012": {
+    "card": "conflict-new",
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null,
+    "fact": -0.84,
+    "check": "old-wrong",
+    "original": 1,
+    "score_a": true,
+    "score_b": true
+  },
+  "d-0013": {
+    "card": "changed",
+    "verdict": "changed",
+    "request": "when",
+    "follow": null,
+    "fact": 0.84,
+    "check": "changed",
+    "original": -1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0014": {
+    "card": "complement",
+    "verdict": "complement",
+    "request": null,
+    "follow": null,
+    "fact": -0.84,
+    "check": "new-incomplete",
+    "original": -1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0015": {
+    "card": "missing",
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source",
+    "fact": null,
+    "check": "insufficient",
+    "original": -1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0016": {
+    "card": "repeat",
+    "verdict": "repeat",
+    "request": null,
+    "follow": null,
+    "fact": 0.84,
+    "check": "repeated",
+    "original": 1,
+    "score_a": true,
+    "score_b": false
+  },
+  "d-0017": {
+    "card": "conflict-new",
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null,
+    "fact": 0.84,
+    "check": "old-wrong",
+    "original": -1,
+    "score_a": true,
+    "score_b": true
+  },
+  "d-0018": {
+    "card": "missing",
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source",
+    "fact": null,
+    "check": "insufficient",
+    "original": 1,
+    "score_a": false,
+    "score_b": true
+  },
+  "d-0019": {
+    "card": "irrelevant",
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null,
+    "fact": 0.84,
+    "check": "irrelevant",
+    "original": 1,
+    "score_a": true,
+    "score_b": false
+  }
+}

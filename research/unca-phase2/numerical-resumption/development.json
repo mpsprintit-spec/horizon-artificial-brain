@@ -1,0 +1,866 @@
+[
+  {
+    "ID": "unca-development-000",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.21781274,
+      -0.00244801
+    ],
+    "Fluid": {
+      "ID": "unca-development-000-volume",
+      "Start": [
+        -0.24759951,
+        -0.25694192
+      ],
+      "Stroke": -0.55324693,
+      "Dwell": 0.34464573,
+      "Meter": -0.70765545
+    }
+  },
+  {
+    "ID": "unca-development-001",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.46381994,
+      0.17957927
+    ],
+    "Fluid": {
+      "ID": "unca-development-001-volume",
+      "Start": [
+        -0.42686308,
+        0.25407612
+      ],
+      "Stroke": 0.62074025,
+      "Dwell": 0.06745644,
+      "Meter": -0.35169533
+    }
+  },
+  {
+    "ID": "unca-development-002",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.56423467,
+      -0.27082082
+    ],
+    "Fluid": {
+      "ID": "unca-development-002-volume",
+      "Start": [
+        0.31250266,
+        0.0343376
+      ],
+      "Stroke": 0.49549351,
+      "Dwell": -0.19235339,
+      "Meter": -0.22352368
+    }
+  },
+  {
+    "ID": "unca-development-003",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.32634138,
+      0.34815168
+    ],
+    "Fluid": {
+      "ID": "unca-development-003-volume",
+      "Start": [
+        0.36381385,
+        0.06964316
+      ],
+      "Stroke": 0.30170771,
+      "Dwell": -0.61997257,
+      "Meter": -0.47718022
+    }
+  },
+  {
+    "ID": "unca-development-004",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.59127623,
+      -0.00406582
+    ],
+    "Fluid": {
+      "ID": "unca-development-004-volume",
+      "Start": [
+        -0.49954683,
+        0.12127433
+      ],
+      "Stroke": 0.5353692,
+      "Dwell": 0.11648426,
+      "Meter": 0.09052499
+    }
+  },
+  {
+    "ID": "unca-development-005",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.25028052,
+      0.26662712
+    ],
+    "Fluid": {
+      "ID": "unca-development-005-volume",
+      "Start": [
+        -0.54420846,
+        -0.17124996
+      ],
+      "Stroke": 0.1275214,
+      "Dwell": 0.23794722,
+      "Meter": 0.45414738
+    }
+  },
+  {
+    "ID": "unca-development-006",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.3178178,
+      0.37611304
+    ],
+    "Fluid": {
+      "ID": "unca-development-006-volume",
+      "Start": [
+        0.48225483,
+        0.25166555
+      ],
+      "Stroke": 0.5306266,
+      "Dwell": 0.15689927,
+      "Meter": 0.66802006
+    }
+  },
+  {
+    "ID": "unca-development-007",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.59293111,
+      0.18632635
+    ],
+    "Fluid": {
+      "ID": "unca-development-007-volume",
+      "Start": [
+        0.24101409,
+        -0.17934928
+      ],
+      "Stroke": -0.38198146,
+      "Dwell": -0.47845186,
+      "Meter": 0.50744155
+    }
+  },
+  {
+    "ID": "unca-development-008",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.59802759,
+      0.41938491
+    ],
+    "Fluid": {
+      "ID": "unca-development-008-volume",
+      "Start": [
+        -0.56298539,
+        0.3338784
+      ],
+      "Stroke": -0.31100749,
+      "Dwell": 0.04701323,
+      "Meter": -0.12998988
+    }
+  },
+  {
+    "ID": "unca-development-009",
+    "Group": "large-gradient",
+    "Heat": [
+      0.43519942,
+      -0.20593978
+    ],
+    "Fluid": {
+      "ID": "unca-development-009-volume",
+      "Start": [
+        -0.52068355,
+        0.43156199
+      ],
+      "Stroke": 0.51770073,
+      "Dwell": 0.09322417,
+      "Meter": -0.44783416
+    }
+  },
+  {
+    "ID": "unca-development-010",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.29370941,
+      0.35247309
+    ],
+    "Fluid": {
+      "ID": "unca-development-010-volume",
+      "Start": [
+        0.47288661,
+        0.16720789
+      ],
+      "Stroke": 0.36284007,
+      "Dwell": 0.22870864,
+      "Meter": -0.2244217
+    }
+  },
+  {
+    "ID": "unca-development-011",
+    "Group": "large-gradient",
+    "Heat": [
+      0.6064266,
+      -0.12724506
+    ],
+    "Fluid": {
+      "ID": "unca-development-011-volume",
+      "Start": [
+        0.42689083,
+        -0.23167395
+      ],
+      "Stroke": 0.13709964,
+      "Dwell": -0.50596442,
+      "Meter": -0.20959883
+    }
+  },
+  {
+    "ID": "unca-development-012",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.22213207,
+      0.43634261
+    ],
+    "Fluid": {
+      "ID": "unca-development-012-volume",
+      "Start": [
+        -0.36794113,
+        0.50112215
+      ],
+      "Stroke": 0.54209274,
+      "Dwell": -0.46364035,
+      "Meter": 0.52415117
+    }
+  },
+  {
+    "ID": "unca-development-013",
+    "Group": "large-gradient",
+    "Heat": [
+      0.25347995,
+      -0.56892319
+    ],
+    "Fluid": {
+      "ID": "unca-development-013-volume",
+      "Start": [
+        -0.27257602,
+        0.09835324
+      ],
+      "Stroke": -0.39885005,
+      "Dwell": 0.15628259,
+      "Meter": 0.38667275
+    }
+  },
+  {
+    "ID": "unca-development-014",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.41442604,
+      0.61037896
+    ],
+    "Fluid": {
+      "ID": "unca-development-014-volume",
+      "Start": [
+        0.28943673,
+        -0.11083086
+      ],
+      "Stroke": 0.15740911,
+      "Dwell": 0.33858849,
+      "Meter": 0.4810184
+    }
+  },
+  {
+    "ID": "unca-development-015",
+    "Group": "large-gradient",
+    "Heat": [
+      0.27201338,
+      -0.07303296
+    ],
+    "Fluid": {
+      "ID": "unca-development-015-volume",
+      "Start": [
+        0.37697187,
+        -0.07262325
+      ],
+      "Stroke": 0.20565993,
+      "Dwell": 0.4654598,
+      "Meter": 0.44482314
+    }
+  },
+  {
+    "ID": "unca-development-016",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.42727899,
+      -0.40623263
+    ],
+    "Fluid": {
+      "ID": "unca-development-016-volume",
+      "Start": [
+        -0.5022616,
+        0.23486869
+      ],
+      "Stroke": 0.16647078,
+      "Dwell": 0.49842045,
+      "Meter": -0.08718064
+    }
+  },
+  {
+    "ID": "unca-development-017",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.62409378,
+      -0.44761909
+    ],
+    "Fluid": {
+      "ID": "unca-development-017-volume",
+      "Start": [
+        -0.2949537,
+        0.29354195
+      ],
+      "Stroke": 0.43159631,
+      "Dwell": 0.09730737,
+      "Meter": -0.49161633
+    }
+  },
+  {
+    "ID": "unca-development-018",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.37953663,
+      0.1308081
+    ],
+    "Fluid": {
+      "ID": "unca-development-018-volume",
+      "Start": [
+        0.48394952,
+        -0.09435553
+      ],
+      "Stroke": -0.23624894,
+      "Dwell": 0.41486616,
+      "Meter": -0.08569248
+    }
+  },
+  {
+    "ID": "unca-development-019",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.46705659,
+      0.23447548
+    ],
+    "Fluid": {
+      "ID": "unca-development-019-volume",
+      "Start": [
+        0.3237523,
+        -0.33367207
+      ],
+      "Stroke": 0.12551974,
+      "Dwell": 0.50752945,
+      "Meter": -0.31543957
+    }
+  },
+  {
+    "ID": "unca-development-020",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.20006306,
+      -0.11890772
+    ],
+    "Fluid": {
+      "ID": "unca-development-020-volume",
+      "Start": [
+        -0.48064421,
+        0.14466482
+      ],
+      "Stroke": 0.47340072,
+      "Dwell": -0.15732611,
+      "Meter": 0.63010183
+    }
+  },
+  {
+    "ID": "unca-development-021",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.35112391,
+      -0.16312275
+    ],
+    "Fluid": {
+      "ID": "unca-development-021-volume",
+      "Start": [
+        -0.24641863,
+        -0.43733656
+      ],
+      "Stroke": -0.45614405,
+      "Dwell": 0.53566083,
+      "Meter": 0.57891875
+    }
+  },
+  {
+    "ID": "unca-development-022",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.62429108,
+      -0.44568208
+    ],
+    "Fluid": {
+      "ID": "unca-development-022-volume",
+      "Start": [
+        0.61622544,
+        0.31442433
+      ],
+      "Stroke": -0.32357971,
+      "Dwell": -0.39176996,
+      "Meter": 0.24190662
+    }
+  },
+  {
+    "ID": "unca-development-023",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.44406321,
+      -0.0853019
+    ],
+    "Fluid": {
+      "ID": "unca-development-023-volume",
+      "Start": [
+        0.57097688,
+        0.04019522
+      ],
+      "Stroke": -0.52244411,
+      "Dwell": 0.56761504,
+      "Meter": 0.44383634
+    }
+  },
+  {
+    "ID": "unca-development-024",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.2225976,
+      0.49781293
+    ],
+    "Fluid": {
+      "ID": "unca-development-024-volume",
+      "Start": [
+        -0.61775137,
+        0.05027479
+      ],
+      "Stroke": -0.37167091,
+      "Dwell": 0.6553116,
+      "Meter": -0.6233227
+    }
+  },
+  {
+    "ID": "unca-development-025",
+    "Group": "large-gradient",
+    "Heat": [
+      0.22259316,
+      -0.59902039
+    ],
+    "Fluid": {
+      "ID": "unca-development-025-volume",
+      "Start": [
+        -0.46618622,
+        0.3366461
+      ],
+      "Stroke": 0.11754343,
+      "Dwell": -0.43807945,
+      "Meter": -0.59487689
+    }
+  },
+  {
+    "ID": "unca-development-026",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.52881885,
+      0.15914331
+    ],
+    "Fluid": {
+      "ID": "unca-development-026-volume",
+      "Start": [
+        0.44255661,
+        0.29154317
+      ],
+      "Stroke": 0.53440592,
+      "Dwell": -0.3537127,
+      "Meter": -0.14085077
+    }
+  },
+  {
+    "ID": "unca-development-027",
+    "Group": "large-gradient",
+    "Heat": [
+      0.28409036,
+      -0.59583175
+    ],
+    "Fluid": {
+      "ID": "unca-development-027-volume",
+      "Start": [
+        0.35261228,
+        -0.36882861
+      ],
+      "Stroke": 0.04397639,
+      "Dwell": -0.61510444,
+      "Meter": -0.38901752
+    }
+  },
+  {
+    "ID": "unca-development-028",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.52388017,
+      0.17050926
+    ],
+    "Fluid": {
+      "ID": "unca-development-028-volume",
+      "Start": [
+        -0.40265806,
+        0.18080582
+      ],
+      "Stroke": -0.04513239,
+      "Dwell": -0.32038475,
+      "Meter": 0.44778419
+    }
+  },
+  {
+    "ID": "unca-development-029",
+    "Group": "large-gradient",
+    "Heat": [
+      0.34988043,
+      -0.08468063
+    ],
+    "Fluid": {
+      "ID": "unca-development-029-volume",
+      "Start": [
+        -0.24834184,
+        0.42883985
+      ],
+      "Stroke": 0.22126658,
+      "Dwell": 0.1969658,
+      "Meter": 0.07820257
+    }
+  },
+  {
+    "ID": "unca-development-030",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.35446084,
+      0.33291801
+    ],
+    "Fluid": {
+      "ID": "unca-development-030-volume",
+      "Start": [
+        0.24939774,
+        -0.16414905
+      ],
+      "Stroke": -0.14109684,
+      "Dwell": 0.37993566,
+      "Meter": 0.42026519
+    }
+  },
+  {
+    "ID": "unca-development-031",
+    "Group": "large-gradient",
+    "Heat": [
+      0.4588666,
+      -0.30998428
+    ],
+    "Fluid": {
+      "ID": "unca-development-031-volume",
+      "Start": [
+        0.23843751,
+        -0.0665477
+      ],
+      "Stroke": -0.18468991,
+      "Dwell": -0.15589028,
+      "Meter": 0.46099253
+    }
+  },
+  {
+    "ID": "unca-development-032",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.46911865,
+      -0.14635024
+    ],
+    "Fluid": {
+      "ID": "unca-development-032-volume",
+      "Start": [
+        -0.26540738,
+        -0.1441188
+      ],
+      "Stroke": -0.19768076,
+      "Dwell": 0.57277018,
+      "Meter": -0.69436498
+    }
+  },
+  {
+    "ID": "unca-development-033",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.35319859,
+      0.01958267
+    ],
+    "Fluid": {
+      "ID": "unca-development-033-volume",
+      "Start": [
+        -0.35928389,
+        0.19656752
+      ],
+      "Stroke": -0.35490346,
+      "Dwell": 0.00648725,
+      "Meter": -0.42563495
+    }
+  },
+  {
+    "ID": "unca-development-034",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.5221299,
+      -0.40151665
+    ],
+    "Fluid": {
+      "ID": "unca-development-034-volume",
+      "Start": [
+        0.21230566,
+        -0.19294844
+      ],
+      "Stroke": 0.14935716,
+      "Dwell": 0.3773199,
+      "Meter": -0.09913748
+    }
+  },
+  {
+    "ID": "unca-development-035",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.26330856,
+      0.36158567
+    ],
+    "Fluid": {
+      "ID": "unca-development-035-volume",
+      "Start": [
+        0.33034148,
+        0.30191369
+      ],
+      "Stroke": -0.59604322,
+      "Dwell": -0.54319676,
+      "Meter": -0.48148664
+    }
+  },
+  {
+    "ID": "unca-development-036",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.5580949,
+      0.38402633
+    ],
+    "Fluid": {
+      "ID": "unca-development-036-volume",
+      "Start": [
+        -0.29505179,
+        -0.19587803
+      ],
+      "Stroke": 0.43180542,
+      "Dwell": -0.39382482,
+      "Meter": 0.65385319
+    }
+  },
+  {
+    "ID": "unca-development-037",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.577761,
+      -0.02250109
+    ],
+    "Fluid": {
+      "ID": "unca-development-037-volume",
+      "Start": [
+        -0.40564825,
+        -0.25708607
+      ],
+      "Stroke": -0.50982885,
+      "Dwell": 0.60216299,
+      "Meter": 0.08906914
+    }
+  },
+  {
+    "ID": "unca-development-038",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.35014633,
+      -0.36851418
+    ],
+    "Fluid": {
+      "ID": "unca-development-038-volume",
+      "Start": [
+        0.20354045,
+        0.23452312
+      ],
+      "Stroke": -0.1716643,
+      "Dwell": 0.62278584,
+      "Meter": 0.33475858
+    }
+  },
+  {
+    "ID": "unca-development-039",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.32669721,
+      0.05139715
+    ],
+    "Fluid": {
+      "ID": "unca-development-039-volume",
+      "Start": [
+        0.46293595,
+        0.17330309
+      ],
+      "Stroke": -0.03143469,
+      "Dwell": -0.43693463,
+      "Meter": 0.64506918
+    }
+  },
+  {
+    "ID": "unca-development-040",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.44692615,
+      0.2206806
+    ],
+    "Fluid": {
+      "ID": "unca-development-040-volume",
+      "Start": [
+        -0.24010652,
+        -0.48612831
+      ],
+      "Stroke": -0.14168896,
+      "Dwell": -0.06937294,
+      "Meter": -0.33199409
+    }
+  },
+  {
+    "ID": "unca-development-041",
+    "Group": "large-gradient",
+    "Heat": [
+      0.61014804,
+      -0.18430565
+    ],
+    "Fluid": {
+      "ID": "unca-development-041-volume",
+      "Start": [
+        -0.49253429,
+        -0.36578658
+      ],
+      "Stroke": -0.55597259,
+      "Dwell": 0.51088266,
+      "Meter": -0.08563645
+    }
+  },
+  {
+    "ID": "unca-development-042",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.26687182,
+      0.51350125
+    ],
+    "Fluid": {
+      "ID": "unca-development-042-volume",
+      "Start": [
+        0.42434361,
+        -0.40276605
+      ],
+      "Stroke": -0.44897157,
+      "Dwell": 0.30507847,
+      "Meter": -0.64478821
+    }
+  },
+  {
+    "ID": "unca-development-043",
+    "Group": "large-gradient",
+    "Heat": [
+      0.33788818,
+      -0.38305471
+    ],
+    "Fluid": {
+      "ID": "unca-development-043-volume",
+      "Start": [
+        0.31896344,
+        -0.04549755
+      ],
+      "Stroke": 0.40577093,
+      "Dwell": 0.07425391,
+      "Meter": -0.38270169
+    }
+  },
+  {
+    "ID": "unca-development-044",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.52868664,
+      0.26983253
+    ],
+    "Fluid": {
+      "ID": "unca-development-044-volume",
+      "Start": [
+        -0.21387195,
+        0.22842144
+      ],
+      "Stroke": 0.6371137,
+      "Dwell": 0.17923236,
+      "Meter": 0.3282101
+    }
+  },
+  {
+    "ID": "unca-development-045",
+    "Group": "large-gradient",
+    "Heat": [
+      0.3664488,
+      -0.47257709
+    ],
+    "Fluid": {
+      "ID": "unca-development-045-volume",
+      "Start": [
+        -0.54078969,
+        0.28908546
+      ],
+      "Stroke": -0.3765265,
+      "Dwell": -0.58828025,
+      "Meter": 0.34963334
+    }
+  },
+  {
+    "ID": "unca-development-046",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.42837035,
+      0.44223573
+    ],
+    "Fluid": {
+      "ID": "unca-development-046-volume",
+      "Start": [
+        0.59435474,
+        0.42390579
+      ],
+      "Stroke": -0.11535366,
+      "Dwell": -0.18083862,
+      "Meter": 0.68264569
+    }
+  },
+  {
+    "ID": "unca-development-047",
+    "Group": "large-gradient",
+    "Heat": [
+      0.55545945,
+      -0.42428238
+    ],
+    "Fluid": {
+      "ID": "unca-development-047-volume",
+      "Start": [
+        0.37313428,
+        0.3514525
+      ],
+      "Stroke": -0.37995691,
+      "Dwell": -0.48790989,
+      "Meter": 0.43960334
+    }
+  }
+]

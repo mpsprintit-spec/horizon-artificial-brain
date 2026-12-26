@@ -2,7 +2,7 @@ package knowledge
 
 import (
 	"math"
-	"sort"
+
 	"time"
 )
 
@@ -50,17 +50,25 @@ func contextMatch(expected [][]NodeID, history []ContextSample, now time.Time) f
 // population eligibility. Current input order remains mandatory; history can
 // supply a missing prefix/context, never repair a reversed current stimulus.
 func (p *PatternIndex) PredictRecurrent(trace *ObservationTrace, history []ContextSample, now time.Time) OrderedPatternPrediction {
-	out := OrderedPatternPrediction{Support: make(map[NodeID]float64), Strength: make(map[NodeID]float64)}
+	return p.CPSPrepare(trace, history, now).Resolve(traceData(trace), nil)
+}
+func traceData(t *ObservationTrace) [][]NodeID {
+	if t == nil {
+		return nil
+	}
+	return t.Data
+}
+
+// CPSPrepare borrows immutable learned observation frames. The caller must
+// serialize changes to Memory and must not mutate the returned Expected frames.
+func (p *PatternIndex) CPSPrepare(trace *ObservationTrace, history []ContextSample, now time.Time) CPSCache {
+	return p.PrepareFields(trace, history, now, nil)
+}
+func (p *PatternIndex) PrepareFields(trace *ObservationTrace, history []ContextSample, now time.Time, fields []SensoryFieldBinding) CPSCache {
 	if p == nil || trace == nil || len(trace.Stimulus) == 0 {
-		return out
+		return nil
 	}
-	type candidate struct {
-		result                   NodeID
-		id                       PatternID
-		quality, score, strength float64
-	}
-	var candidates []candidate
-	best := 0.0
+	var rows CPSCache
 	p.mu.RLock()
 	defer p.mu.RUnlock()
 	for _, pattern := range p.patterns {
@@ -74,7 +82,7 @@ func (p *PatternIndex) PredictRecurrent(trace *ObservationTrace, history []Conte
 		if !orderedSuffixBagMatches(suffix, trace.Stimulus) {
 			continue
 		}
-		matched := orderedSuffixMatches(suffix, trace.Stimulus) && orderedSuffixMatches(observed.Data, trace.Data)
+		matched := orderedSuffixMatches(suffix, trace.Stimulus)
 		missing := ClonePopulationFrames(stem[:len(stem)-take])
 		if len(trace.Context) > 0 {
 			matched = matched && orderedSuffixMatches(observed.Context, trace.Context)
@@ -86,34 +94,37 @@ func (p *PatternIndex) PredictRecurrent(trace *ObservationTrace, history []Conte
 			quality = contextMatch(missing, history, now)
 		}
 		specificity := len(stem) + len(observed.Context) + len(observed.Data)
-		score := float64(specificity) * quality
-		best = max(best, score)
+
 		frequency := min(float64(max(int64(0), pattern.Frequency)), 10)
 		strength := clamp01(pattern.Weight) * clamp01(pattern.Confidence) * (.5 + .5*frequency/10)
 		if strength > 0 {
 			strength = max(.01, min(.35, strength))
 		}
-		candidates = append(candidates, candidate{pattern.Result, pattern.ID, quality, score, strength})
-	}
-	if best == 0 {
-		return out
-	}
-	out.Credit = make(map[PatternID]float64)
-	competitors := make(map[NodeID]bool)
-	for _, c := range candidates {
-		competitors[c.result] = true
-		if c.score == best && c.quality > 0 {
-			out.Credit[c.id] = c.quality
+		if len(fields) > 0 {
+			if strength <= 0 {
+				continue
+			}
+			// Count complete distinct measured populations within the current frame.
+			seen := map[NodeID]bool{}
+			count := 0
+			for _, f := range fields {
+				if len(f.Population) == 0 || !populationMatches(f.Population, stem[len(stem)-1]) {
+					continue
+				}
+				fresh := false
+				for _, id := range f.Population {
+					if !seen[id] {
+						fresh = true
+					}
+					seen[id] = true
+				}
+				if fresh {
+					count++
+				}
+			}
+			specificity += max(0, count-1)
 		}
-		// Relative competition separates recent from older competing contexts;
-		// absolute eligibility still decays with physical time and interference.
-		support := c.quality * math.Pow(c.score/best, 4)
-		out.Support[c.result] = max(out.Support[c.result], support)
-		out.Strength[c.result] = max(out.Strength[c.result], c.strength*support)
+		rows = append(rows, CPSRow{pattern.Result, pattern.ID, quality, strength, specificity, observed.Data})
 	}
-	for id := range competitors {
-		out.Competitors = append(out.Competitors, id)
-	}
-	sort.Slice(out.Competitors, func(i, j int) bool { return out.Competitors[i] < out.Competitors[j] })
-	return out
+	return rows
 }

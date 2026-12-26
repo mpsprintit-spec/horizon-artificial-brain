@@ -1,0 +1,92 @@
+[
+  {
+    "checkpoint": "checkpoints/exposure-0.json",
+    "bytes": 20181813,
+    "sequence": 83156,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1173,
+    "bindings": 0
+  },
+  {
+    "checkpoint": "checkpoints/exposure-1.json",
+    "bytes": 20181861,
+    "sequence": 83156,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1173,
+    "bindings": 0
+  },
+  {
+    "checkpoint": "checkpoints/retained-raw-0.json",
+    "bytes": 20182450,
+    "sequence": 83156,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1174,
+    "bindings": 1
+  },
+  {
+    "checkpoint": "checkpoints/retained-raw-1.json",
+    "bytes": 20182457,
+    "sequence": 83156,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1174,
+    "bindings": 1
+  },
+  {
+    "checkpoint": "inputs/edge-arm-0.json",
+    "bytes": 20606841,
+    "sequence": 83272,
+    "neural_units": 626,
+    "synapses": 15779,
+    "temporal_patterns": 1206,
+    "bindings": 5
+  },
+  {
+    "checkpoint": "inputs/edge-arm-1.json",
+    "bytes": 20606855,
+    "sequence": 83272,
+    "neural_units": 626,
+    "synapses": 15779,
+    "temporal_patterns": 1206,
+    "bindings": 5
+  },
+  {
+    "checkpoint": "inputs/edge-calibration.json",
+    "bytes": 20598079,
+    "sequence": 83269,
+    "neural_units": 626,
+    "synapses": 15779,
+    "temporal_patterns": 1205,
+    "bindings": 4
+  },
+  {
+    "checkpoint": "inputs/raw-arm-0.json",
+    "bytes": 20319707,
+    "sequence": 83155,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1174,
+    "bindings": 1
+  },
+  {
+    "checkpoint": "inputs/raw-arm-1.json",
+    "bytes": 20320370,
+    "sequence": 83155,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1174,
+    "bindings": 1
+  },
+  {
+    "checkpoint": "inputs/raw-calibration.json",
+    "bytes": 20303395,
+    "sequence": 83153,
+    "neural_units": 492,
+    "synapses": 15751,
+    "temporal_patterns": 1173,
+    "bindings": 0
+  }
+]

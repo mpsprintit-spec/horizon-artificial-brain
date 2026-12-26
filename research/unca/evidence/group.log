@@ -1,0 +1,9 @@
+=== RUN   TestReconstructedGroupControls
+    unca_reconstruction_test.go:259: case=single traced=5 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:259: case=joint traced=8 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:259: case=remove-left traced=5 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:259: case=extra traced=8 extraReceived=0.1625000000 extraCredited=false
+    unca_reconstruction_test.go:259: case=pilot-only traced=0 extraReceived=0.0000000000 extraCredited=false
+--- PASS: TestReconstructedGroupControls (10.86s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	10.874s

@@ -1,0 +1,6 @@
+set -eu
+export GOMAXPROCS=1 GOGC=115 TEMPORAL=0 JOINT=1 HORIZON_IDT_BIN=$PWD/cand HORIZON_DISCOVERY_RETENTION_ASSETS=/tmp/historical
+export HORIZON_IDT_PARENT=$PWD/new/$2/$1.json HORIZON_IDT_OUT=$PWD/ret/$1/$2
+mkdir -p "$HORIZON_IDT_OUT"
+cd r
+bash research/information-differentiation/run.sh baseline $2 >$HORIZON_IDT_OUT/run.log 2>&1

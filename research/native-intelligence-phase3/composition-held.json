@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "fresh-values-000",
+    "group": "fresh-values",
+    "heat": [
+      -0.2248092,
+      -0.2246022
+    ],
+    "fluid": {
+      "id": "fresh-values-000-flow",
+      "start": [
+        -0.4898859,
+        0.459695
+      ],
+      "stroke": -0.3554779,
+      "dwell": 0.2824876,
+      "meter": -0.3850735
+    }
+  },
+  {
+    "id": "fresh-values-001",
+    "group": "fresh-values",
+    "heat": [
+      -0.2122656,
+      -0.0619288
+    ],
+    "fluid": {
+      "id": "fresh-values-001-flow",
+      "start": [
+        -0.3449496,
+        -0.252887
+      ],
+      "stroke": -0.0684601,
+      "dwell": 0.5467316,
+      "meter": -0.2833893
+    }
+  },
+  {
+    "id": "fresh-values-002",
+    "group": "fresh-values",
+    "heat": [
+      -0.5037498,
+      -0.395041
+    ],
+    "fluid": {
+      "id": "fresh-values-002-flow",
+      "start": [
+        -0.343325,
+        0.4759189
+      ],
+      "stroke": -0.2882415,
+      "dwell": -0.0053733,
+      "meter": -0.3878367
+    }
+  },
+  {
+    "id": "fresh-values-003",
+    "group": "fresh-values",
+    "heat": [
+      -0.5012508,
+      -0.4770206
+    ],
+    "fluid": {
+      "id": "fresh-values-003-flow",
+      "start": [
+        -0.3415225,
+        -0.2576605
+      ],
+      "stroke": -0.3623079,
+      "dwell": -0.3384626,
+      "meter": -0.1922347
+    }
+  },
+  {
+    "id": "fresh-values-004",
+    "group": "fresh-values",
+    "heat": [
+      -0.2353858,
+      -0.3892204
+    ],
+    "fluid": {
+      "id": "fresh-values-004-flow",
+      "start": [
+        0.4959393,
+        -0.4268241
+      ],
+      "stroke": -0.0885897,
+      "dwell": -0.6201149,
+      "meter": -0.8507855
+    }
+  },
+  {
+    "id": "fresh-values-005",
+    "group": "fresh-values",
+    "heat": [
+      -0.1523818,
+      -0.2196592
+    ],
+    "fluid": {
+      "id": "fresh-values-005-flow",
+      "start": [
+        0.3431449,
+        -0.133913
+      ],
+      "stroke": -0.1930312,
+      "dwell": 0.2789575,
+      "meter": -0.4646992
+    }
+  },
+  {
+    "id": "fresh-values-006",
+    "group": "fresh-values",
+    "heat": [
+      -0.281166,
+      -0.0618206
+    ],
+    "fluid": {
+      "id": "fresh-values-006-flow",
+      "start": [
+        0.5328735,
+        0.4480756
+      ],
+      "stroke": 0.6294373,
+      "dwell": -0.4291517,
+      "meter": -0.8091971
+    }
+  },
+  {
+    "id": "fresh-values-007",
+    "group": "fresh-values",
+    "heat": [
+      -0.6139049,
+      -0.4226313
+    ],
+    "fluid": {
+      "id": "fresh-values-007-flow",
+      "start": [
+        0.1988151,
+        -0.3403794
+      ],
+      "stroke": -0.2064132,
+      "dwell": -0.5662226,
+      "meter": 0.12006
+    }
+  },
+  {
+    "id": "fresh-values-008",
+    "group": "fresh-values",
+    "heat": [
+      0.1312073,
+      0.1826235
+    ],
+    "fluid": {
+      "id": "fresh-values-008-flow",
+      "start": [
+        -0.5419895,
+        -0.2995204
+      ],
+      "stroke": -0.4343184,
+      "dwell": -0.5098389,
+      "meter": 0.3033692
+    }
+  },
+  {
+    "id": "fresh-values-009",
+    "group": "fresh-values",
+    "heat": [
+      0.4750793,
+      0.3720223
+    ],
+    "fluid": {
+      "id": "fresh-values-009-flow",
+      "start": [
+        -0.3170568,
+        -0.2828172
+      ],
+      "stroke": 0.2793534,
+      "dwell": 0.4481365,
+      "meter": -0.5354294
+    }
+  },
+  {
+    "id": "fresh-values-010",
+    "group": "fresh-values",
+    "heat": [
+      0.4454272,
+      0.4471458
+    ],
+    "fluid": {
+      "id": "fresh-values-010-flow",
+      "start": [
+        -0.4118524,
+        0.1162738
+      ],
+      "stroke": -0.3845631,
+      "dwell": -0.4751166,
+      "meter": 0.1614337
+    }
+  },
+  {
+    "id": "fresh-values-011",
+    "group": "fresh-values",
+    "heat": [
+      0.3585288,
+      0.564202
+    ],
+    "fluid": {
+      "id": "fresh-values-011-flow",
+      "start": [
+        -0.4023638,
+        -0.3236149
+      ],
+      "stroke": -0.5687298,
+      "dwell": 0.3029574,
+      "meter": 0.3473156
+    }
+  },
+  {
+    "id": "fresh-values-012",
+    "group": "fresh-values",
+    "heat": [
+      0.3980535,
+      0.4043547
+    ],
+    "fluid": {
+      "id": "fresh-values-012-flow",
+      "start": [
+        0.3224456,
+        0.474179
+      ],
+      "stroke": 0.0314799,
+      "dwell": -0.3500488,
+      "meter": 0.5318935
+    }
+  },
+  {
+    "id": "fresh-values-013",
+    "group": "fresh-values",
+    "heat": [
+      0.3944567,
+      0.3597881
+    ],
+    "fluid": {
+      "id": "fresh-values-013-flow",
+      "start": [
+        0.1512915,
+        -0.1789836
+      ],
+      "stroke": 0.4520319,
+      "dwell": 0.5690901,
+      "meter": -0.368173
+    }
+  },
+  {
+    "id": "fresh-values-014",
+    "group": "fresh-values",
+    "heat": [
+      0.1979389,
+      0.4092477
+    ],
+    "fluid": {
+      "id": "fresh-values-014-flow",
+      "start": [
+        0.4881182,
+        -0.3875386
+      ],
+      "stroke": -0.5373365,
+      "dwell": 0.1142586,
+      "meter": -0.5792714
+    }
+  },
+  {
+    "id": "fresh-values-015",
+    "group": "fresh-values",
+    "heat": [
+      0.4378901,
+      0.5393329
+    ],
+    "fluid": {
+      "id": "fresh-values-015-flow",
+      "start": [
+        0.2456957,
+        0.3493335
+      ],
+      "stroke": 0.2414586,
+      "dwell": 0.1305744,
+      "meter": 0.0188715
+    }
+  },
+  {
+    "id": "fresh-values-016",
+    "group": "fresh-values",
+    "heat": [
+      -0.16103,
+      -0.132231
+    ],
+    "fluid": {
+      "id": "fresh-values-016-flow",
+      "start": [
+        -0.138295,
+        -0.4494871
+      ],
+      "stroke": -0.5374553,
+      "dwell": 0.5099881,
+      "meter": -0.7276289
+    }
+  },
+  {
+    "id": "fresh-values-017",
+    "group": "fresh-values",
+    "heat": [
+      -0.3669264,
+      -0.584258
+    ],
+    "fluid": {
+      "id": "fresh-values-017-flow",
+      "start": [
+        -0.5485416,
+        -0.3508555
+      ],
+      "stroke": -0.4624099,
+      "dwell": -0.2368825,
+      "meter": 0.4866908
+    }
+  },
+  {
+    "id": "fresh-values-018",
+    "group": "fresh-values",
+    "heat": [
+      -0.4524311,
+      -0.3347991
+    ],
+    "fluid": {
+      "id": "fresh-values-018-flow",
+      "start": [
+        -0.2885272,
+        -0.0233608
+      ],
+      "stroke": 0.5526033,
+      "dwell": 0.1659552,
+      "meter": 0.7341444
+    }
+  },
+  {
+    "id": "fresh-values-019",
+    "group": "fresh-values",
+    "heat": [
+      -0.0734073,
+      -0.2138439
+    ],
+    "fluid": {
+      "id": "fresh-values-019-flow",
+      "start": [
+        -0.2916551,
+        -0.2748656
+      ],
+      "stroke": 0.5983981,
+      "dwell": 0.5983957,
+      "meter": -0.0364787
+    }
+  },
+  {
+    "id": "fresh-values-020",
+    "group": "fresh-values",
+    "heat": [
+      -0.4768405,
+      -0.5041951
+    ],
+    "fluid": {
+      "id": "fresh-values-020-flow",
+      "start": [
+        0.1412168,
+        0.0157544
+      ],
+      "stroke": 0.6408107,
+      "dwell": 0.6583784,
+      "meter": 0.2193973
+    }
+  },
+  {
+    "id": "fresh-values-021",
+    "group": "fresh-values",
+    "heat": [
+      -0.3877572,
+      -0.4575622
+    ],
+    "fluid": {
+      "id": "fresh-values-021-flow",
+      "start": [
+        0.5146565,
+        -0.0606708
+      ],
+      "stroke": 0.4284041,
+      "dwell": 0.0725428,
+      "meter": -0.6156812
+    }
+  },
+  {
+    "id": "fresh-values-022",
+    "group": "fresh-values",
+    "heat": [
+      -0.4949386,
+      -0.3021506
+    ],
+    "fluid": {
+      "id": "fresh-values-022-flow",
+      "start": [
+        0.5301429,
+        0.3218437
+      ],
+      "stroke": -0.324008,
+      "dwell": -0.4105633,
+      "meter": -0.3296141
+    }
+  },
+  {
+    "id": "fresh-values-023",
+    "group": "fresh-values",
+    "heat": [
+      -0.2290882,
+      -0.0468588
+    ],
+    "fluid": {
+      "id": "fresh-values-023-flow",
+      "start": [
+        0.1803521,
+        -0.1849554
+      ],
+      "stroke": 0.5107771,
+      "dwell": -0.4846757,
+      "meter": -0.4807957
+    }
+  },
+  {
+    "id": "fresh-values-024",
+    "group": "fresh-values",
+    "heat": [
+      0.1819547,
+      0.2655641
+    ],
+    "fluid": {
+      "id": "fresh-values-024-flow",
+      "start": [
+        -0.4684008,
+        -0.4220931
+      ],
+      "stroke": 0.667754,
+      "dwell": 0.5837423,
+      "meter": 0.6669901
+    }
+  },
+  {
+    "id": "fresh-values-025",
+    "group": "fresh-values",
+    "heat": [
+      0.2241821,
+      0.2702901
+    ],
+    "fluid": {
+      "id": "fresh-values-025-flow",
+      "start": [
+        -0.210146,
+        0.4872327
+      ],
+      "stroke": 0.308475,
+      "dwell": -0.6121393,
+      "meter": 0.7523073
+    }
+  },
+  {
+    "id": "fresh-values-026",
+    "group": "fresh-values",
+    "heat": [
+      0.3972237,
+      0.3470641
+    ],
+    "fluid": {
+      "id": "fresh-values-026-flow",
+      "start": [
+        -0.1806281,
+        0.0533155
+      ],
+      "stroke": -0.172921,
+      "dwell": -0.3199219,
+      "meter": 0.4566587
+    }
+  },
+  {
+    "id": "fresh-values-027",
+    "group": "fresh-values",
+    "heat": [
+      0.4533233,
+      0.4674361
+    ],
+    "fluid": {
+      "id": "fresh-values-027-flow",
+      "start": [
+        -0.1692709,
+        -0.0244329
+      ],
+      "stroke": 0.2053184,
+      "dwell": -0.0481001,
+      "meter": 0.7996472
+    }
+  },
+  {
+    "id": "fresh-values-028",
+    "group": "fresh-values",
+    "heat": [
+      0.1183966,
+      0.1990358
+    ],
+    "fluid": {
+      "id": "fresh-values-028-flow",
+      "start": [
+        0.3552088,
+        0.406882
+      ],
+      "stroke": 0.5093532,
+      "dwell": -0.3738081,
+      "meter": -0.7186648
+    }
+  },
+  {
+    "id": "fresh-values-029",
+    "group": "fresh-values",
+    "heat": [
+      0.11587,
+      0.1625084
+    ],
+    "fluid": {
+      "id": "fresh-values-029-flow",
+      "start": [
+        0.5166153,
+        0.0804329
+      ],
+      "stroke": 0.0744656,
+      "dwell": 0.209501,
+      "meter": -0.5170648
+    }
+  },
+  {
+    "id": "fresh-values-030",
+    "group": "fresh-values",
+    "heat": [
+      0.3056873,
+      0.4900405
+    ],
+    "fluid": {
+      "id": "fresh-values-030-flow",
+      "start": [
+        0.3191209,
+        -0.4044246
+      ],
+      "stroke": 0.5883825,
+      "dwell": 0.5765143,
+      "meter": -0.2646136
+    }
+  },
+  {
+    "id": "fresh-values-031",
+    "group": "fresh-values",
+    "heat": [
+      0.2462509,
+      0.0378489
+    ],
+    "fluid": {
+      "id": "fresh-values-031-flow",
+      "start": [
+        0.3580713,
+        -0.284682
+      ],
+      "stroke": -0.1950604,
+      "dwell": -0.0567582,
+      "meter": -0.3433162
+    }
+  },
+  {
+    "id": "fresh-values-032",
+    "group": "fresh-values",
+    "heat": [
+      -0.1610859,
+      -0.1352981
+    ],
+    "fluid": {
+      "id": "fresh-values-032-flow",
+      "start": [
+        -0.1254642,
+        0.4216445
+      ],
+      "stroke": -0.433998,
+      "dwell": -0.1353104,
+      "meter": 0.1817122
+    }
+  },
+  {
+    "id": "fresh-values-033",
+    "group": "fresh-values",
+    "heat": [
+      -0.1531678,
+      -0.1765068
+    ],
+    "fluid": {
+      "id": "fresh-values-033-flow",
+      "start": [
+        -0.2204441,
+        0.2872229
+      ],
+      "stroke": 0.4029378,
+      "dwell": -0.1100181,
+      "meter": -0.4052223
+    }
+  },
+  {
+    "id": "fresh-values-034",
+    "group": "fresh-values",
+    "heat": [
+      -0.5926068,
+      -0.4012524
+    ],
+    "fluid": {
+      "id": "fresh-values-034-flow",
+      "start": [
+        -0.1732146,
+        0.2470164
+      ],
+      "stroke": 0.1638548,
+      "dwell": -0.5511485,
+      "meter": -0.5269552
+    }
+  },
+  {
+    "id": "fresh-values-035",
+    "group": "fresh-values",
+    "heat": [
+      -0.3070558,
+      -0.4193732
+    ],
+    "fluid": {
+      "id": "fresh-values-035-flow",
+      "start": [
+        -0.560498,
+        0.1407032
+      ],
+      "stroke": 0.4772516,
+      "dwell": -0.6071571,
+      "meter": 0.009185
+    }
+  },
+  {
+    "id": "fresh-values-036",
+    "group": "fresh-values",
+    "heat": [
+      -0.3319748,
+      -0.3689492
+    ],
+    "fluid": {
+      "id": "fresh-values-036-flow",
+      "start": [
+        0.5490434,
+        0.3766879
+      ],
+      "stroke": 0.5516199,
+      "dwell": -0.3934473,
+      "meter": 0.3857485
+    }
+  },
+  {
+    "id": "fresh-values-037",
+    "group": "fresh-values",
+    "heat": [
+      -0.4900393,
+      -0.3755087
+    ],
+    "fluid": {
+      "id": "fresh-values-037-flow",
+      "start": [
+        0.1397737,
+        0.4044383
+      ],
+      "stroke": 0.0643839,
+      "dwell": 0.2392437,
+      "meter": 0.5198644
+    }
+  },
+  {
+    "id": "fresh-values-038",
+    "group": "fresh-values",
+    "heat": [
+      -0.4954607,
+      -0.4249607
+    ],
+    "fluid": {
+      "id": "fresh-values-038-flow",
+      "start": [
+        0.4987227,
+        0.056316
+      ],
+      "stroke": 0.258366,
+      "dwell": -0.6671212,
+      "meter": 0.5985021
+    }
+  },
+  {
+    "id": "fresh-values-039",
+    "group": "fresh-values",
+    "heat": [
+      -0.4389503,
+      -0.5189657
+    ],
+    "fluid": {
+      "id": "fresh-values-039-flow",
+      "start": [
+        0.3708782,
+        -0.3045643
+      ],
+      "stroke": -0.5611046,
+      "dwell": 0.1937635,
+      "meter": -0.1489549
+    }
+  },
+  {
+    "id": "fresh-values-040",
+    "group": "fresh-values",
+    "heat": [
+      0.4290294,
+      0.2913062
+    ],
+    "fluid": {
+      "id": "fresh-values-040-flow",
+      "start": [
+        -0.2294949,
+        -0.0979486
+      ],
+      "stroke": 0.3926026,
+      "dwell": 0.379451,
+      "meter": 0.4422103
+    }
+  },
+  {
+    "id": "fresh-values-041",
+    "group": "fresh-values",
+    "heat": [
+      0.2189194,
+      0.4170518
+    ],
+    "fluid": {
+      "id": "fresh-values-041-flow",
+      "start": [
+        -0.1260706,
+        0.5053087
+      ],
+      "stroke": -0.3287951,
+      "dwell": -0.3158567,
+      "meter": -0.1628444
+    }
+  },
+  {
+    "id": "fresh-values-042",
+    "group": "fresh-values",
+    "heat": [
+      0.5197175,
+      0.3726257
+    ],
+    "fluid": {
+      "id": "fresh-values-042-flow",
+      "start": [
+        -0.4906433,
+        -0.2012888
+      ],
+      "stroke": 0.0790796,
+      "dwell": -0.093776,
+      "meter": -0.5748488
+    }
+  },
+  {
+    "id": "fresh-values-043",
+    "group": "fresh-values",
+    "heat": [
+      0.4363249,
+      0.6028765
+    ],
+    "fluid": {
+      "id": "fresh-values-043-flow",
+      "start": [
+        -0.5442479,
+        -0.4774508
+      ],
+      "stroke": -0.2407497,
+      "dwell": 0.4735185,
+      "meter": 0.3534819
+    }
+  },
+  {
+    "id": "fresh-values-044",
+    "group": "fresh-values",
+    "heat": [
+      0.2859195,
+      0.4331423
+    ],
+    "fluid": {
+      "id": "fresh-values-044-flow",
+      "start": [
+        0.4709192,
+        -0.426864
+      ],
+      "stroke": 0.0972371,
+      "dwell": -0.1502343,
+      "meter": -0.4692359
+    }
+  },
+  {
+    "id": "fresh-values-045",
+    "group": "fresh-values",
+    "heat": [
+      0.0700147,
+      0.2372443
+    ],
+    "fluid": {
+      "id": "fresh-values-045-flow",
+      "start": [
+        0.5573917,
+        0.3601994
+      ],
+      "stroke": 0.2165018,
+      "dwell": 0.6363167,
+      "meter": 0.4361711
+    }
+  },
+  {
+    "id": "fresh-values-046",
+    "group": "fresh-values",
+    "heat": [
+      0.0710238,
+      0.2709356
+    ],
+    "fluid": {
+      "id": "fresh-values-046-flow",
+      "start": [
+        0.3428336,
+        0.3641589
+      ],
+      "stroke": 0.0293608,
+      "dwell": 0.6174887,
+      "meter": 0.7760687
+    }
+  },
+  {
+    "id": "fresh-values-047",
+    "group": "fresh-values",
+    "heat": [
+      0.2165374,
+      0.2979202
+    ],
+    "fluid": {
+      "id": "fresh-values-047-flow",
+      "start": [
+        0.2600598,
+        0.232923
+      ],
+      "stroke": 0.0813619,
+      "dwell": -0.2607304,
+      "meter": 0.3466865
+    }
+  },
+  {
+    "id": "withheld-pairing-048",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5182613,
+      0.3390995
+    ],
+    "fluid": {
+      "id": "withheld-pairing-048-flow",
+      "start": [
+        0.4521798,
+        0.2123816
+      ],
+      "stroke": -0.3296549,
+      "dwell": 0.5502416,
+      "meter": 0.2408747
+    }
+  },
+  {
+    "id": "withheld-pairing-049",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4560647,
+      0.5953465
+    ],
+    "fluid": {
+      "id": "withheld-pairing-049-flow",
+      "start": [
+        0.5117688,
+        0.1377024
+      ],
+      "stroke": -0.1083239,
+      "dwell": 0.3718422,
+      "meter": -0.0276856
+    }
+  },
+  {
+    "id": "withheld-pairing-050",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4339962,
+      0.5771382
+    ],
+    "fluid": {
+      "id": "withheld-pairing-050-flow",
+      "start": [
+        0.5094807,
+        0.5170001
+      ],
+      "stroke": -0.2808547,
+      "dwell": 0.4763158,
+      "meter": 0.2138466
+    }
+  },
+  {
+    "id": "withheld-pairing-051",
+    "group": "withheld-pairing",
+    "heat": [
+      0.357406,
+      0.4129184
+    ],
+    "fluid": {
+      "id": "withheld-pairing-051-flow",
+      "start": [
+        0.4404582,
+        0.3592005
+      ],
+      "stroke": -0.4034323,
+      "dwell": 0.4411826,
+      "meter": -0.7853774
+    }
+  },
+  {
+    "id": "withheld-pairing-052",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3555008,
+      0.2884338
+    ],
+    "fluid": {
+      "id": "withheld-pairing-052-flow",
+      "start": [
+        0.3773187,
+        0.1263254
+      ],
+      "stroke": -0.0739846,
+      "dwell": -0.4554353,
+      "meter": 0.5323206
+    }
+  },
+  {
+    "id": "withheld-pairing-053",
+    "group": "withheld-pairing",
+    "heat": [
+      0.1479245,
+      0.1883049
+    ],
+    "fluid": {
+      "id": "withheld-pairing-053-flow",
+      "start": [
+        0.5018473,
+        0.3358524
+      ],
+      "stroke": -0.1284639,
+      "dwell": -0.166338,
+      "meter": 0.4494861
+    }
+  },
+  {
+    "id": "withheld-pairing-054",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3571486,
+      0.215745
+    ],
+    "fluid": {
+      "id": "withheld-pairing-054-flow",
+      "start": [
+        0.1306078,
+        0.1291729
+      ],
+      "stroke": -0.0402405,
+      "dwell": 0.2909253,
+      "meter": 0.6301228
+    }
+  },
+  {
+    "id": "withheld-pairing-055",
+    "group": "withheld-pairing",
+    "heat": [
+      0.6052404,
+      0.427133
+    ],
+    "fluid": {
+      "id": "withheld-pairing-055-flow",
+      "start": [
+        0.448963,
+        0.303649
+      ],
+      "stroke": -0.223856,
+      "dwell": 0.2495856,
+      "meter": -0.3889596
+    }
+  },
+  {
+    "id": "withheld-pairing-056",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5005506,
+      0.3615782
+    ],
+    "fluid": {
+      "id": "withheld-pairing-056-flow",
+      "start": [
+        0.2470496,
+        0.1886162
+      ],
+      "stroke": -0.3268761,
+      "dwell": -0.561909,
+      "meter": 0.7246217
+    }
+  },
+  {
+    "id": "withheld-pairing-057",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5530825,
+      0.4902319
+    ],
+    "fluid": {
+      "id": "withheld-pairing-057-flow",
+      "start": [
+        0.4573392,
+        0.4520535
+      ],
+      "stroke": -0.1424203,
+      "dwell": -0.3981249,
+      "meter": -0.2291794
+    }
+  },
+  {
+    "id": "withheld-pairing-058",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5693391,
+      0.3977379
+    ],
+    "fluid": {
+      "id": "withheld-pairing-058-flow",
+      "start": [
+        0.4093151,
+        0.3024975
+      ],
+      "stroke": -0.543004,
+      "dwell": 0.0471091,
+      "meter": -0.4732434
+    }
+  },
+  {
+    "id": "withheld-pairing-059",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2327793,
+      0.4143347
+    ],
+    "fluid": {
+      "id": "withheld-pairing-059-flow",
+      "start": [
+        0.3516084,
+        0.141033
+      ],
+      "stroke": -0.4432696,
+      "dwell": -0.3118979,
+      "meter": -0.7159101
+    }
+  },
+  {
+    "id": "withheld-pairing-060",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4089137,
+      0.3442229
+    ],
+    "fluid": {
+      "id": "withheld-pairing-060-flow",
+      "start": [
+        0.2705291,
+        0.3149961
+      ],
+      "stroke": -0.3792986,
+      "dwell": 0.384183,
+      "meter": 0.5809986
+    }
+  },
+  {
+    "id": "withheld-pairing-061",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4986788,
+      0.3258752
+    ],
+    "fluid": {
+      "id": "withheld-pairing-061-flow",
+      "start": [
+        0.5100499,
+        0.5154793
+      ],
+      "stroke": -0.560112,
+      "dwell": 0.6194575,
+      "meter": -0.1477067
+    }
+  },
+  {
+    "id": "withheld-pairing-062",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4393881,
+      0.2710499
+    ],
+    "fluid": {
+      "id": "withheld-pairing-062-flow",
+      "start": [
+        0.1746681,
+        0.0147888
+      ],
+      "stroke": -0.6752382,
+      "dwell": -0.3946348,
+      "meter": -0.5297994
+    }
+  },
+  {
+    "id": "withheld-pairing-063",
+    "group": "withheld-pairing",
+    "heat": [
+      0.4711005,
+      0.5204803
+    ],
+    "fluid": {
+      "id": "withheld-pairing-063-flow",
+      "start": [
+        0.3443156,
+        0.1153488
+      ],
+      "stroke": -0.0620562,
+      "dwell": -0.5466416,
+      "meter": -0.6038352
+    }
+  },
+  {
+    "id": "withheld-pairing-064",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2530704,
+      0.2670824
+    ],
+    "fluid": {
+      "id": "withheld-pairing-064-flow",
+      "start": [
+        0.1849015,
+        0.3381843
+      ],
+      "stroke": -0.6628599,
+      "dwell": -0.1443922,
+      "meter": -0.0678363
+    }
+  },
+  {
+    "id": "withheld-pairing-065",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3424836,
+      0.2170944
+    ],
+    "fluid": {
+      "id": "withheld-pairing-065-flow",
+      "start": [
+        0.1410855,
+        0.0786171
+      ],
+      "stroke": -0.0537982,
+      "dwell": -0.550767,
+      "meter": -0.7495398
+    }
+  },
+  {
+    "id": "withheld-pairing-066",
+    "group": "withheld-pairing",
+    "heat": [
+      0.0744697,
+      0.2567169
+    ],
+    "fluid": {
+      "id": "withheld-pairing-066-flow",
+      "start": [
+        0.4306827,
+        0.5222205
+      ],
+      "stroke": -0.5826564,
+      "dwell": -0.4115197,
+      "meter": -0.6760365
+    }
+  },
+  {
+    "id": "withheld-pairing-067",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3464077,
+      0.4696621
+    ],
+    "fluid": {
+      "id": "withheld-pairing-067-flow",
+      "start": [
+        0.1759623,
+        0.380434
+      ],
+      "stroke": -0.3195755,
+      "dwell": -0.384678,
+      "meter": -0.7849494
+    }
+  },
+  {
+    "id": "withheld-pairing-068",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3715873,
+      0.2473733
+    ],
+    "fluid": {
+      "id": "withheld-pairing-068-flow",
+      "start": [
+        0.5490678,
+        0.1753369
+      ],
+      "stroke": -0.5563106,
+      "dwell": 0.5178012,
+      "meter": -0.2310935
+    }
+  },
+  {
+    "id": "withheld-pairing-069",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3520498,
+      0.2905744
+    ],
+    "fluid": {
+      "id": "withheld-pairing-069-flow",
+      "start": [
+        0.3309501,
+        0.4158658
+      ],
+      "stroke": -0.3768741,
+      "dwell": -0.1146841,
+      "meter": -0.2731526
+    }
+  },
+  {
+    "id": "withheld-pairing-070",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3580579,
+      0.3539259
+    ],
+    "fluid": {
+      "id": "withheld-pairing-070-flow",
+      "start": [
+        0.5602577,
+        0.2698337
+      ],
+      "stroke": -0.3667904,
+      "dwell": 0.3396992,
+      "meter": -0.3860525
+    }
+  },
+  {
+    "id": "withheld-pairing-071",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2089036,
+      0.0545122
+    ],
+    "fluid": {
+      "id": "withheld-pairing-071-flow",
+      "start": [
+        0.1982004,
+        0.1280093
+      ],
+      "stroke": -0.3307842,
+      "dwell": 0.026196,
+      "meter": -0.687825
+    }
+  },
+  {
+    "id": "withheld-pairing-072",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5046177,
+      0.3319125
+    ],
+    "fluid": {
+      "id": "withheld-pairing-072-flow",
+      "start": [
+        0.5664955,
+        0.1662012
+      ],
+      "stroke": -0.0924958,
+      "dwell": 0.1424773,
+      "meter": 0.2173111
+    }
+  },
+  {
+    "id": "withheld-pairing-073",
+    "group": "withheld-pairing",
+    "heat": [
+      0.386302,
+      0.39436
+    ],
+    "fluid": {
+      "id": "withheld-pairing-073-flow",
+      "start": [
+        0.3761083,
+        0.2754569
+      ],
+      "stroke": -0.3050217,
+      "dwell": 0.0636605,
+      "meter": -0.0497128
+    }
+  },
+  {
+    "id": "withheld-pairing-074",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3738407,
+      0.2408929
+    ],
+    "fluid": {
+      "id": "withheld-pairing-074-flow",
+      "start": [
+        0.1447691,
+        0.141283
+      ],
+      "stroke": -0.5670522,
+      "dwell": 0.6211407,
+      "meter": 0.1665365
+    }
+  },
+  {
+    "id": "withheld-pairing-075",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2863829,
+      0.1369001
+    ],
+    "fluid": {
+      "id": "withheld-pairing-075-flow",
+      "start": [
+        0.1404344,
+        0.3209676
+      ],
+      "stroke": -0.0638453,
+      "dwell": 0.659171,
+      "meter": 0.7711324
+    }
+  },
+  {
+    "id": "withheld-pairing-076",
+    "group": "withheld-pairing",
+    "heat": [
+      0.0927346,
+      0.2395894
+    ],
+    "fluid": {
+      "id": "withheld-pairing-076-flow",
+      "start": [
+        0.1280145,
+        0.0800475
+      ],
+      "stroke": -0.5174663,
+      "dwell": -0.1875948,
+      "meter": 0.534417
+    }
+  },
+  {
+    "id": "withheld-pairing-077",
+    "group": "withheld-pairing",
+    "heat": [
+      0.425489,
+      0.52748
+    ],
+    "fluid": {
+      "id": "withheld-pairing-077-flow",
+      "start": [
+        0.3021595,
+        0.2120514
+      ],
+      "stroke": -0.1981857,
+      "dwell": -0.3604425,
+      "meter": -0.4266741
+    }
+  },
+  {
+    "id": "withheld-pairing-078",
+    "group": "withheld-pairing",
+    "heat": [
+      0.0683275,
+      0.2807585
+    ],
+    "fluid": {
+      "id": "withheld-pairing-078-flow",
+      "start": [
+        0.2777799,
+        0.2755454
+      ],
+      "stroke": -0.2279107,
+      "dwell": 0.2205458,
+      "meter": 0.1865483
+    }
+  },
+  {
+    "id": "withheld-pairing-079",
+    "group": "withheld-pairing",
+    "heat": [
+      0.5551888,
+      0.4957234
+    ],
+    "fluid": {
+      "id": "withheld-pairing-079-flow",
+      "start": [
+        0.3867546,
+        0.3081712
+      ],
+      "stroke": -0.6554463,
+      "dwell": 0.534382,
+      "meter": 0.335969
+    }
+  },
+  {
+    "id": "withheld-pairing-080",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3561546,
+      0.3879954
+    ],
+    "fluid": {
+      "id": "withheld-pairing-080-flow",
+      "start": [
+        0.2228119,
+        0.232987
+      ],
+      "stroke": -0.6622832,
+      "dwell": 0.4422503,
+      "meter": -0.3667175
+    }
+  },
+  {
+    "id": "withheld-pairing-081",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2024314,
+      0.1048726
+    ],
+    "fluid": {
+      "id": "withheld-pairing-081-flow",
+      "start": [
+        0.5227643,
+        0.324478
+      ],
+      "stroke": -0.2504766,
+      "dwell": 0.4766934,
+      "meter": -0.6032555
+    }
+  },
+  {
+    "id": "withheld-pairing-082",
+    "group": "withheld-pairing",
+    "heat": [
+      0.1620704,
+      0.121096
+    ],
+    "fluid": {
+      "id": "withheld-pairing-082-flow",
+      "start": [
+        0.4484159,
+        0.1495335
+      ],
+      "stroke": -0.0366986,
+      "dwell": -0.3189564,
+      "meter": -0.2877813
+    }
+  },
+  {
+    "id": "withheld-pairing-083",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3921215,
+      0.5060397
+    ],
+    "fluid": {
+      "id": "withheld-pairing-083-flow",
+      "start": [
+        0.236499,
+        0.3230571
+      ],
+      "stroke": -0.2123209,
+      "dwell": 0.5020241,
+      "meter": 0.785922
+    }
+  },
+  {
+    "id": "withheld-pairing-084",
+    "group": "withheld-pairing",
+    "heat": [
+      0.473458,
+      0.4157024
+    ],
+    "fluid": {
+      "id": "withheld-pairing-084-flow",
+      "start": [
+        0.3890053,
+        0.0233191
+      ],
+      "stroke": -0.4402962,
+      "dwell": -0.091463,
+      "meter": 0.4967226
+    }
+  },
+  {
+    "id": "withheld-pairing-085",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2764664,
+      0.481556
+    ],
+    "fluid": {
+      "id": "withheld-pairing-085-flow",
+      "start": [
+        0.5542112,
+        0.1200739
+      ],
+      "stroke": -0.0800914,
+      "dwell": 0.276146,
+      "meter": 0.1818119
+    }
+  },
+  {
+    "id": "withheld-pairing-086",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2133803,
+      0.0940931
+    ],
+    "fluid": {
+      "id": "withheld-pairing-086-flow",
+      "start": [
+        0.2345248,
+        0.0553135
+      ],
+      "stroke": -0.4441441,
+      "dwell": -0.1201751,
+      "meter": 0.3257958
+    }
+  },
+  {
+    "id": "withheld-pairing-087",
+    "group": "withheld-pairing",
+    "heat": [
+      0.200298,
+      0.3813482
+    ],
+    "fluid": {
+      "id": "withheld-pairing-087-flow",
+      "start": [
+        0.5584723,
+        0.2116009
+      ],
+      "stroke": -0.5663102,
+      "dwell": -0.4321001,
+      "meter": -0.4579054
+    }
+  },
+  {
+    "id": "withheld-pairing-088",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3635916,
+      0.38146
+    ],
+    "fluid": {
+      "id": "withheld-pairing-088-flow",
+      "start": [
+        0.2821571,
+        0.0772023
+      ],
+      "stroke": -0.6036526,
+      "dwell": 0.2810416,
+      "meter": -0.3374947
+    }
+  },
+  {
+    "id": "withheld-pairing-089",
+    "group": "withheld-pairing",
+    "heat": [
+      0.1896766,
+      0.2755156
+    ],
+    "fluid": {
+      "id": "withheld-pairing-089-flow",
+      "start": [
+        0.3716328,
+        0.2224005
+      ],
+      "stroke": -0.4090124,
+      "dwell": 0.4073497,
+      "meter": 0.4472077
+    }
+  },
+  {
+    "id": "withheld-pairing-090",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3918327,
+      0.3867905
+    ],
+    "fluid": {
+      "id": "withheld-pairing-090-flow",
+      "start": [
+        0.1531439,
+        0.1075317
+      ],
+      "stroke": -0.4089417,
+      "dwell": -0.4594246,
+      "meter": -0.6805697
+    }
+  },
+  {
+    "id": "withheld-pairing-091",
+    "group": "withheld-pairing",
+    "heat": [
+      0.469111,
+      0.5195488
+    ],
+    "fluid": {
+      "id": "withheld-pairing-091-flow",
+      "start": [
+        0.528976,
+        0.2951244
+      ],
+      "stroke": -0.5567771,
+      "dwell": 0.3934761,
+      "meter": -0.5523529
+    }
+  },
+  {
+    "id": "withheld-pairing-092",
+    "group": "withheld-pairing",
+    "heat": [
+      0.2149491,
+      0.1332667
+    ],
+    "fluid": {
+      "id": "withheld-pairing-092-flow",
+      "start": [
+        0.2319207,
+        0.2884944
+      ],
+      "stroke": -0.3605226,
+      "dwell": 0.2161311,
+      "meter": 0.860171
+    }
+  },
+  {
+    "id": "withheld-pairing-093",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3653375,
+      0.5128453
+    ],
+    "fluid": {
+      "id": "withheld-pairing-093-flow",
+      "start": [
+        0.2547528,
+        0.1496014
+      ],
+      "stroke": -0.167427,
+      "dwell": 0.18644,
+      "meter": 0.784851
+    }
+  },
+  {
+    "id": "withheld-pairing-094",
+    "group": "withheld-pairing",
+    "heat": [
+      0.3169738,
+      0.3678194
+    ],
+    "fluid": {
+      "id": "withheld-pairing-094-flow",
+      "start": [
+        0.2853259,
+        0.5096341
+      ],
+      "stroke": -0.6563249,
+      "dwell": 0.1367726,
+      "meter": 0.4013721
+    }
+  },
+  {
+    "id": "withheld-pairing-095",
+    "group": "withheld-pairing",
+    "heat": [
+      0.1709295,
+      0.2410633
+    ],
+    "fluid": {
+      "id": "withheld-pairing-095-flow",
+      "start": [
+        0.4902876,
+        0.3020901
+      ],
+      "stroke": -0.0132168,
+      "dwell": 0.3987216,
+      "meter": 0.4363704
+    }
+  }
+]

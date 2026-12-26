@@ -1,0 +1,514 @@
+[
+  {
+    "id": "new-numbers-000",
+    "start": [
+      -0.38,
+      -0.26
+    ],
+    "meter": -0.1
+  },
+  {
+    "id": "new-numbers-001",
+    "start": [
+      -0.46,
+      0.06
+    ],
+    "meter": 0.37
+  },
+  {
+    "id": "new-numbers-002",
+    "start": [
+      -0.38,
+      0.3
+    ],
+    "meter": 0.68
+  },
+  {
+    "id": "new-numbers-003",
+    "start": [
+      -0.18,
+      -0.62
+    ],
+    "meter": -0.26
+  },
+  {
+    "id": "new-numbers-004",
+    "start": [
+      -0.5,
+      0.62
+    ],
+    "meter": 0.22
+  },
+  {
+    "id": "new-numbers-005",
+    "start": [
+      0.5,
+      -0.46
+    ],
+    "meter": -0.25
+  },
+  {
+    "id": "new-numbers-006",
+    "start": [
+      -0.02,
+      -0.42
+    ],
+    "meter": -0.61
+  },
+  {
+    "id": "new-numbers-007",
+    "start": [
+      -0.34,
+      0.02
+    ],
+    "meter": -0.44
+  },
+  {
+    "id": "new-numbers-008",
+    "start": [
+      0.58,
+      -0.02
+    ],
+    "meter": -0.35
+  },
+  {
+    "id": "new-numbers-009",
+    "start": [
+      -0.54,
+      -0.22
+    ],
+    "meter": 0.01
+  },
+  {
+    "id": "new-numbers-010",
+    "start": [
+      -0.5,
+      0.38
+    ],
+    "meter": 0.1
+  },
+  {
+    "id": "new-numbers-011",
+    "start": [
+      -0.34,
+      0.38
+    ],
+    "meter": -0.09
+  },
+  {
+    "id": "new-numbers-012",
+    "start": [
+      0.58,
+      -0.3
+    ],
+    "meter": 0.14
+  },
+  {
+    "id": "new-numbers-013",
+    "start": [
+      -0.42,
+      0.54
+    ],
+    "meter": 0.52
+  },
+  {
+    "id": "new-numbers-014",
+    "start": [
+      -0.02,
+      -0.3
+    ],
+    "meter": 0.04
+  },
+  {
+    "id": "new-numbers-015",
+    "start": [
+      -0.3,
+      -0.58
+    ],
+    "meter": -0.49
+  },
+  {
+    "id": "new-numbers-016",
+    "start": [
+      0.3,
+      -0.58
+    ],
+    "meter": 0.21
+  },
+  {
+    "id": "new-numbers-017",
+    "start": [
+      -0.1,
+      -0.62
+    ],
+    "meter": -0.68
+  },
+  {
+    "id": "new-numbers-018",
+    "start": [
+      0.22,
+      -0.58
+    ],
+    "meter": 0.08
+  },
+  {
+    "id": "new-numbers-019",
+    "start": [
+      0.42,
+      -0.46
+    ],
+    "meter": 0.62
+  },
+  {
+    "id": "new-numbers-020",
+    "start": [
+      0.22,
+      -0.46
+    ],
+    "meter": -0.59
+  },
+  {
+    "id": "new-numbers-021",
+    "start": [
+      -0.26,
+      -0.62
+    ],
+    "meter": 0.04
+  },
+  {
+    "id": "new-numbers-022",
+    "start": [
+      -0.46,
+      0.3
+    ],
+    "meter": -0.33
+  },
+  {
+    "id": "new-numbers-023",
+    "start": [
+      0.5,
+      -0.06
+    ],
+    "meter": 0.67
+  },
+  {
+    "id": "new-numbers-024",
+    "start": [
+      -0.62,
+      -0.22
+    ],
+    "meter": 0.1
+  },
+  {
+    "id": "new-numbers-025",
+    "start": [
+      -0.62,
+      0.02
+    ],
+    "meter": -0.31
+  },
+  {
+    "id": "new-numbers-026",
+    "start": [
+      -0.62,
+      0.1
+    ],
+    "meter": 0.61
+  },
+  {
+    "id": "new-numbers-027",
+    "start": [
+      -0.5,
+      0.5
+    ],
+    "meter": 0.7
+  },
+  {
+    "id": "new-numbers-028",
+    "start": [
+      -0.38,
+      0.22
+    ],
+    "meter": 0.66
+  },
+  {
+    "id": "new-numbers-029",
+    "start": [
+      -0.38,
+      0.34
+    ],
+    "meter": -0.4
+  },
+  {
+    "id": "new-numbers-030",
+    "start": [
+      -0.1,
+      -0.46
+    ],
+    "meter": 0.52
+  },
+  {
+    "id": "new-numbers-031",
+    "start": [
+      -0.06,
+      -0.54
+    ],
+    "meter": -0.21
+  },
+  {
+    "id": "warm-warm-000",
+    "start": [
+      0.14,
+      0.58
+    ],
+    "meter": 0.14
+  },
+  {
+    "id": "warm-warm-001",
+    "start": [
+      0.22,
+      0.38
+    ],
+    "meter": -0.33
+  },
+  {
+    "id": "warm-warm-002",
+    "start": [
+      0.14,
+      0.34
+    ],
+    "meter": 0.59
+  },
+  {
+    "id": "warm-warm-003",
+    "start": [
+      0.5,
+      0.06
+    ],
+    "meter": 0.1
+  },
+  {
+    "id": "warm-warm-004",
+    "start": [
+      0.1,
+      0.42
+    ],
+    "meter": 0.58
+  },
+  {
+    "id": "warm-warm-005",
+    "start": [
+      0.58,
+      0.18
+    ],
+    "meter": -0.65
+  },
+  {
+    "id": "warm-warm-006",
+    "start": [
+      0.22,
+      0.46
+    ],
+    "meter": 0.2
+  },
+  {
+    "id": "warm-warm-007",
+    "start": [
+      0.1,
+      0.38
+    ],
+    "meter": 0.53
+  },
+  {
+    "id": "warm-warm-008",
+    "start": [
+      0.62,
+      0.14
+    ],
+    "meter": 0.27
+  },
+  {
+    "id": "warm-warm-009",
+    "start": [
+      0.18,
+      0.46
+    ],
+    "meter": -0.53
+  },
+  {
+    "id": "warm-warm-010",
+    "start": [
+      0.34,
+      0.18
+    ],
+    "meter": -0.62
+  },
+  {
+    "id": "warm-warm-011",
+    "start": [
+      0.46,
+      0.1
+    ],
+    "meter": -0.18
+  },
+  {
+    "id": "warm-warm-012",
+    "start": [
+      0.3,
+      0.62
+    ],
+    "meter": 0.03
+  },
+  {
+    "id": "warm-warm-013",
+    "start": [
+      0.62,
+      0.38
+    ],
+    "meter": -0.03
+  },
+  {
+    "id": "warm-warm-014",
+    "start": [
+      0.06,
+      0.3
+    ],
+    "meter": 0.63
+  },
+  {
+    "id": "warm-warm-015",
+    "start": [
+      0.1,
+      0.22
+    ],
+    "meter": 0.32
+  },
+  {
+    "id": "warm-warm-016",
+    "start": [
+      0.38,
+      0.22
+    ],
+    "meter": -0.32
+  },
+  {
+    "id": "warm-warm-017",
+    "start": [
+      0.54,
+      0.26
+    ],
+    "meter": -0.02
+  },
+  {
+    "id": "warm-warm-018",
+    "start": [
+      0.38,
+      0.06
+    ],
+    "meter": -0.59
+  },
+  {
+    "id": "warm-warm-019",
+    "start": [
+      0.06,
+      0.5
+    ],
+    "meter": 0.21
+  },
+  {
+    "id": "warm-warm-020",
+    "start": [
+      0.18,
+      0.38
+    ],
+    "meter": 0.19
+  },
+  {
+    "id": "warm-warm-021",
+    "start": [
+      0.3,
+      0.5
+    ],
+    "meter": -0.6
+  },
+  {
+    "id": "warm-warm-022",
+    "start": [
+      0.06,
+      0.58
+    ],
+    "meter": 0.35
+  },
+  {
+    "id": "warm-warm-023",
+    "start": [
+      0.34,
+      0.54
+    ],
+    "meter": -0.49
+  },
+  {
+    "id": "warm-warm-024",
+    "start": [
+      0.22,
+      0.62
+    ],
+    "meter": -0.62
+  },
+  {
+    "id": "warm-warm-025",
+    "start": [
+      0.26,
+      0.46
+    ],
+    "meter": -0.56
+  },
+  {
+    "id": "warm-warm-026",
+    "start": [
+      0.18,
+      0.42
+    ],
+    "meter": -0.09
+  },
+  {
+    "id": "warm-warm-027",
+    "start": [
+      0.26,
+      0.54
+    ],
+    "meter": -0.45
+  },
+  {
+    "id": "warm-warm-028",
+    "start": [
+      0.26,
+      0.5
+    ],
+    "meter": -0.67
+  },
+  {
+    "id": "warm-warm-029",
+    "start": [
+      0.14,
+      0.54
+    ],
+    "meter": 0.31
+  },
+  {
+    "id": "warm-warm-030",
+    "start": [
+      0.5,
+      0.38
+    ],
+    "meter": -0.23
+  },
+  {
+    "id": "warm-warm-031",
+    "start": [
+      0.34,
+      0.46
+    ],
+    "meter": -0.63
+  }
+]

@@ -1,0 +1,1002 @@
+{
+  "t-0000": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0001": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0002": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0003": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0004": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0005": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0006": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0007": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0008": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0009": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0010": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0011": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0012": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0013": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0014": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0015": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0016": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0017": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0018": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0019": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0020": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0021": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0022": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0023": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0024": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0025": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0026": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0027": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0028": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0029": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0030": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0031": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0032": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0033": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0034": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0035": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0036": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0037": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0038": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0039": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0040": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0041": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0042": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0043": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0044": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0045": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0046": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0047": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0048": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0049": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0050": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0051": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0052": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0053": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0054": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0055": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0056": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0057": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0058": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0059": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0060": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0061": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0062": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0063": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0064": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0065": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0066": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0067": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0068": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0069": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0070": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0071": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0072": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0073": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0074": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0075": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0076": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0077": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0078": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0079": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0080": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0081": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0082": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0083": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0084": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0085": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0086": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0087": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0088": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0089": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0090": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0091": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0092": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0093": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0094": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0095": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0096": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0097": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0098": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0099": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0100": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0101": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0102": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0103": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0104": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0105": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0106": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0107": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0108": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0109": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0110": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0111": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0112": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0113": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0114": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0115": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0116": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0117": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0118": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0119": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0120": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0121": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0122": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0123": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0124": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0125": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0126": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0127": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0128": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0129": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0130": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0131": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0132": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0133": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0134": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0135": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0136": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0137": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0138": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0139": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0140": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0141": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0142": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0143": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0144": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0145": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0146": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0147": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0148": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0149": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0150": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0151": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0152": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0153": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0154": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0155": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0156": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0157": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0158": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0159": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0160": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0161": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0162": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0163": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0164": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0165": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0166": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0167": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0168": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0169": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0170": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0171": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0172": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0173": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0174": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0175": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0176": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0177": {
+    "verdict": "irrelevant",
+    "request": null,
+    "follow": null
+  },
+  "t-0178": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0179": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0180": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0181": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0182": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0183": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0184": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0185": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0186": {
+    "verdict": "complement",
+    "request": null,
+    "follow": null
+  },
+  "t-0187": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0188": {
+    "verdict": "agree",
+    "request": null,
+    "follow": null
+  },
+  "t-0189": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0190": {
+    "verdict": "contradiction",
+    "request": "measure",
+    "follow": null
+  },
+  "t-0191": {
+    "verdict": "different-condition",
+    "request": "under-what",
+    "follow": null
+  },
+  "t-0192": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0193": {
+    "verdict": "changed",
+    "request": "when",
+    "follow": null
+  },
+  "t-0194": {
+    "verdict": "repeat",
+    "request": null,
+    "follow": null
+  },
+  "t-0195": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0196": {
+    "verdict": "different-entity",
+    "request": "which",
+    "follow": "measure"
+  },
+  "t-0197": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0198": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  },
+  "t-0199": {
+    "verdict": "incomplete",
+    "request": "measure",
+    "follow": "source"
+  }
+}

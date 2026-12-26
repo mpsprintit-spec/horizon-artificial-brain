@@ -1,0 +1,19 @@
+set -eu
+python3 - <<'PY'
+from pathlib import Path as P
+import json
+p=P('r/services/ai/runtime/iv_test.go').resolve()
+s=p.read_text().replace('d+"/"+arm+".json"','d+"/window-"+arm+".json"').replace('o := sense("T", ep, 1)','cue:="T";if arm=="absent"{cue="Y"};o := sense(cue,ep+"-separate",1)').replace('before := snap()', '''before := snap()
+                    recent:=0
+                    for _,trace:=range r.brain.BrainState.SensoryTraces{for _,field:=range trace.Fields{if slices.Equal(field.Population,ids("T")){recent++}}}''').replace('"prior": x.Answer','"recent_T":recent,"prior": x.Answer')
+s=s.replace('[]string{"replay", "restore", "oldpattern", "noB", "noedges", "measuredH", "shamH"}','[]string{"measuredH", "shamH"}').replace('sense("H", "fix", 1)','cue:="T";if mode=="shamH"{cue="Y"};sense(cue,"separate",1);sense("H", "fix", 1)').replace('c = 0\n\t\t\t\t}', 'c = 1\n\t\t\t\t}').replace('d+"/recheck.json"','d+"/window-H.json"')
+assert 'c = 0' not in s and 'recent_T' in s
+q=P('window.go').resolve();q.write_text(s);P('window-overlay.json').write_text(json.dumps({'Replace':{str(p):str(q)}}))
+PY
+GOFLAGS="-overlay=$PWD/window-overlay.json" bash build r win_bin
+for v in raw edge; do (
+ export IV=$PWD/new/$v
+ for a in absent refreshed;do ARM=$a ./win_bin -test.run '^TestCollaborative$' -test.v -test.timeout 60m >$IV/window-$a.log;done
+ ./win_bin -test.run '^TestIVRecall$' -test.v -test.timeout 60m >$IV/window-H.log
+) & done
+wait

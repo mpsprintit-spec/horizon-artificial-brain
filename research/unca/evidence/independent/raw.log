@@ -1,0 +1,7 @@
+=== RUN   TestIndependentRawSensor
+    unca_raw_sensor_test.go:110: raw arm=0 edgeAddresses=1 rankedFirst=[480 481 482 483] detector=[0.4471541240596298 0.46148136494784175] replayRecords=2 bytes=2148
+    unca_raw_sensor_test.go:110: raw arm=1 edgeAddresses=1 rankedFirst=[480 481 482 483] detector=[0.43738958057727867 0.46148136494784175] replayRecords=2 bytes=2148
+    unca_raw_sensor_test.go:113: raw first detector interaction=0.00976454348235 rankedChanged=false ablatedRankChanged=false
+--- PASS: TestIndependentRawSensor (15.99s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	16.011s

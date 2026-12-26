@@ -1,0 +1,4 @@
+set -e
+export GOMAXPROCS=4 GOMEMLIMIT=850MiB HORIZON_DISCOVERY_BIN=$PWD/$2
+cd $1
+bash research/autonomous-knowledge-discovery/run.sh build

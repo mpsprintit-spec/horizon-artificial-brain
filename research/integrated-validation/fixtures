@@ -1,0 +1,9 @@
+set -eu
+mkdir -p /tmp/historical/phase3
+echo "3d6e8c7be2a87d1a59a3e3651843bab2809a5d30f80b0a6ac169b44fe10920f3  $1" |sha256sum -c -
+cd /tmp/historical
+tar xf "$1" --strip-components=1 Horizon-UNCA-Phase-II/phase3-reproduction/{raw,edge}/{education/education-summary.json,single/single-summary.json} Horizon-UNCA-Phase-II/phase3-input Horizon-UNCA-Phase-II/start/{raw,edge}/{education,single}
+(cd phase3-input;sha256sum -c *.sha256; tar xf *zst -C ../phase3 --wildcards '*phase2-assets/*' '*protocol/restore_checkpoints.py')
+python3 phase3/protocol/restore_checkpoints.py phase3/phase2-assets phase2-restored
+cp -r start phase3-work
+for f in phase3-work/*/*/*.zst;do zstd -qd "$f";done

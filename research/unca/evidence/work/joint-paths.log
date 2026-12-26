@@ -1,0 +1,30 @@
+=== RUN   TestArchivedJointPaths
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=intact junction=1.25892184048 distal=0.517620617502
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-left junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-right junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=erase-distal junction=1.25892184048 distal=0.611534880006
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=erase-upstream junction=1.38710729808 distal=0.517620617502
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=intact junction=0.809839473669 distal=0.1824206775
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-left junction=0.528589075653 distal=0.142700626563
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-right junction=0.528589075602 distal=0.142700626553
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=erase-distal junction=0.809839473669 distal=0.226572448555
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=erase-upstream junction=0.963178151255 distal=0.1824206775
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=intact junction=1.25892184048 distal=0.42371192606
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-left junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-right junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=erase-distal junction=1.25892184048 distal=0.611534880006
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=erase-upstream junction=1.38710729808 distal=0.42371192606
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=intact junction=0.809839473669 distal=0.165723846344
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-left junction=0.528589075653 distal=0.142700626563
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-right junction=0.528589075602 distal=0.142700626553
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=erase-distal junction=0.809839473669 distal=0.226572448555
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=erase-upstream junction=0.963178151255 distal=0.165723846344
+    unca_paired_sensor_test.go:166: delay index=0 factual minus swapped by intervention=[0.09390869144201847 0 0 0 0 0.09390869144201847]
+    unca_paired_sensor_test.go:166: delay index=1 factual minus swapped by intervention=[0.016696831156695124 0 0 0 0 0.016696831156695124]
+--- PASS: TestArchivedJointPaths (43.78s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	43.800s

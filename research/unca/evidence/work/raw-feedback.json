@@ -1,0 +1,220 @@
+[
+  {
+    "arm": 0,
+    "sequence": 83155,
+    "wal_events": [
+      {
+        "track_contribution": "activation",
+        "session_id": "emit",
+        "modality": "simulator",
+        "source": "optical-bench",
+        "timestamp": "2026-11-14T00:01:56.185Z",
+        "sample_id": "emit",
+        "channel_states": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1,
+        "provenance": {}
+      },
+      {
+        "observed_feedback_to": "emit",
+        "session_id": "meter",
+        "modality": "simulator",
+        "source": "optical-bench",
+        "timestamp": "2026-11-14T00:01:57.185Z",
+        "sample_id": "meter",
+        "channel_states": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1,
+        "provenance": {}
+      }
+    ],
+    "pattern_id": 1174,
+    "observation": {
+      "stimulus": [
+        [
+          480,
+          481,
+          482,
+          483
+        ],
+        [
+          480,
+          487,
+          488,
+          489
+        ]
+      ],
+      "context": [
+        [
+          480,
+          481,
+          482,
+          483
+        ]
+      ]
+    },
+    "bindings": [
+      {
+        "version": 1,
+        "group": {
+          "edges": [
+            {
+              "source": 480,
+              "target": 480
+            }
+          ]
+        },
+        "observations": 1
+      }
+    ]
+  },
+  {
+    "arm": 1,
+    "sequence": 83155,
+    "wal_events": [
+      {
+        "track_contribution": "activation",
+        "session_id": "emit",
+        "modality": "simulator",
+        "source": "optical-bench",
+        "timestamp": "2026-11-14T00:01:56.185Z",
+        "sample_id": "emit",
+        "channel_states": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1,
+        "provenance": {}
+      },
+      {
+        "observed_feedback_to": "emit",
+        "session_id": "meter",
+        "modality": "simulator",
+        "source": "optical-bench",
+        "timestamp": "2026-11-14T00:01:57.185Z",
+        "sample_id": "meter",
+        "channel_states": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 1,
+        "provenance": {}
+      }
+    ],
+    "pattern_id": 1174,
+    "observation": {
+      "stimulus": [
+        [
+          480,
+          481,
+          482,
+          483
+        ],
+        [
+          480,
+          490,
+          491,
+          492
+        ]
+      ],
+      "context": [
+        [
+          480,
+          481,
+          482,
+          483
+        ]
+      ]
+    },
+    "bindings": [
+      {
+        "version": 1,
+        "group": {
+          "edges": [
+            {
+              "source": 480,
+              "target": 480
+            }
+          ]
+        },
+        "observations": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+set -eu
+python3 - <<'PY'
+from pathlib import Path as P
+import json
+p=P('r/services/ai/runtime/iv_test.go').resolve()
+s=p.read_text().replace('if arm == "learncut" {','if arm == "disabled" {').replace('th := think(1)\n\t\t\t\tlog("thought"','var th CognitiveOutput\n                log("thought"')
+assert 'var th CognitiveOutput' in s
+s=s.replace('d+"/"+arm+".json"', 'd+"/skip.json"')
+s=s.replace('[]string{"replay", "restore", "oldpattern", "noB", "noedges", "measuredH", "shamH"}','[]string{"measuredH", "shamH"}')
+s=s.replace('d+"/later.json"', 'd+"/"+os.Getenv("HSTAGE")+".json"').replace('d+"/recheck.json"','d+"/h-"+os.Getenv("HSTAGE")+".json"')
+s=s.replace('before, after, activity :=','var prior any; var errH float64; before, after, activity :=').replace('before = sum("H",','prior=r.activation.SnapshotState().ObservationPrediction; before = sum("H",').replace('sense("B", "fix", c)','errH=sense("B", "fix", c).State.PredictionError').replace('"activity": activity','"activity": activity,"prior":prior,"error":errH')
+assert 'errH=sense' in s and 'skip.json' in s
+q=P('extra_checks.go').resolve();q.write_text(s);P('more.json').write_text(json.dumps({'Replace':{str(p):str(q)}}))
+PY
+GOFLAGS="-overlay=$PWD/more.json" bash build r extra_bin
+for v in raw edge;do
+ export IV=$PWD/new/$v
+ ARM=learncut ./extra_bin -test.run '^TestCollaborative$' -test.v -test.timeout 60m >$IV/skip.log
+ for s in prior corrected later;do HSTAGE=$s ./extra_bin -test.run '^TestIVRecall$' -test.v -test.timeout 60m >$IV/h-$s.log;done
+done

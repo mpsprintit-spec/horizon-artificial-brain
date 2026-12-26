@@ -1,0 +1,14 @@
+set -eu
+export F_ROOT=$PWD/audit/$1 HORIZON_CONTINUITY_HELD_OUT=$PWD/audit/$1 HORIZON_CONTINUITY_PACKAGE=$PWD/$2 F_CP=$3 F_REF=$PWD/ev/f/decision GOMAXPROCS=1
+for v in raw edge; do
+ mkdir -p "$F_ROOT/$v"
+ ln -sf "$PWD/$2/$v/$3" "$F_ROOT/$v/$3"
+ python3 - "$F_ROOT/$v" "$3" <<'PY'
+import json,sys
+from pathlib import Path
+d=Path(sys.argv[1]);pops=json.load(open(d/sys.argv[2]))['brain']['populations']
+ids={p['projection_scope']['field']:[i['node_id'] for i in p['units']] for p in pops if p.get('projection_scope',{}).get('modality')=='continuity-measurement'}
+json.dump(ids,open(d/'ids.json','w'))
+PY
+done
+./recall -test.run '^Test(UnifiedContinuity|HorizonFundamental)$' -test.timeout 80m -test.v >$F_ROOT/log 2>&1

@@ -1,0 +1,19 @@
+set -eu
+python3 - <<'PY'
+from pathlib import Path as P
+import json,random
+p=P('r/services/ai/runtime/iv_test.go').resolve()
+rng=random.Random(1362)
+plan=[]
+for i in range(32):
+ plan.append(dict(change=bool(rng.getrandbits(1)),gap=rng.randrange(1,31),T=rng.randrange(17,24),B=rng.randrange(8,11),sign=rng.getrandbits(1),flip=bool(rng.getrandbits(1))))
+P('new/plan.json').write_text(json.dumps(plan,indent=2))
+s=p.read_text().split('func TestIVRecall')[0].replace('N := 8','var plan []struct{Change,Flip bool;Gap,T,B,Sign int};s1Read(t,d+"/../plan.json",&plan); N := 32').replace('fmt.Sprintf("iv%02d", i)','fmt.Sprintf("mix%02d", i)').replace('i%2 == 1','plan[i].Sign == 1').replace('9+i%2','plan[i].B').replace('15+i%3+i%2','plan[i].T-1').replace('if arm == "reverse" {\n\t\t\t\t\tteach','if plan[i].Flip {\n\t\t\t\t\tteach').replace('if arm == "swap" {','if !plan[i].Change {').replace('y := sense(a, ep, c)','at=at.Add(time.Duration(plan[i].Gap-1)*time.Millisecond); y := sense(a, ep, c)').replace('d+"/"+arm+".json"','d+"/mixed.json"').replace('if full && stage == "prior"','if stage == "prior"').replace('d+"/ivpop.json"','d+"/mixpop.json"')
+assert 'if plan[i].Flip' in s
+q=P('mixed.go').resolve();q.write_text(s);P('mix.json').write_text(json.dumps({'Replace':{str(p):str(q)}}))
+PY
+GOFLAGS="-overlay=$PWD/mix.json" bash build r mix_bin
+for v in raw edge; do
+ IV=$PWD/new/$v ARM=reverse ./mix_bin -test.run '^TestCollaborative$' -test.v -test.timeout 60m >new/$v/mixed.log &
+done
+wait

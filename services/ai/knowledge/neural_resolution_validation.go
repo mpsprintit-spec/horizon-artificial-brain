@@ -68,7 +68,11 @@ func validateNResolutionState(data []byte, enabled bool, version string) error {
 	if err := validateMetricDiagnosis(s.Last, metric); err != nil {
 		return err
 	}
-	if !enabled || len(s.Sources) != nDimensions || len(s.Features) > maxNFeatures || len(s.Witnesses) > maxNWitnesses {
+	featureLimit := maxNFeatures
+	if metric {
+		featureLimit = nCurriculumResearchFeatureCeiling // isolated research reader; growth requires explicit lesson strategy
+	}
+	if !enabled || len(s.Sources) != nDimensions || len(s.Features) > featureLimit || len(s.Witnesses) > maxNWitnesses {
 		return errors.New("invalid N contract or resource limits")
 	}
 	type edge struct {

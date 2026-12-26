@@ -1,8 +1,10 @@
 package runtime
 
 import (
+	"cmp"
 	"fmt"
 	"math"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -86,7 +88,7 @@ func sensorFieldScope(modality, kind string, scale int64) knowledge.ProjectionSc
 	return knowledge.ProjectionScope{Modality: modality, Field: kind, TemporalScaleNS: scale}
 }
 
-func (r *BrainRuntime) projectSensorFieldsLocked(sensor SensorObservation) ([]knowledge.SensoryFieldBinding, []knowledge.NodeID, error) {
+func (r *BrainRuntime) projectSensorFieldsLocked(sensor SensorObservation, responses map[knowledge.NodeID]float64) ([]knowledge.SensoryFieldBinding, []knowledge.NodeID, error) {
 	bindings := make([]knowledge.SensoryFieldBinding, 0, len(sensor.Fields))
 	ids := make([]knowledge.NodeID, 0, len(sensor.Fields)*4)
 	seen := make(map[knowledge.NodeID]struct{})
@@ -102,6 +104,7 @@ func (r *BrainRuntime) projectSensorFieldsLocked(sensor SensorObservation) ([]kn
 			Population: make([]knowledge.NodeID, 0, len(population.Units)),
 		}
 		for _, unit := range population.Units {
+			responses[unit.NodeID] = max(responses[unit.NodeID], unit.Activation)
 			binding.Population = append(binding.Population, unit.NodeID)
 			if _, exists := seen[unit.NodeID]; !exists {
 				seen[unit.NodeID] = struct{}{}
@@ -116,21 +119,24 @@ func (r *BrainRuntime) projectSensorFieldsLocked(sensor SensorObservation) ([]kn
 // Each field learns only its own predecessor in the same source/group and
 // coordinate system. Flattening whole scenes here would create all-to-all
 // temporal links and destroy the distinction between local bindings.
-func (r *BrainRuntime) learnSensorFieldsLocked(sensor SensorObservation, bindings []knowledge.SensoryFieldBinding, ids []knowledge.NodeID, predictionError float64) error {
+func (r *BrainRuntime) learnSensorFieldsLocked(sensor SensorObservation, bindings []knowledge.SensoryFieldBinding, ids []knowledge.NodeID, predictionError float64, bound bool, status string) error {
 	previous, found := r.brain.LastSensoryTrace(sensor.Source, sensor.Modality)
-	if found {
+	if found && (!bound || (sensor.Confidence > 0 && previous.Confidence > 0 && sensor.Provenance.CalibrationID == previous.CalibrationID && sensor.Provenance.Adapter == previous.Adapter)) {
 		byID := make(map[string]knowledge.SensoryFieldBinding, len(previous.Fields))
 		for _, field := range previous.Fields {
 			byID[field.FieldID] = field
 		}
 		for _, field := range bindings {
 			old, exists := byID[field.FieldID]
+			if bound && (!slices.Equal(old.Coordinates, field.Coordinates) || old.TemporalScaleNS != field.TemporalScaleNS) {
+				continue
+			}
 			if !exists || old.Kind != field.Kind || old.GroupID != field.GroupID || sensorFieldScope(sensor.Modality, old.Kind, old.TemporalScaleNS) != sensorFieldScope(sensor.Modality, field.Kind, field.TemporalScaleNS) {
 				continue
 			}
 			before := previous.Timestamp.Add(time.Duration(old.TemporalOffsetNS))
 			after := sensor.Timestamp.Add(time.Duration(field.TemporalOffsetNS))
-			if after.Before(before) {
+			if after.Before(before) || bound && !after.After(before) {
 				continue
 			}
 			if err := r.brain.ReinforceTransitionPopulation(old.Population, field.Population, before, after, 0.25); err != nil {
@@ -146,19 +152,69 @@ func (r *BrainRuntime) learnSensorFieldsLocked(sensor SensorObservation, binding
 	sort.SliceStable(windows, func(i, j int) bool { return windows[i].TemporalOffsetNS < windows[j].TemporalOffsetNS })
 	for _, field := range windows {
 		scope := sensorFieldScope(sensor.Modality, field.Kind, field.TemporalScaleNS)
-		if old, exists := lastWindow[scope]; exists && field.TemporalOffsetNS > old.TemporalOffsetNS {
+		if old, exists := lastWindow[scope]; exists && field.TemporalOffsetNS > old.TemporalOffsetNS && (!bound || sensor.Confidence > 0 && slices.Equal(field.Coordinates, old.Coordinates) && field.TemporalScaleNS == old.TemporalScaleNS) {
 			if err := r.brain.ReinforceTransitionPopulation(old.Population, field.Population, sensor.Timestamp.Add(time.Duration(old.TemporalOffsetNS)), sensor.Timestamp.Add(time.Duration(field.TemporalOffsetNS)), 0.25); err != nil {
 				return err
 			}
 		}
 		lastWindow[scope] = field
 	}
-	r.brain.RecordSensoryTrace(knowledge.SensoryExperienceTrace{
-		SampleID: sensor.SampleID, Source: sensor.Source, Modality: sensor.Modality, Timestamp: sensor.Timestamp.UTC(),
-		Confidence: sensor.Confidence, Adapter: sensor.Provenance.Adapter, CalibrationID: sensor.Provenance.CalibrationID,
-		ParentSampleIDs: append([]string(nil), sensor.Provenance.ParentSampleIDs...), Fields: bindings, PredictionError: predictionError,
-	})
+	trace := sensorExperienceTrace(sensor, bindings)
+	trace.ErrorStatus = status
+	trace.PredictionError = predictionError
+	r.brain.RecordSensoryTrace(trace)
 	r.lastObservationPopulation = append([]knowledge.NodeID(nil), ids...)
 	r.lastObservationAt = sensor.Timestamp.UTC()
 	return nil
+}
+
+func sensorExperienceTrace(sensor SensorObservation, bindings []knowledge.SensoryFieldBinding) knowledge.SensoryExperienceTrace {
+	return knowledge.SensoryExperienceTrace{
+		SampleID: sensor.SampleID, Source: sensor.Source, Modality: sensor.Modality, Timestamp: sensor.Timestamp.UTC(),
+		Confidence: sensor.Confidence, Adapter: sensor.Provenance.Adapter, CalibrationID: sensor.Provenance.CalibrationID,
+		ParentSampleIDs: sensor.Provenance.ParentSampleIDs, Fields: bindings,
+	}
+}
+
+// Canonical delivery order is not a physical sequence.
+func sortFields(fields []SensorField) {
+	slices.SortFunc(fields, func(a, b SensorField) int {
+		return cmp.Or(cmp.Compare(a.Kind, b.Kind), cmp.Compare(a.TemporalOffsetNS, b.TemporalOffsetNS), cmp.Compare(a.TemporalScaleNS, b.TemporalScaleNS), slices.Compare(a.Coordinates, b.Coordinates), slices.Compare(a.Values, b.Values), cmp.Compare(a.FieldID, b.FieldID))
+	})
+}
+
+// Each axis has reusable scalar prototypes. No joint scene prototype.
+func (r *BrainRuntime) boundData(s SensorObservation, fields []knowledge.SensoryFieldBinding) ([][]knowledge.NodeID, error) {
+	var data [][]knowledge.NodeID
+	for _, f := range fields {
+		if len(f.Coordinates) == 0 && f.TemporalOffsetNS == 0 && f.TemporalScaleNS == 0 {
+			continue
+		}
+		frame := slices.Clone(f.Population)
+		axis := func(name string, v float64) error {
+			p, err := r.brain.ProjectSensoryFieldAt(knowledge.NewNeuralVector([]float64{v}), knowledge.ProjectionScope{Modality: s.Modality, Field: "coordinate", Axis: name}, 1, 2, s.Timestamp)
+			if err != nil {
+				return err
+			}
+			for _, u := range p.Units {
+				frame = append(frame, u.NodeID)
+			}
+			return nil
+		}
+		for i, v := range f.Coordinates {
+			if err := axis(fmt.Sprint("x", i), v); err != nil {
+				return nil, err
+			}
+		}
+		if f.TemporalOffsetNS != 0 || f.TemporalScaleNS != 0 {
+			if err := axis("offset", float64(f.TemporalOffsetNS)/float64(time.Minute)); err != nil {
+				return nil, err
+			}
+			if err := axis("duration", float64(f.TemporalScaleNS)/float64(time.Minute)); err != nil {
+				return nil, err
+			}
+		}
+		data = append(data, frame)
+	}
+	return data, nil
 }

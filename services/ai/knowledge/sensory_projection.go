@@ -11,6 +11,7 @@ import (
 // Location and sample IDs belong to bindings, so the same physical factor
 // may be reused at different locations without merging their scene bindings.
 type ProjectionScope struct {
+	Axis            string `json:"axis,omitempty"`
 	Modality        string `json:"modality"`
 	Field           string `json:"field"`
 	TemporalScaleNS int64  `json:"temporal_scale_ns"`

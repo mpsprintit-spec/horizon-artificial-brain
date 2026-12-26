@@ -24,6 +24,8 @@ func supportedEventLogSchema(version int) bool {
 }
 
 type LoggedEvent struct {
+	ThoughtContinuationVersion int `json:"thought_continuation_version,omitempty"`
+	SensorFeedbackVersion     int                            `json:"sensor_feedback_version,omitempty"`
 	NativeControl             *NativeControlCommand          `json:"native_control,omitempty"`
 	RetiredCognition          json.RawMessage                `json:"cognitive_model,omitempty"`
 	CompositionPerception     *CompositionPerception         `json:"composition_perception,omitempty"`
@@ -417,6 +419,9 @@ func sensorIntentHash(intent LoggedEvent) (string, error) {
 // An orphan, interrupted, or mismatched pair is an error, not a successful
 // observation. A caller must recover from a known-good checkpoint/log.
 func ReadEventLog(path string) ([]LoggedEvent, error) {
+	return readEventSegment(path, 1)
+}
+func readEventSegment(path string, expected uint64) ([]LoggedEvent, error) {
 	file, err := os.Open(path)
 	if err != nil {
 		return nil, err
@@ -424,7 +429,6 @@ func ReadEventLog(path string) ([]LoggedEvent, error) {
 	defer file.Close()
 
 	var events []LoggedEvent
-	var expected uint64 = 1
 	type eventKey struct {
 		sequence  uint64
 		eventType string
@@ -785,7 +789,7 @@ func replayEventLogFromSequence(brainRuntime *BrainRuntime, events []LoggedEvent
 				return errors.New("cognitive think has no event")
 			}
 			brainRuntime.mu.Lock()
-			_, err := brainRuntime.cognitiveThinkAtLocked(logged.Event.Cycles, logged.Timestamp, true)
+			_, err := brainRuntime.cognitiveThinkVersionAtLocked(logged.Event.Cycles, logged.Timestamp, true, logged.ThoughtContinuationVersion)
 			brainRuntime.mu.Unlock()
 			if err != nil {
 				return err
@@ -799,7 +803,7 @@ func replayEventLogFromSequence(brainRuntime *BrainRuntime, events []LoggedEvent
 				// substrate before cognitive processing. Re-run the complete boundary,
 				// not only the downstream event with previously assigned node IDs.
 				orchestrator := NewCognitiveOrchestrator(brainRuntime)
-				if _, err := orchestrator.ProcessSensorObservation(*logged.Event.SensorObservation); err != nil {
+				if _, err := orchestrator.processSensorObservation(*logged.Event.SensorObservation, logged.SensorFeedbackVersion); err != nil {
 					return fmt.Errorf("replay sensor observation %q: %w", logged.Event.SensorObservation.SampleID, err)
 				}
 			} else {

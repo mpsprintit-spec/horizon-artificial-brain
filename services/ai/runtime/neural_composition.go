@@ -298,6 +298,9 @@ func (r *BrainRuntime) LearnCompositionWithDiagnosis(e knowledge.CompositionExpo
 		}
 		r.seq++
 		r.processedEvents[frozen.ID] = r.seq
+		if frozen.TrainingOnly {
+			return nil
+		}
 		if len(frozen.Input.Sequence) > 0 && (r.composition.SequenceObservedAt == nil || !frozen.Input.Scene.ObservedAt.Before(*r.composition.SequenceObservedAt)) {
 			r.composition.Words = frozen.Input.Words
 			r.composition.Sequence = frozen.Input.Sequence

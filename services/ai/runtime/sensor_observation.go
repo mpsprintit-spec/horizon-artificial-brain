@@ -14,7 +14,12 @@ import (
 // boundary. Numeric values are normalized to [-1, 1] by the sensor adapter;
 // labels and provenance remain metadata and never become neural identity.
 type SensorObservation struct {
-	CompositionScene *knowledge.CompositionScene `json:"composition_scene,omitempty"`
+	// Attribution metadata, deliberately excluded from NeuralVector and Fields.
+	LearnVerifiedConsequence bool                        `json:"learn_verified_consequence,omitempty"`
+	TrackContribution        string                      `json:"track_contribution,omitempty"`
+	ObservedFeedbackTo       string                      `json:"observed_feedback_to,omitempty"`
+	ConsumedPopulation       []knowledge.NodeID          `json:"consumed_population,omitempty"`
+	CompositionScene         *knowledge.CompositionScene `json:"composition_scene,omitempty"`
 	// NoiseTolerance is a declared maximum per-measurement-coordinate
 	// deviation for receptive-field recovery. Zero requires exact input.
 	NoiseTolerance     float64          `json:"noise_tolerance,omitempty"`
@@ -65,6 +70,10 @@ func (s SensorObservation) Clone() SensorObservation {
 // Validate rejects ambiguous or non-finite physical input before it reaches
 // the canonical brain. Numeric feature arrays are expected to be normalized.
 func (s SensorObservation) Validate() error {
+	if s.LearnVerifiedConsequence && (s.SessionID == "" || (s.TrackContribution == "forecast") == (s.ObservedFeedbackTo != "") ||
+		(s.ObservedFeedbackTo != "" && len(s.ConsumedPopulation) == 0)) {
+		return errors.New("verified learning requires an identified episode and a forecast or acknowledged measurement")
+	}
 	if s.CompositionScene != nil {
 		if err := s.CompositionScene.Validate(); err != nil {
 			return err
@@ -131,14 +140,32 @@ func (s SensorObservation) NeuralVector() (knowledge.NeuralVector, error) {
 // ProcessSensorObservation projects structured sensor state directly into the
 // canonical neural substrate. It deliberately bypasses lexical grounding:
 // numeric sensor channels must not be collapsed into a synthetic token.
+const (
+	scopedSensorFeedbackVersion = 1
+	orderedSensorBindingVersion = 2
+	boundVersion                = 3
+	continuityVersion           = 4
+	measuredCorrectionVersion   = 5
+)
+
 func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservation) (CognitiveInterpretation, error) {
+	version := scopedSensorFeedbackVersion
+	if len(sensor.Fields) > 0 {
+		version = measuredCorrectionVersion
+	}
+	return o.processSensorObservation(sensor, version)
+}
+
+func (o *CognitiveOrchestrator) processSensorObservation(sensor SensorObservation, feedbackVersion int) (CognitiveInterpretation, error) {
 	if o == nil || o.Runtime == nil || o.Runtime.brain == nil {
 		return CognitiveInterpretation{}, errors.New("cognitive orchestrator is not initialized")
 	}
+	delivery := sensor.Fields
 	sensor = sensor.Clone()
 	if err := sensor.Validate(); err != nil {
 		return CognitiveInterpretation{}, err
 	}
+
 	var vector knowledge.NeuralVector
 	var err error
 	if len(sensor.Fields) == 0 {
@@ -183,8 +210,28 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 			return processedSensor{}, fmt.Errorf("duplicate sensor sample ID %q", sensor.SampleID)
 		}
 
+		if sensor.TrackContribution != "" || sensor.ObservedFeedbackTo != "" {
+			if !r.dynamicsEncoding.HasEvidenceProvenance() {
+				return processedSensor{}, errors.New("credit requires current neural dynamics")
+			}
+			if err := r.activation.CheckContribution(sensor.SampleID, sensor.TrackContribution, sensor.ObservedFeedbackTo, sensor.Timestamp); err != nil {
+				return processedSensor{}, err
+			}
+			if sensor.LearnVerifiedConsequence && sensor.ObservedFeedbackTo != "" && !r.activation.ConfirmedEpisode(sensor.ObservedFeedbackTo, sensor.SessionID) {
+				return processedSensor{}, errors.New("verified consequence must match its forecast episode")
+			}
+			if sensor.ObservedFeedbackTo != "" && !r.activation.ConfirmedConsumption(sensor.ObservedFeedbackTo, sensor.ConsumedPopulation) {
+				return processedSensor{}, errors.New("no matching output receipt")
+			}
+		}
 		// Write the replayable sensor intent before mutating the neural substrate.
 		// A failed/uncertain journal append poisons this runtime until recovery.
+		if !r.dynamicsEncoding.HasObservedFeedback() {
+			feedbackVersion = 0
+		}
+		if feedbackVersion >= boundVersion {
+			sortFields(sensor.Fields)
+		}
 		journaled := r.eventLog != nil
 		var intentHash string
 		if journaled {
@@ -193,7 +240,8 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 				Timestamp: sensor.Timestamp.UTC(), Cycles: 1, SensorObservation: &sensor,
 			}
 			intent := LoggedEvent{
-				SchemaVersion: EventLogSchemaVersion, BrainIdentity: BrainIdentity, DynamicsEncoding: r.dynamicsEncoding, SurfaceEncoding: r.surfaceEncoding,
+				SensorFeedbackVersion: feedbackVersion,
+				SchemaVersion:         EventLogSchemaVersion, BrainIdentity: BrainIdentity, DynamicsEncoding: r.dynamicsEncoding, SurfaceEncoding: r.surfaceEncoding,
 				Sequence: r.seq + 1, Type: EventTypeSensorIntent,
 				Timestamp: sensor.Timestamp.UTC(), Event: cloneEvent(intentEvent),
 			}
@@ -225,9 +273,10 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 		}
 		var population knowledge.ProjectionPopulation
 		var bindings []knowledge.SensoryFieldBinding
+		responses := map[knowledge.NodeID]float64{}
 		var ids []knowledge.NodeID
 		if len(sensor.Fields) > 0 {
-			bindings, ids, err = r.projectSensorFieldsLocked(sensor)
+			bindings, ids, err = r.projectSensorFieldsLocked(sensor, responses)
 		} else {
 			population, err = r.brain.ProjectVectorPopulationWithDynamicsAt(vector, GroundingThreshold, 4, sensor.Timestamp, r.dynamicsEncoding, sensor.projectionTolerance())
 			for _, unit := range population.Units {
@@ -247,6 +296,61 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 			Timestamp: sensor.Timestamp.UTC(), Cycles: 1,
 			StimulusNodeIDs: ids, SensorObservation: &sensor,
 		}
+		if sensor.TrackContribution != "" || sensor.ObservedFeedbackTo != "" {
+			event.TrackContribution = sensor.TrackContribution
+			event.ObservedFeedbackTo = sensor.ObservedFeedbackTo
+			event.ConsumedPopulation = sensor.ConsumedPopulation
+			event.CreditVersion = 1
+			event.LearnVerifiedConsequence = sensor.LearnVerifiedConsequence
+			event.NeuralTrace = &knowledge.ObservationTrace{Stimulus: [][]knowledge.NodeID{ids}}
+		}
+		if feedbackVersion == orderedSensorBindingVersion && r.dynamicsEncoding.HasOrderedObservations() {
+			if data := orderedSensorBindings(bindings); len(data) > 0 {
+				if event.NeuralTrace == nil {
+					event.NeuralTrace = &knowledge.ObservationTrace{Stimulus: [][]knowledge.NodeID{ids}}
+				}
+				event.NeuralTrace.Data = data
+			}
+		}
+		if feedbackVersion >= boundVersion && r.dynamicsEncoding.HasOrderedObservations() {
+			data, err := r.boundData(sensor, bindings)
+			if err != nil {
+				r.markRecoveryRequiredLocked()
+				return processedSensor{}, fmt.Errorf("%w: role: %v", ErrRuntimeRecoveryRequired, err)
+			}
+			if feedbackVersion >= continuityVersion && sensor.SessionID != "" && sensor.Confidence > 0 && sensor.Provenance.Adapter != "" {
+				event.measuredCorrection = feedbackVersion == measuredCorrectionVersion
+				event.stream = knowledge.NativeDigest([]string{sensor.Source, sensor.Modality, sensor.Provenance.Adapter, sensor.Provenance.CalibrationID})
+				event.sample = sensor.SampleID
+				for _, f := range sensor.Fields {
+					if f.TemporalOffsetNS != 0 {
+						event.stream = ""
+						event.sample = ""
+						break
+					}
+				}
+			}
+			event.responses = responses
+			event.fields = bindings
+			if event.NeuralTrace == nil {
+				event.NeuralTrace = &knowledge.ObservationTrace{Stimulus: [][]knowledge.NodeID{ids}}
+			}
+			event.NeuralTrace.Data = data
+		}
+		var flatTrace *knowledge.SensoryExperienceTrace
+		if feedbackVersion == scopedSensorFeedbackVersion || feedbackVersion == orderedSensorBindingVersion || feedbackVersion >= boundVersion {
+			trace := sensorExperienceTrace(sensor, bindings)
+			if len(bindings) == 0 {
+				trace.Fields = []knowledge.SensoryFieldBinding{{
+					// A blank field ID is reserved for the adapter's flat contract.
+					// The widths identify the three coordinate sections independently.
+					Kind:   fmt.Sprintf("%d/%d/%d", len(sensor.ChannelStates), len(sensor.SpatialCoordinates), len(sensor.TemporalDelta)),
+					Values: vector.Values, Population: ids,
+				}}
+				flatTrace = &trace
+			}
+			event.observedMeasurements = r.brain.MeasurementFeedback(trace)
+		}
 		// The durable process record for journaled sensor input is the
 		// intent/commit pair, not a second standalone process record.
 		output, err := r.cognitiveProcessWithPersistenceLocked(event, false)
@@ -255,9 +359,13 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 			return processedSensor{}, fmt.Errorf("%w: sensor cognition: %v", ErrRuntimeRecoveryRequired, err)
 		}
 		if len(bindings) > 0 {
-			err = r.learnSensorFieldsLocked(sensor, bindings, ids, output.PredictionError)
+			err = r.learnSensorFieldsLocked(sensor, bindings, ids, output.PredictionError, feedbackVersion >= boundVersion, output.ErrorStatus)
 		} else {
 			err = r.learnObservedTransitionLocked(ids, event.Timestamp)
+			if err == nil && flatTrace != nil {
+				flatTrace.PredictionError = output.PredictionError
+				r.brain.RecordSensoryTrace(*flatTrace)
+			}
 		}
 		if err != nil {
 			r.markRecoveryRequiredLocked()
@@ -304,6 +412,18 @@ func (o *CognitiveOrchestrator) ProcessSensorObservation(sensor SensorObservatio
 		Source: sensor.Source, Modality: sensor.Modality, Timestamp: sensor.Timestamp.UTC(),
 	}}
 	if len(result.bindings) > 0 {
+		// Preserve adapter indexes without making transport order part of cognition.
+		if feedbackVersion >= boundVersion {
+			byID := map[string]knowledge.SensoryFieldBinding{}
+			for _, b := range result.bindings {
+				byID[b.FieldID] = b
+			}
+			restored := make([]knowledge.SensoryFieldBinding, len(delivery))
+			for i, f := range delivery {
+				restored[i] = byID[f.FieldID]
+			}
+			result.bindings = restored
+		}
 		interpretation.SensorBindings = knowledge.CloneSensoryTrace(knowledge.SensoryExperienceTrace{Fields: result.bindings}).Fields
 		interpretation.GroundedRepresentations = nil
 		for _, binding := range result.bindings {

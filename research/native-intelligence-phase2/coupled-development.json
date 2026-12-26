@@ -1,0 +1,458 @@
+[
+  {
+    "id": "coupled-development-000",
+    "group": "development",
+    "heat": [
+      0.528,
+      -0.358
+    ],
+    "fluid": {
+      "id": "development-000",
+      "group": "development",
+      "start": [
+        0.425,
+        -0.315
+      ],
+      "stroke": 0.09,
+      "dwell": 0.152,
+      "meter": -0.432
+    }
+  },
+  {
+    "id": "coupled-development-001",
+    "group": "development",
+    "heat": [
+      -0.276,
+      -0.501
+    ],
+    "fluid": {
+      "id": "development-001",
+      "group": "development",
+      "start": [
+        0.005,
+        -0.395
+      ],
+      "stroke": -0.171,
+      "dwell": -0.53,
+      "meter": 0.203
+    }
+  },
+  {
+    "id": "coupled-development-002",
+    "group": "development",
+    "heat": [
+      0.012,
+      -0.007
+    ],
+    "fluid": {
+      "id": "development-002",
+      "group": "development",
+      "start": [
+        -0.535,
+        -0.355
+      ],
+      "stroke": 0.09,
+      "dwell": 0.338,
+      "meter": -0.475
+    }
+  },
+  {
+    "id": "coupled-development-003",
+    "group": "development",
+    "heat": [
+      0.156,
+      -0.28
+    ],
+    "fluid": {
+      "id": "development-003",
+      "group": "development",
+      "start": [
+        -0.555,
+        0.065
+      ],
+      "stroke": 0.496,
+      "dwell": -0.189,
+      "meter": -0.099
+    }
+  },
+  {
+    "id": "coupled-development-004",
+    "group": "development",
+    "heat": [
+      -0.54,
+      0.513
+    ],
+    "fluid": {
+      "id": "development-004",
+      "group": "development",
+      "start": [
+        0.445,
+        -0.135
+      ],
+      "stroke": -0.287,
+      "dwell": 0.245,
+      "meter": -0.332
+    }
+  },
+  {
+    "id": "coupled-development-005",
+    "group": "development",
+    "heat": [
+      0.144,
+      -0.098
+    ],
+    "fluid": {
+      "id": "development-005",
+      "group": "development",
+      "start": [
+        -0.015,
+        -0.415
+      ],
+      "stroke": 0.38,
+      "dwell": 0.338,
+      "meter": 0.339
+    }
+  },
+  {
+    "id": "coupled-development-006",
+    "group": "development",
+    "heat": [
+      -0.36,
+      0.058
+    ],
+    "fluid": {
+      "id": "development-006",
+      "group": "development",
+      "start": [
+        -0.455,
+        0.345
+      ],
+      "stroke": 0.351,
+      "dwell": 0.121,
+      "meter": 0.509
+    }
+  },
+  {
+    "id": "coupled-development-007",
+    "group": "development",
+    "heat": [
+      0.3,
+      0.396
+    ],
+    "fluid": {
+      "id": "development-007",
+      "group": "development",
+      "start": [
+        -0.275,
+        -0.375
+      ],
+      "stroke": -0.693,
+      "dwell": -0.654,
+      "meter": 0.585
+    }
+  },
+  {
+    "id": "coupled-development-008",
+    "group": "development",
+    "heat": [
+      -0.528,
+      -0.358
+    ],
+    "fluid": {
+      "id": "development-008",
+      "group": "development",
+      "start": [
+        0.185,
+        -0.515
+      ],
+      "stroke": -0.084,
+      "dwell": -0.406,
+      "meter": 0.183
+    }
+  },
+  {
+    "id": "coupled-development-009",
+    "group": "development",
+    "heat": [
+      -0.144,
+      0.357
+    ],
+    "fluid": {
+      "id": "development-009",
+      "group": "development",
+      "start": [
+        -0.415,
+        -0.175
+      ],
+      "stroke": -0.403,
+      "dwell": 0.059,
+      "meter": -0.6
+    }
+  },
+  {
+    "id": "coupled-development-010",
+    "group": "development",
+    "heat": [
+      -0.192,
+      -0.28
+    ],
+    "fluid": {
+      "id": "development-010",
+      "group": "development",
+      "start": [
+        0.525,
+        -0.495
+      ],
+      "stroke": -0.693,
+      "dwell": -0.189,
+      "meter": -0.158
+    }
+  },
+  {
+    "id": "coupled-development-011",
+    "group": "development",
+    "heat": [
+      -0.408,
+      -0.54
+    ],
+    "fluid": {
+      "id": "development-011",
+      "group": "development",
+      "start": [
+        0.125,
+        -0.315
+      ],
+      "stroke": 0.264,
+      "dwell": -0.158,
+      "meter": -0.446
+    }
+  },
+  {
+    "id": "coupled-development-012",
+    "group": "development",
+    "heat": [
+      -0.18,
+      -0.371
+    ],
+    "fluid": {
+      "id": "development-012",
+      "group": "development",
+      "start": [
+        0.365,
+        -0.455
+      ],
+      "stroke": -0.345,
+      "dwell": -0.468,
+      "meter": 0.44
+    }
+  },
+  {
+    "id": "coupled-development-013",
+    "group": "development",
+    "heat": [
+      0.384,
+      -0.371
+    ],
+    "fluid": {
+      "id": "development-013",
+      "group": "development",
+      "start": [
+        -0.415,
+        -0.555
+      ],
+      "stroke": 0.525,
+      "dwell": -0.251,
+      "meter": -0.618
+    }
+  },
+  {
+    "id": "coupled-development-014",
+    "group": "development",
+    "heat": [
+      0.516,
+      -0.189
+    ],
+    "fluid": {
+      "id": "development-014",
+      "group": "development",
+      "start": [
+        0.505,
+        -0.435
+      ],
+      "stroke": -0.316,
+      "dwell": -0.22,
+      "meter": -0.669
+    }
+  },
+  {
+    "id": "coupled-development-015",
+    "group": "development",
+    "heat": [
+      0.0,
+      -0.267
+    ],
+    "fluid": {
+      "id": "development-015",
+      "group": "development",
+      "start": [
+        -0.175,
+        -0.015
+      ],
+      "stroke": 0.38,
+      "dwell": -0.499,
+      "meter": 0.443
+    }
+  },
+  {
+    "id": "coupled-development-016",
+    "group": "development",
+    "heat": [
+      -0.228,
+      0.188
+    ],
+    "fluid": {
+      "id": "development-016",
+      "group": "development",
+      "start": [
+        -0.215,
+        -0.175
+      ],
+      "stroke": 0.612,
+      "dwell": -0.592,
+      "meter": 0.226
+    }
+  },
+  {
+    "id": "coupled-development-017",
+    "group": "development",
+    "heat": [
+      -0.408,
+      0.045
+    ],
+    "fluid": {
+      "id": "development-017",
+      "group": "development",
+      "start": [
+        -0.495,
+        0.365
+      ],
+      "stroke": -0.374,
+      "dwell": 0.493,
+      "meter": -0.331
+    }
+  },
+  {
+    "id": "coupled-development-018",
+    "group": "development",
+    "heat": [
+      -0.3,
+      0.136
+    ],
+    "fluid": {
+      "id": "development-018",
+      "group": "development",
+      "start": [
+        -0.255,
+        0.165
+      ],
+      "stroke": -0.113,
+      "dwell": 0.245,
+      "meter": -0.439
+    }
+  },
+  {
+    "id": "coupled-development-019",
+    "group": "development",
+    "heat": [
+      0.36,
+      0.123
+    ],
+    "fluid": {
+      "id": "development-019",
+      "group": "development",
+      "start": [
+        0.545,
+        -0.315
+      ],
+      "stroke": -0.345,
+      "dwell": -0.561,
+      "meter": -0.406
+    }
+  },
+  {
+    "id": "coupled-development-020",
+    "group": "development",
+    "heat": [
+      -0.072,
+      0.357
+    ],
+    "fluid": {
+      "id": "development-020",
+      "group": "development",
+      "start": [
+        0.505,
+        -0.395
+      ],
+      "stroke": -0.461,
+      "dwell": 0.369,
+      "meter": 0.298
+    }
+  },
+  {
+    "id": "coupled-development-021",
+    "group": "development",
+    "heat": [
+      0.228,
+      -0.241
+    ],
+    "fluid": {
+      "id": "development-021",
+      "group": "development",
+      "start": [
+        -0.195,
+        0.425
+      ],
+      "stroke": 0.148,
+      "dwell": 0.4,
+      "meter": 0.596
+    }
+  },
+  {
+    "id": "coupled-development-022",
+    "group": "development",
+    "heat": [
+      -0.12,
+      -0.501
+    ],
+    "fluid": {
+      "id": "development-022",
+      "group": "development",
+      "start": [
+        0.505,
+        -0.475
+      ],
+      "stroke": 0.119,
+      "dwell": 0.059,
+      "meter": 0.47
+    }
+  },
+  {
+    "id": "coupled-development-023",
+    "group": "development",
+    "heat": [
+      0.228,
+      -0.033
+    ],
+    "fluid": {
+      "id": "development-023",
+      "group": "development",
+      "start": [
+        -0.355,
+        -0.335
+      ],
+      "stroke": -0.142,
+      "dwell": -0.623,
+      "meter": 0.617
+    }
+  }
+]

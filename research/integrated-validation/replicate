@@ -1,0 +1,29 @@
+set -eu
+export GOMAXPROCS=2 GOMEMLIMIT=500MiB TEMPORAL=0 JOINT=1 F_NO_SCENE=1
+: "${FIXTURE:?Set FIXTURE to absolute path of verified historical archive}"
+bash fixtures "$FIXTURE"
+bash build r cand
+ln -s cand recall
+ln -s cand iv
+GROW=$PWD/new/growth.json go -C r test -count=1 ./services/ai/{activation,learning,knowledge} >new/unit2.log
+for v in raw edge;do
+ UC_START=$PWD/proof/life/$v/after-day.json UC_DIR=$PWD/new/$v ./cand -test.run '^TestUnifiedTrace$' -test.v -test.timeout 60m >new/$v/trace.log
+ for a in main none swap other cut pat both unrelated reset learncut reverse;do
+  IV=$PWD/new/$v ARM=$a ./iv -test.run '^TestCollaborative$' -test.v -test.timeout 45m >new/$v/$a.log
+ done
+ IV=$PWD/new/$v ./cand -test.run '^TestIVRecall$' -test.timeout 45m -test.v >new/$v/recheck.log
+done
+bash ledger
+for s in measured prior corrected later;do
+ name=iv-$s
+ if [ "$s" = measured ];then name=baseline;fi
+ bash probe "$name" new "$s.json"
+ for v in raw edge;do bash ivstage "$s" "$v";done
+done
+python3 analyse.py
+python3 finish.py
+bash aligned
+bash extra_checks
+bash window
+bash mixed
+python3 detail.py

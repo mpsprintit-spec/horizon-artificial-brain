@@ -1,0 +1,902 @@
+[
+  {
+    "id": "lesson-000",
+    "start": [
+      -0.2,
+      -0.08
+    ],
+    "meter": -0.43,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-001",
+    "start": [
+      -0.28,
+      -0.52
+    ],
+    "meter": 0.41,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-002",
+    "start": [
+      0.56,
+      -0.44
+    ],
+    "meter": 0.24,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-003",
+    "start": [
+      -0.52,
+      0.44
+    ],
+    "meter": -0.69,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-004",
+    "start": [
+      -0.24,
+      0.12
+    ],
+    "meter": -0.41,
+    "role": "check"
+  },
+  {
+    "id": "lesson-005",
+    "start": [
+      -0.56,
+      0.44
+    ],
+    "meter": 0.03,
+    "role": "check"
+  },
+  {
+    "id": "lesson-006",
+    "start": [
+      -0.56,
+      0.56
+    ],
+    "meter": 0.36,
+    "role": "check"
+  },
+  {
+    "id": "lesson-007",
+    "start": [
+      -0.08,
+      0.4
+    ],
+    "meter": 0.54,
+    "role": "check"
+  },
+  {
+    "id": "lesson-008",
+    "start": [
+      -0.48,
+      0.56
+    ],
+    "meter": 0.38,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-009",
+    "start": [
+      -0.16,
+      0.36
+    ],
+    "meter": -0.08,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-010",
+    "start": [
+      -0.44,
+      0.04
+    ],
+    "meter": 0.04,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-011",
+    "start": [
+      -0.52,
+      0.36
+    ],
+    "meter": -0.69,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-012",
+    "start": [
+      0.08,
+      -0.52
+    ],
+    "meter": -0.7,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-013",
+    "start": [
+      0.52,
+      -0.04
+    ],
+    "meter": -0.32,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-014",
+    "start": [
+      -0.4,
+      0.48
+    ],
+    "meter": -0.57,
+    "role": "check"
+  },
+  {
+    "id": "lesson-015",
+    "start": [
+      0.4,
+      -0.48
+    ],
+    "meter": -0.18,
+    "role": "check"
+  },
+  {
+    "id": "lesson-016",
+    "start": [
+      -0.28,
+      0.2
+    ],
+    "meter": -0.47,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-017",
+    "start": [
+      -0.44,
+      0.32
+    ],
+    "meter": 0.06,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-018",
+    "start": [
+      -0.08,
+      0.32
+    ],
+    "meter": -0.63,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-019",
+    "start": [
+      -0.36,
+      -0.24
+    ],
+    "meter": -0.41,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-020",
+    "start": [
+      0.16,
+      -0.44
+    ],
+    "meter": 0.1,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-021",
+    "start": [
+      0.28,
+      -0.24
+    ],
+    "meter": -0.49,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-022",
+    "start": [
+      -0.24,
+      -0.04
+    ],
+    "meter": -0.52,
+    "role": "check"
+  },
+  {
+    "id": "lesson-023",
+    "start": [
+      0.52,
+      -0.52
+    ],
+    "meter": 0.7,
+    "role": "check"
+  },
+  {
+    "id": "lesson-024",
+    "start": [
+      0.32,
+      -0.08
+    ],
+    "meter": -0.36,
+    "role": "check"
+  },
+  {
+    "id": "lesson-025",
+    "start": [
+      0.36,
+      -0.16
+    ],
+    "meter": 0.21,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-026",
+    "start": [
+      0.0,
+      -0.32
+    ],
+    "meter": 0.01,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-027",
+    "start": [
+      -0.08,
+      -0.2
+    ],
+    "meter": -0.52,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-028",
+    "start": [
+      -0.32,
+      -0.04
+    ],
+    "meter": 0.31,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-029",
+    "start": [
+      -0.4,
+      0.28
+    ],
+    "meter": 0.0,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-030",
+    "start": [
+      -0.44,
+      -0.12
+    ],
+    "meter": -0.58,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-031",
+    "start": [
+      0.56,
+      -0.08
+    ],
+    "meter": 0.01,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-032",
+    "start": [
+      -0.44,
+      -0.28
+    ],
+    "meter": -0.29,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-033",
+    "start": [
+      -0.04,
+      0.16
+    ],
+    "meter": 0.65,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-034",
+    "start": [
+      0.52,
+      -0.44
+    ],
+    "meter": -0.67,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-035",
+    "start": [
+      -0.2,
+      0.48
+    ],
+    "meter": 0.22,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-036",
+    "start": [
+      -0.32,
+      -0.12
+    ],
+    "meter": 0.44,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-037",
+    "start": [
+      -0.4,
+      0.0
+    ],
+    "meter": 0.21,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-038",
+    "start": [
+      -0.48,
+      0.6
+    ],
+    "meter": 0.6,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-039",
+    "start": [
+      -0.12,
+      0.04
+    ],
+    "meter": -0.43,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-040",
+    "start": [
+      0.24,
+      -0.12
+    ],
+    "meter": -0.03,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-041",
+    "start": [
+      -0.12,
+      -0.4
+    ],
+    "meter": 0.3,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-042",
+    "start": [
+      -0.12,
+      0.52
+    ],
+    "meter": -0.17,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-043",
+    "start": [
+      0.0,
+      -0.48
+    ],
+    "meter": 0.46,
+    "role": "check"
+  },
+  {
+    "id": "lesson-044",
+    "start": [
+      0.36,
+      -0.32
+    ],
+    "meter": -0.01,
+    "role": "check"
+  },
+  {
+    "id": "lesson-045",
+    "start": [
+      -0.32,
+      0.24
+    ],
+    "meter": -0.01,
+    "role": "check"
+  },
+  {
+    "id": "lesson-046",
+    "start": [
+      -0.6,
+      -0.2
+    ],
+    "meter": 0.21,
+    "role": "check"
+  },
+  {
+    "id": "lesson-047",
+    "start": [
+      -0.24,
+      0.24
+    ],
+    "meter": -0.45,
+    "role": "check"
+  },
+  {
+    "id": "lesson-048",
+    "start": [
+      -0.24,
+      -0.08
+    ],
+    "meter": -0.47,
+    "role": "check"
+  },
+  {
+    "id": "lesson-049",
+    "start": [
+      0.6,
+      -0.36
+    ],
+    "meter": -0.21,
+    "role": "check"
+  },
+  {
+    "id": "lesson-050",
+    "start": [
+      -0.24,
+      -0.52
+    ],
+    "meter": 0.39,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-051",
+    "start": [
+      -0.36,
+      0.28
+    ],
+    "meter": -0.4,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-052",
+    "start": [
+      0.4,
+      -0.56
+    ],
+    "meter": -0.3,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-053",
+    "start": [
+      -0.56,
+      0.24
+    ],
+    "meter": 0.5,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-054",
+    "start": [
+      0.44,
+      -0.48
+    ],
+    "meter": 0.44,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-055",
+    "start": [
+      0.44,
+      -0.4
+    ],
+    "meter": -0.68,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-056",
+    "start": [
+      0.04,
+      -0.56
+    ],
+    "meter": 0.65,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-057",
+    "start": [
+      0.36,
+      -0.48
+    ],
+    "meter": 0.24,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-058",
+    "start": [
+      -0.44,
+      0.16
+    ],
+    "meter": 0.31,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-059",
+    "start": [
+      -0.2,
+      -0.32
+    ],
+    "meter": 0.05,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-060",
+    "start": [
+      0.52,
+      -0.56
+    ],
+    "meter": -0.35,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-061",
+    "start": [
+      0.6,
+      -0.56
+    ],
+    "meter": 0.33,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-062",
+    "start": [
+      -0.48,
+      0.0
+    ],
+    "meter": 0.07,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-063",
+    "start": [
+      0.48,
+      -0.04
+    ],
+    "meter": -0.5,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-064",
+    "start": [
+      0.24,
+      -0.56
+    ],
+    "meter": -0.11,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-065",
+    "start": [
+      0.28,
+      -0.52
+    ],
+    "meter": -0.29,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-066",
+    "start": [
+      0.24,
+      -0.28
+    ],
+    "meter": 0.37,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-067",
+    "start": [
+      -0.44,
+      0.6
+    ],
+    "meter": 0.4,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-068",
+    "start": [
+      0.48,
+      -0.32
+    ],
+    "meter": -0.54,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-069",
+    "start": [
+      0.24,
+      -0.16
+    ],
+    "meter": -0.35,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-070",
+    "start": [
+      -0.28,
+      0.0
+    ],
+    "meter": -0.46,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-071",
+    "start": [
+      -0.36,
+      0.12
+    ],
+    "meter": -0.19,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-072",
+    "start": [
+      0.4,
+      -0.24
+    ],
+    "meter": 0.51,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-073",
+    "start": [
+      0.56,
+      -0.4
+    ],
+    "meter": 0.17,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-074",
+    "start": [
+      -0.56,
+      0.12
+    ],
+    "meter": -0.27,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-075",
+    "start": [
+      0.44,
+      -0.12
+    ],
+    "meter": -0.54,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-076",
+    "start": [
+      -0.6,
+      0.6
+    ],
+    "meter": 0.1,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-077",
+    "start": [
+      -0.16,
+      -0.44
+    ],
+    "meter": 0.17,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-078",
+    "start": [
+      -0.2,
+      -0.52
+    ],
+    "meter": -0.49,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-079",
+    "start": [
+      0.24,
+      -0.04
+    ],
+    "meter": -0.08,
+    "role": "fit"
+  },
+  {
+    "id": "lesson-080",
+    "start": [
+      0.0,
+      -0.56
+    ],
+    "meter": 0.49,
+    "role": "check"
+  },
+  {
+    "id": "lesson-081",
+    "start": [
+      -0.16,
+      0.08
+    ],
+    "meter": -0.48,
+    "role": "check"
+  },
+  {
+    "id": "lesson-082",
+    "start": [
+      -0.24,
+      0.28
+    ],
+    "meter": -0.63,
+    "role": "check"
+  },
+  {
+    "id": "lesson-083",
+    "start": [
+      0.6,
+      -0.04
+    ],
+    "meter": 0.7,
+    "role": "check"
+  },
+  {
+    "id": "lesson-084",
+    "start": [
+      -0.16,
+      0.28
+    ],
+    "meter": -0.11,
+    "role": "check"
+  },
+  {
+    "id": "lesson-085",
+    "start": [
+      -0.48,
+      0.24
+    ],
+    "meter": -0.32,
+    "role": "check"
+  },
+  {
+    "id": "lesson-086",
+    "start": [
+      -0.56,
+      0.2
+    ],
+    "meter": -0.23,
+    "role": "check"
+  },
+  {
+    "id": "lesson-087",
+    "start": [
+      0.16,
+      -0.4
+    ],
+    "meter": 0.59,
+    "role": "check"
+  },
+  {
+    "id": "lesson-088",
+    "start": [
+      -0.6,
+      -0.12
+    ],
+    "meter": 0.35,
+    "role": "check"
+  },
+  {
+    "id": "lesson-089",
+    "start": [
+      0.28,
+      -0.32
+    ],
+    "meter": 0.0,
+    "role": "check"
+  },
+  {
+    "id": "lesson-090",
+    "start": [
+      -0.52,
+      -0.16
+    ],
+    "meter": -0.35,
+    "role": "check"
+  },
+  {
+    "id": "lesson-091",
+    "start": [
+      -0.56,
+      0.16
+    ],
+    "meter": -0.58,
+    "role": "check"
+  },
+  {
+    "id": "lesson-092",
+    "start": [
+      0.36,
+      -0.08
+    ],
+    "meter": 0.49,
+    "role": "check"
+  },
+  {
+    "id": "lesson-093",
+    "start": [
+      -0.4,
+      -0.24
+    ],
+    "meter": -0.26,
+    "role": "check"
+  },
+  {
+    "id": "lesson-094",
+    "start": [
+      0.12,
+      -0.44
+    ],
+    "meter": -0.25,
+    "role": "check"
+  },
+  {
+    "id": "lesson-095",
+    "start": [
+      -0.08,
+      0.2
+    ],
+    "meter": -0.23,
+    "role": "check"
+  },
+  {
+    "id": "lesson-096",
+    "start": [
+      0.6,
+      -0.32
+    ],
+    "meter": 0.53,
+    "role": "check"
+  },
+  {
+    "id": "lesson-097",
+    "start": [
+      -0.16,
+      -0.32
+    ],
+    "meter": -0.7,
+    "role": "check"
+  },
+  {
+    "id": "lesson-098",
+    "start": [
+      0.32,
+      -0.2
+    ],
+    "meter": -0.61,
+    "role": "check"
+  },
+  {
+    "id": "lesson-099",
+    "start": [
+      -0.08,
+      0.16
+    ],
+    "meter": -0.56,
+    "role": "check"
+  }
+]

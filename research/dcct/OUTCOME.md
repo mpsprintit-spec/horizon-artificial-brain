@@ -1,0 +1,9 @@
+# Sensitivity of the observed forecast
+
+Exploratory follow-up to the crossed preview test. Use both parents and the corresponding factual checkpoint one simulated second after the actual meter. Hold external cue, clock, starting state and plasticity fixed. For each nonzero producer test three separate cuts as in PROTOCOL.md. Also cut all producers, all producers whose receivers do not appear as a transmitting source in the first prediction step, and every event in that prediction step. The structural group is defined for diagnosis only. The last intervention is an independent bottleneck test without a producer estimate. Use the actual event ID in every address.
+
+Report activation, later pulses, forecast and the assessment returned at the observed boundary. Never infer a decision from forecast magnitude. A diagnostic with the ordered support removed from the assessment keeps the prediction vector fixed and allows ordinary experience fallback. Do not call abstention a true negative on a decision that was never made. Use the same numerical tolerance. Compare with both original and adapted observations and validate the uncut run against the independent files.
+
+## Automatic grouping
+
+After seeing the individual and pair results, test an online grouping law on the same inputs. In each producer phase, events converging on a common receiver form one joint set whenever there is more than one event. Group across time, even on a repeated synapse. Apply the same three contrast modes for every set and compare against independent joint cuts. Report signed joint effect, signed sum of individuals and residual. This is exploratory and cannot establish transfer to unseen topologies. This option only records joint witnesses. It does not reassign individual conductance or search all possible subsets.

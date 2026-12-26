@@ -249,6 +249,22 @@ func (r *BrainRuntime) RestoreCheckpoint(path string) error {
 		}
 	}
 
+	if err := snapshot.Activation.ValidateDC(snapshot.ProcessedEvents); err != nil {
+		return err
+	}
+	var pendingGroups []knowledge.ContributionGroup
+	if len(snapshot.Activation.Pending) > 8 {
+		return errors.New("excess pending contributions")
+	}
+	for id, v := range snapshot.Activation.Pending {
+		if id == "" || snapshot.ProcessedEvents[id] == 0 || v.At.IsZero() || v.Cue == nil || v.Cue.Validate(nil) != nil || len(v.Output) == 0 {
+			return errors.New("invalid pending emission")
+		}
+		pendingGroups = append(pendingGroups, v.Group)
+	}
+	if err := knowledge.ValidateContributionState(snapshot.Brain, pendingGroups); err != nil {
+		return err
+	}
 	if err := knowledge.ValidateOrderedState(snapshot.Brain, snapshot.Activation.LastTrace, snapshot.SchemaVersion >= orderedBrainSnapshotSchemaVersion); err != nil {
 		return fmt.Errorf("checkpoint neural contract: %w", err)
 	}

@@ -94,6 +94,15 @@ func clamp01(v float64) float64 { return clamp(v, 0, 1) }
 
 func sortSynapsesByTarget(synapses []*knowledge.Synapse) {
 	slices.SortFunc(synapses, func(a, b *knowledge.Synapse) int {
-		return cmp.Compare(a.TargetID, b.TargetID)
+		if target := cmp.Compare(a.TargetID, b.TargetID); target != 0 {
+			return target
+		}
+		if a.Inhibitory != b.Inhibitory {
+			if a.Inhibitory {
+				return 1
+			}
+			return -1
+		}
+		return cmp.Compare(a.Kind, b.Kind)
 	})
 }

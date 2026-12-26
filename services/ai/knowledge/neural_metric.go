@@ -582,7 +582,7 @@ func validateMetricDiagnosis(d NDiagnosis, metric bool) error {
 		}
 	}
 	for _, t := range d.Trials {
-		if t.Proposal != "" && (d.ProposalProtocol != NMetricBoundedV1 || !slices.Contains([]string{"full-refit", "bounded-joint", "new-feature"}, t.Proposal) || !nFinite(t.Fraction) || t.Fraction <= 0 || t.Fraction > 1 || len(t.ParameterSHA256) != 64) {
+		if t.Proposal != "" && (d.ProposalProtocol != NMetricBoundedV1 || !slices.Contains([]string{"full-refit", "bounded-joint", "new-feature", NSparsePrecisionResearchV1}, t.Proposal) || !nFinite(t.Fraction) || t.Fraction <= 0 || t.Fraction > 1 || len(t.ParameterSHA256) != 64) {
 			return errors.New("invalid bounded trial")
 		}
 		if (t.ReadoutMode != "activation" && t.ReadoutMode != "metric") || t.FitValid == nil || len(t.RejectedBy) > 8 || !nFinite(t.CheckError) || t.CheckError < 0 || t.CheckError > 4.0000001 {

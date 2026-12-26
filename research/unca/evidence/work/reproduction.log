@@ -1,0 +1,54 @@
+=== RUN   TestArchivedRawRetention
+    unca_paired_sensor_test.go:88: delay=1s arm=0 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1946649436889887 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=1s arm=0 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.2519739072418365 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=0 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.0799131905706632 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=0 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1329127909214154 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=1s arm=1 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1556067697595842 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=1s arm=1 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.2519739072418365 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=1 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.065030916562329 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=1 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1329127909214154 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+--- PASS: TestArchivedRawRetention (20.77s)
+=== RUN   TestArchivedJointPaths
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=intact junction=1.25892184048 distal=0.517620617502
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-left junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-right junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=erase-distal junction=1.25892184048 distal=0.611534880006
+    unca_paired_sensor_test.go:156: arm=0 delay=1s condition=erase-upstream junction=1.38710729808 distal=0.517620617502
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=intact junction=0.809839473669 distal=0.1824206775
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-left junction=0.528589075653 distal=0.142700626563
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-right junction=0.528589075602 distal=0.142700626553
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=erase-distal junction=0.809839473669 distal=0.226572448555
+    unca_paired_sensor_test.go:156: arm=0 delay=24h0m0s condition=erase-upstream junction=0.963178151255 distal=0.1824206775
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=intact junction=1.25892184048 distal=0.42371192606
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-left junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-right junction=0.893866274268 distal=0.350363912882
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=erase-distal junction=1.25892184048 distal=0.611534880006
+    unca_paired_sensor_test.go:156: arm=1 delay=1s condition=erase-upstream junction=1.38710729808 distal=0.42371192606
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=intact junction=0.809839473669 distal=0.165723846344
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-left junction=0.528589075653 distal=0.142700626563
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-right junction=0.528589075602 distal=0.142700626553
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=silence-both junction=0 distal=0
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=erase-distal junction=0.809839473669 distal=0.226572448555
+    unca_paired_sensor_test.go:156: arm=1 delay=24h0m0s condition=erase-upstream junction=0.963178151255 distal=0.165723846344
+    unca_paired_sensor_test.go:166: delay index=0 factual minus swapped by intervention=[0.09390869144201847 0 0 0 0 0.09390869144201847]
+    unca_paired_sensor_test.go:166: delay index=1 factual minus swapped by intervention=[0.016696831156695124 0 0 0 0 0.016696831156695124]
+--- PASS: TestArchivedJointPaths (44.47s)
+=== RUN   TestArchivedRawTransfer
+    unca_paired_sensor_test.go:204: channel=0 intensity=0.8 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=0 intensity=0.8 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=0 intensity=0.4 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=0 intensity=0.4 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=6 intensity=0.8 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=6 intensity=0.8 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+    unca_paired_sensor_test.go:204: channel=6 intensity=0.4 projection=[480 493 494 495]
+    unca_paired_sensor_test.go:208: channel=6 intensity=0.4 shared-unit interaction=0 rank intact=[480 493 494 495]/[480 493 494 495] rank ablated=[480 493 494 495]/[480 493 494 495]
+--- PASS: TestArchivedRawTransfer (29.24s)
+=== RUN   TestArchivedEqualExposure
+    unca_paired_sensor_test.go:262: arm=0 learned=1.0799131905706632 equal-exposure=1.1329127909214154 affected=1 ranks=[480 481 482 483]/[480 481 482 483]
+    unca_paired_sensor_test.go:262: arm=1 learned=1.065030916562329 equal-exposure=1.1329127909214154 affected=1 ranks=[480 481 482 483]/[480 481 482 483]
+--- PASS: TestArchivedEqualExposure (6.95s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	101.457s

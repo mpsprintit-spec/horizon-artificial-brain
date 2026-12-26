@@ -1,0 +1,18 @@
+{
+  "stages": [0, 1, 5, 10, 25, 50, 100],
+  "target": "composition/action residual",
+  "primary_metric": "mean absolute physical residual including idle episodes",
+  "minimum_relative_mae_reduction": 0.10,
+  "comparison_arms": ["B", "E", "G", "H"],
+  "proposal_schedule": {"10": "native default", "25": "native sparse precision", "50": "native sparse precision", "100": "native sparse precision"},
+  "action_tolerance": 0.012,
+  "release_tolerance": 0.09,
+  "historical_score_tolerance": 0.035,
+  "numerical_change_tolerance": 1e-10,
+  "minimum_advantage_points": 10,
+  "minimum_precision": 0.95,
+  "minimum_recall": 0.95,
+  "curriculum_stage_ends": [10, 25, 50, 100],
+  "maximum_initial_episodes_without_learning": 50,
+  "attribution_cases": 24
+}

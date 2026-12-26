@@ -1,0 +1,27 @@
+# UNCA Phase II — frozen protocol, 13 December 2026
+
+Parent cd886bd6fd68c2df1eeae0b8e0b6956f6488bf63. All temporal alternatives 1–5 are archived, never selected. No computation law changes in stage I. Individual and convergent DCCT remain intact. No official checkout or Brain is modified.
+
+## Stage I laboratory, native Engine
+
+Three equally connected sources feed three receiving neurons, each of which feeds one common detector. Initial circuit topology and homogeneous weights (.6, confidence 1) are fixture construction, never adjusted after results. Per experience the three input amplitudes vary uniformly in [.25,1]; one of three external shutter contexts physically passes a receiver signal into a detector. The environment is a separate native Engine with real saturating inhibition. R is the actual nonzero optical payload population measured after this operation; O is the actual common detector population. Neither is obtained from the evaluator's contributor list. All actual source paths contribute to the model's subsequent propagation. The task is to use the receiver whose payload the environment passes. No capability oracle, reference answer, relevant label, scalar evaluator score or synapse list enters learning.
+
+Native propagation, DCCT, pending, consequence binding, conductance, observation pattern accumulation, and direct-observation local activity plasticity run unmodified. The laboratory invokes these native components explicitly; it is not the full runtime serving pipeline. No weights are clamped or frozen by the harness. Native predictive-error learning across separate observation calls is audited separately in the authentic runtime.
+
+Conditions: A no feedback; B O only; C R only; D O followed by R; E same-length D from a different context's actual environmental operation; F C sensory repetition without binding; G exact D exposure without binding; H D binding with conductance references ablated only for probes. A neutral empty-light observation replaces unavailable O/R in matched-exposure supplementary tests. G and H distinguish skipped binding from the operational effect of links with the rest of the learning history retained.
+
+Eight independent training sequences (seeds 34001..34008), balanced cyclic shutter context with seed-dependent phase; 100 varied experiences each. Measurements at n=0,1,5,10,25,50,100. Paired primary panel: 240 independently drawn amplitude triples/context, fixed seed 771002, generated before adaptation. Generalization: 240 triples outside the training amplitude range [.08,.24] and [1.01,1.35], seed 991027. Same receiver vocabulary; no claim of representational or topological transfer. Primary correctness is receiver identity; ties use canonical order. A read-only preview and canonical Brain plus Engine state digest checks prevent probe learning. n=100 endpoints also tested after 24 neural hours and after a fourth unrelated context exposure. Interventions remove actual pulses independently to test singleton and joint finite contrasts; existing redundant/inhibitory fixtures are retained.
+
+Success: attribution precision and recall >=.95 where positive effects occur; D improves >=.10 absolute over G, D>E and D>F with cluster-paired descriptive uncertainty; positive held-out gain. Report C/D vs B, F, G, H regardless of direction. Bootstrap whole training runs, never individual coordinates of a trace. Numerical tolerance 1e-10; ties 1e-12. Full raw operations and receipts stored externally as evidence, not additional Engine state.
+
+## Information audit before changes
+
+Test a pair of distinct receipt witnesses with the same valid edge group/cue/consequence and compare all resulting adaptive state and future operations. Independently test ordered feedback frame permutations and population permutations that have equal LocalAlignment projections. Identical operational output with nonidentical stored information is compression/nonuse evidence, not automatically missing input information. Check context, native weights, observation history and pattern frequencies before claiming identical adaptive inputs. Measure how gain approaches its limiting value as observations accumulate.
+
+## Authentic runtime gate
+
+Only after laboratory capability gain is demonstrated, run native Ordering/Distance action-dependent trials on both authentic parent checkpoints, 0..100 experiences, factual/swapped/exposure/ablated controls (and signal A–H where feasible), with actual Brain choice controlling which native numeric operation the environment executes. No forced reader selection. Numerical truth and evaluator success remain outside Brain. Panel and action/feedback contract frozen before the main run. Historical A–E1, all 512 numerical values and 432 L1/STOP paths measured from read-only copies and compared to their own parents at tolerance 1e-10 for numeric identity and native capability tolerances. Retention means preserving the 512 recorded values, not converting the inherited 477/512 tolerance score into 512 correct answers.
+
+No law change is allowed until a specific defect is observed and causally isolated. A negative result satisfies evidence collection, not the Phase II graduation standard. Graduation criteria from the user remain unchanged.
+
+Resource records include elapsed/CPU/RSS, Go allocations, checkpoint/canonical state, DCCT, receipts and consequence-pattern growth. No temporal alternative or binary-storage research is run.

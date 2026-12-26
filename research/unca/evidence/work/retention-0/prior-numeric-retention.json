@@ -1,0 +1,4098 @@
+[
+  {
+    "new": -0.0762405582638564,
+    "newSupported": true,
+    "old": -0.0762405582638564,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 0
+  },
+  {
+    "new": -0.21810529359219785,
+    "newSupported": true,
+    "old": -0.21810529359219785,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 1
+  },
+  {
+    "new": -0.06597636873166142,
+    "newSupported": true,
+    "old": -0.06597636873166142,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 2
+  },
+  {
+    "new": -0.02503836384124809,
+    "newSupported": true,
+    "old": -0.02503836384124809,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 3
+  },
+  {
+    "new": -0.07989387598236575,
+    "newSupported": true,
+    "old": -0.07989387598236575,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 4
+  },
+  {
+    "new": 0.05050523847809956,
+    "newSupported": true,
+    "old": 0.05050523847809956,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 6
+  },
+  {
+    "new": 0.11495209295764078,
+    "newSupported": true,
+    "old": 0.11495209295764078,
+    "oldSupported": true,
+    "probe": 0,
+    "reader": 7
+  },
+  {
+    "new": 0.8417662304581623,
+    "newSupported": true,
+    "old": 0.8417662304581623,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 0
+  },
+  {
+    "new": 0.029425073755385278,
+    "newSupported": true,
+    "old": 0.029425073755385278,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 1
+  },
+  {
+    "new": -0.3260273953041619,
+    "newSupported": true,
+    "old": -0.3260273953041619,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 2
+  },
+  {
+    "new": 0.3850448782319522,
+    "newSupported": true,
+    "old": 0.3850448782319522,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 3
+  },
+  {
+    "new": 0.5460151726060715,
+    "newSupported": true,
+    "old": 0.5460151726060715,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 4
+  },
+  {
+    "new": 0.5578478499250679,
+    "newSupported": true,
+    "old": 0.5578478499250679,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 6
+  },
+  {
+    "new": 0.5250579825955869,
+    "newSupported": true,
+    "old": 0.5250579825955869,
+    "oldSupported": true,
+    "probe": 1,
+    "reader": 7
+  },
+  {
+    "new": 0.47789736926825455,
+    "newSupported": true,
+    "old": 0.47789736926825455,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 0
+  },
+  {
+    "new": -0.17539734903427753,
+    "newSupported": true,
+    "old": -0.17539734903427753,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 1
+  },
+  {
+    "new": -0.07112066412919106,
+    "newSupported": true,
+    "old": -0.07112066412919106,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 2
+  },
+  {
+    "new": 0.1590086646825901,
+    "newSupported": true,
+    "old": 0.1590086646825901,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 3
+  },
+  {
+    "new": 0.02927492680187828,
+    "newSupported": true,
+    "old": 0.02927492680187828,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 4
+  },
+  {
+    "new": 0.14546803409596362,
+    "newSupported": true,
+    "old": 0.14546803409596362,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 6
+  },
+  {
+    "new": 0.299017019674799,
+    "newSupported": true,
+    "old": 0.299017019674799,
+    "oldSupported": true,
+    "probe": 2,
+    "reader": 7
+  },
+  {
+    "new": 0.6508956513251501,
+    "newSupported": true,
+    "old": 0.6508956513251501,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 0
+  },
+  {
+    "new": 0.034593656177005744,
+    "newSupported": true,
+    "old": 0.034593656177005744,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 1
+  },
+  {
+    "new": -0.03788355517623281,
+    "newSupported": true,
+    "old": -0.03788355517623281,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 2
+  },
+  {
+    "new": 0.3861612330170047,
+    "newSupported": true,
+    "old": 0.3861612330170047,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 3
+  },
+  {
+    "new": 0.42724412879975143,
+    "newSupported": true,
+    "old": 0.42724412879975143,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 4
+  },
+  {
+    "new": 0.3366072979386706,
+    "newSupported": true,
+    "old": 0.3366072979386706,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 6
+  },
+  {
+    "new": 0.5261726066093991,
+    "newSupported": true,
+    "old": 0.5261726066093991,
+    "oldSupported": true,
+    "probe": 3,
+    "reader": 7
+  },
+  {
+    "new": -0.44119924837375907,
+    "newSupported": true,
+    "old": -0.44119924837375907,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 0
+  },
+  {
+    "new": -0.0600112826332212,
+    "newSupported": true,
+    "old": -0.0600112826332212,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 1
+  },
+  {
+    "new": -0.08163587548221746,
+    "newSupported": true,
+    "old": -0.08163587548221746,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 2
+  },
+  {
+    "new": -0.3055264362428623,
+    "newSupported": true,
+    "old": -0.3055264362428623,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 3
+  },
+  {
+    "new": -0.16301743163859933,
+    "newSupported": true,
+    "old": -0.16301743163859933,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 4
+  },
+  {
+    "new": -0.1794529553662589,
+    "newSupported": true,
+    "old": -0.1794529553662589,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 6
+  },
+  {
+    "new": -0.1655432251298985,
+    "newSupported": true,
+    "old": -0.1655432251298985,
+    "oldSupported": true,
+    "probe": 4,
+    "reader": 7
+  },
+  {
+    "new": 0.09765482258454136,
+    "newSupported": true,
+    "old": 0.09765482258454136,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 0
+  },
+  {
+    "new": -0.039842698609312804,
+    "newSupported": true,
+    "old": -0.039842698609312804,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 1
+  },
+  {
+    "new": 0.15532674923856402,
+    "newSupported": true,
+    "old": 0.15532674923856402,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 2
+  },
+  {
+    "new": 0.3244085951759274,
+    "newSupported": true,
+    "old": 0.3244085951759274,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 3
+  },
+  {
+    "new": -0.11455503867115499,
+    "newSupported": true,
+    "old": -0.11455503867115499,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 4
+  },
+  {
+    "new": 0.20930589585370915,
+    "newSupported": true,
+    "old": 0.20930589585370915,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 6
+  },
+  {
+    "new": 0.46439569736833,
+    "newSupported": true,
+    "old": 0.46439569736833,
+    "oldSupported": true,
+    "probe": 5,
+    "reader": 7
+  },
+  {
+    "new": 0.16406291611096463,
+    "newSupported": true,
+    "old": 0.16406291611096463,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 0
+  },
+  {
+    "new": -0.15650791127662594,
+    "newSupported": true,
+    "old": -0.15650791127662594,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 1
+  },
+  {
+    "new": -0.3297380970372922,
+    "newSupported": true,
+    "old": -0.3297380970372922,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 2
+  },
+  {
+    "new": -0.19290866153834074,
+    "newSupported": true,
+    "old": -0.19290866153834074,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 3
+  },
+  {
+    "new": 0.364428879771542,
+    "newSupported": true,
+    "old": 0.364428879771542,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 4
+  },
+  {
+    "new": 0.029058225920439596,
+    "newSupported": true,
+    "old": 0.029058225920439596,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 6
+  },
+  {
+    "new": -0.052914709669430265,
+    "newSupported": true,
+    "old": -0.052914709669430265,
+    "oldSupported": true,
+    "probe": 6,
+    "reader": 7
+  },
+  {
+    "new": 0.8903982593386625,
+    "newSupported": true,
+    "old": 0.8903982593386625,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 0
+  },
+  {
+    "new": 0.2752171107989593,
+    "newSupported": true,
+    "old": 0.2752171107989593,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 1
+  },
+  {
+    "new": -0.20845902414809578,
+    "newSupported": true,
+    "old": -0.20845902414809578,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 2
+  },
+  {
+    "new": 0.5389317614205501,
+    "newSupported": true,
+    "old": 0.5389317614205501,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 3
+  },
+  {
+    "new": 0.4703860638562534,
+    "newSupported": true,
+    "old": 0.4703860638562534,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 4
+  },
+  {
+    "new": 0.6126459082155514,
+    "newSupported": true,
+    "old": 0.6126459082155514,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 6
+  },
+  {
+    "new": 0.6789213947492314,
+    "newSupported": true,
+    "old": 0.6789213947492314,
+    "oldSupported": true,
+    "probe": 7,
+    "reader": 7
+  },
+  {
+    "new": 0.09598549011997097,
+    "newSupported": true,
+    "old": 0.09598549011997097,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 0
+  },
+  {
+    "new": -0.15529471090940217,
+    "newSupported": true,
+    "old": -0.15529471090940217,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 1
+  },
+  {
+    "new": -0.37798292735143335,
+    "newSupported": true,
+    "old": -0.37798292735143335,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 2
+  },
+  {
+    "new": -0.19344840325416002,
+    "newSupported": true,
+    "old": -0.19344840325416002,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 3
+  },
+  {
+    "new": -0.029376950953354103,
+    "newSupported": true,
+    "old": -0.029376950953354103,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 4
+  },
+  {
+    "new": 0.09409885991392856,
+    "newSupported": true,
+    "old": 0.09409885991392856,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 6
+  },
+  {
+    "new": -0.05343779699224932,
+    "newSupported": true,
+    "old": -0.05343779699224932,
+    "oldSupported": true,
+    "probe": 8,
+    "reader": 7
+  },
+  {
+    "new": 0.4621271604043172,
+    "newSupported": true,
+    "old": 0.4621271604043172,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 0
+  },
+  {
+    "new": -0.15012244860574708,
+    "newSupported": true,
+    "old": -0.15012244860574708,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 1
+  },
+  {
+    "new": -0.014276658699644226,
+    "newSupported": true,
+    "old": -0.014276658699644226,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 2
+  },
+  {
+    "new": 0.19975957299922184,
+    "newSupported": true,
+    "old": 0.19975957299922184,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 3
+  },
+  {
+    "new": 0.19470808625441266,
+    "newSupported": true,
+    "old": 0.19470808625441266,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 4
+  },
+  {
+    "new": 0.14554759251794191,
+    "newSupported": true,
+    "old": 0.14554759251794191,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 6
+  },
+  {
+    "new": 0.33976309151728984,
+    "newSupported": true,
+    "old": 0.33976309151728984,
+    "oldSupported": true,
+    "probe": 9,
+    "reader": 7
+  },
+  {
+    "new": 0.243371934735218,
+    "newSupported": true,
+    "old": 0.243371934735218,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 0
+  },
+  {
+    "new": -0.18655443260292753,
+    "newSupported": true,
+    "old": -0.18655443260292753,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 1
+  },
+  {
+    "new": -0.41545491978502574,
+    "newSupported": true,
+    "old": -0.41545491978502574,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 2
+  },
+  {
+    "new": -0.13997709463076477,
+    "newSupported": true,
+    "old": -0.13997709463076477,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 3
+  },
+  {
+    "new": -0.15148664331064216,
+    "newSupported": true,
+    "old": -0.15148664331064216,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 4
+  },
+  {
+    "new": 0.1591994920315393,
+    "newSupported": true,
+    "old": 0.1591994920315393,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 6
+  },
+  {
+    "new": 0.00003412547645634256,
+    "newSupported": true,
+    "old": 0.00003412547645634256,
+    "oldSupported": true,
+    "probe": 10,
+    "reader": 7
+  },
+  {
+    "new": -0.6533159455949186,
+    "newSupported": true,
+    "old": -0.6533159455949186,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 0
+  },
+  {
+    "new": -0.014461385464130422,
+    "newSupported": true,
+    "old": -0.014461385464130422,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 1
+  },
+  {
+    "new": 0.08071282272865843,
+    "newSupported": true,
+    "old": 0.08071282272865843,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 2
+  },
+  {
+    "new": -0.34586761320592624,
+    "newSupported": true,
+    "old": -0.34586761320592624,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 3
+  },
+  {
+    "new": -0.17681692792561526,
+    "newSupported": true,
+    "old": -0.17681692792561526,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 4
+  },
+  {
+    "new": -0.32369639394931404,
+    "newSupported": true,
+    "old": -0.32369639394931404,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 6
+  },
+  {
+    "new": -0.2058846313592153,
+    "newSupported": true,
+    "old": -0.2058846313592153,
+    "oldSupported": true,
+    "probe": 11,
+    "reader": 7
+  },
+  {
+    "new": -0.5086496947624481,
+    "newSupported": true,
+    "old": -0.5086496947624481,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 0
+  },
+  {
+    "new": -0.14905331895576895,
+    "newSupported": true,
+    "old": -0.14905331895576895,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 1
+  },
+  {
+    "new": 0.2750972697037048,
+    "newSupported": true,
+    "old": 0.2750972697037048,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 2
+  },
+  {
+    "new": -0.20164035944555722,
+    "newSupported": true,
+    "old": -0.20164035944555722,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 3
+  },
+  {
+    "new": -0.1057120714859716,
+    "newSupported": true,
+    "old": -0.1057120714859716,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 4
+  },
+  {
+    "new": -0.35779669688361737,
+    "newSupported": true,
+    "old": -0.35779669688361737,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 6
+  },
+  {
+    "new": -0.06163569146666026,
+    "newSupported": true,
+    "old": -0.06163569146666026,
+    "oldSupported": true,
+    "probe": 12,
+    "reader": 7
+  },
+  {
+    "new": 0.8157650756501256,
+    "newSupported": true,
+    "old": 0.8157650756501256,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 0
+  },
+  {
+    "new": 0.05940140341130576,
+    "newSupported": true,
+    "old": 0.05940140341130576,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 1
+  },
+  {
+    "new": -0.10193841037410764,
+    "newSupported": true,
+    "old": -0.10193841037410764,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 2
+  },
+  {
+    "new": 0.40449574534855887,
+    "newSupported": true,
+    "old": 0.40449574534855887,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 3
+  },
+  {
+    "new": 0.4265871094127673,
+    "newSupported": true,
+    "old": 0.4265871094127673,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 4
+  },
+  {
+    "new": 0.3811756848387776,
+    "newSupported": true,
+    "old": 0.3811756848387776,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 6
+  },
+  {
+    "new": 0.5445042825952595,
+    "newSupported": true,
+    "old": 0.5445042825952595,
+    "oldSupported": true,
+    "probe": 13,
+    "reader": 7
+  },
+  {
+    "new": -0.6006191471619866,
+    "newSupported": true,
+    "old": -0.6006191471619866,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 0
+  },
+  {
+    "new": 0.03380259005269823,
+    "newSupported": true,
+    "old": 0.03380259005269823,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 1
+  },
+  {
+    "new": -0.055664676304489645,
+    "newSupported": true,
+    "old": -0.055664676304489645,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 2
+  },
+  {
+    "new": -0.3887680443079599,
+    "newSupported": true,
+    "old": -0.3887680443079599,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 3
+  },
+  {
+    "new": 0.5117012903783575,
+    "newSupported": true,
+    "old": 0.5117012903783575,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 4
+  },
+  {
+    "new": -0.2693226135987209,
+    "newSupported": true,
+    "old": -0.2693226135987209,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 6
+  },
+  {
+    "new": -0.24875523843111075,
+    "newSupported": true,
+    "old": -0.24875523843111075,
+    "oldSupported": true,
+    "probe": 14,
+    "reader": 7
+  },
+  {
+    "new": -0.6024555600344126,
+    "newSupported": true,
+    "old": -0.6024555600344126,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 0
+  },
+  {
+    "new": -0.0948587524002286,
+    "newSupported": true,
+    "old": -0.0948587524002286,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 1
+  },
+  {
+    "new": 0.25432350466368514,
+    "newSupported": true,
+    "old": 0.25432350466368514,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 2
+  },
+  {
+    "new": -0.2692975284353621,
+    "newSupported": true,
+    "old": -0.2692975284353621,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 3
+  },
+  {
+    "new": -0.14768473795642673,
+    "newSupported": true,
+    "old": -0.14768473795642673,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 4
+  },
+  {
+    "new": -0.3968200200956944,
+    "newSupported": true,
+    "old": -0.3968200200956944,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 6
+  },
+  {
+    "new": -0.12930844548406623,
+    "newSupported": true,
+    "old": -0.12930844548406623,
+    "oldSupported": true,
+    "probe": 15,
+    "reader": 7
+  },
+  {
+    "new": 0.6713627892636069,
+    "newSupported": true,
+    "old": 0.6713627892636069,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 0
+  },
+  {
+    "new": 0.13278233003795623,
+    "newSupported": true,
+    "old": 0.13278233003795623,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 1
+  },
+  {
+    "new": 0.07818905442575526,
+    "newSupported": true,
+    "old": 0.07818905442575526,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 2
+  },
+  {
+    "new": 0.4538141976198173,
+    "newSupported": true,
+    "old": 0.4538141976198173,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 3
+  },
+  {
+    "new": -0.1099382927374643,
+    "newSupported": true,
+    "old": -0.1099382927374643,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 4
+  },
+  {
+    "new": 0.29522056860974544,
+    "newSupported": true,
+    "old": 0.29522056860974544,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 5
+  },
+  {
+    "new": -0.49999999999998707,
+    "newSupported": true,
+    "old": -0.49999999999998707,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 6
+  },
+  {
+    "new": 0.5937950041132515,
+    "newSupported": true,
+    "old": 0.5937950041132515,
+    "oldSupported": true,
+    "probe": 16,
+    "reader": 7
+  },
+  {
+    "new": 0.039340279519359915,
+    "newSupported": true,
+    "old": 0.039340279519359915,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 0
+  },
+  {
+    "new": 0.13481884141633424,
+    "newSupported": true,
+    "old": 0.13481884141633424,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 1
+  },
+  {
+    "new": -0.5995298492748752,
+    "newSupported": true,
+    "old": -0.5995298492748752,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 2
+  },
+  {
+    "new": -0.4548254316163403,
+    "newSupported": true,
+    "old": -0.4548254316163403,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 3
+  },
+  {
+    "new": -0.18485964419338385,
+    "newSupported": true,
+    "old": -0.18485964419338385,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 4
+  },
+  {
+    "new": 0.008646474456478917,
+    "newSupported": true,
+    "old": 0.008646474456478917,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 6
+  },
+  {
+    "new": -0.31482916492134244,
+    "newSupported": true,
+    "old": -0.31482916492134244,
+    "oldSupported": true,
+    "probe": 17,
+    "reader": 7
+  },
+  {
+    "new": -0.5832009500857023,
+    "newSupported": true,
+    "old": -0.5832009500857023,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 0
+  },
+  {
+    "new": 0.19039074660110014,
+    "newSupported": true,
+    "old": 0.19039074660110014,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 1
+  },
+  {
+    "new": -0.21092241462273958,
+    "newSupported": true,
+    "old": -0.21092241462273958,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 2
+  },
+  {
+    "new": -0.4891992775359297,
+    "newSupported": true,
+    "old": -0.4891992775359297,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 3
+  },
+  {
+    "new": -0.16832777889409695,
+    "newSupported": true,
+    "old": -0.16832777889409695,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 4
+  },
+  {
+    "new": -0.24418275156434602,
+    "newSupported": true,
+    "old": -0.24418275156434602,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 6
+  },
+  {
+    "new": -0.34917938203627863,
+    "newSupported": true,
+    "old": -0.34917938203627863,
+    "oldSupported": true,
+    "probe": 18,
+    "reader": 7
+  },
+  {
+    "new": -0.2288036085060658,
+    "newSupported": true,
+    "old": -0.2288036085060658,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 0
+  },
+  {
+    "new": -0.09143031755117084,
+    "newSupported": true,
+    "old": -0.09143031755117084,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 1
+  },
+  {
+    "new": 0.4197646557864681,
+    "newSupported": true,
+    "old": 0.4197646557864681,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 2
+  },
+  {
+    "new": 0.2724844583708033,
+    "newSupported": true,
+    "old": 0.2724844583708033,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 3
+  },
+  {
+    "new": 0.23251365648761563,
+    "newSupported": true,
+    "old": 0.23251365648761563,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 4
+  },
+  {
+    "new": -0.009173397446094864,
+    "newSupported": true,
+    "old": -0.009173397446094864,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 6
+  },
+  {
+    "new": 0.4124906985589811,
+    "newSupported": true,
+    "old": 0.4124906985589811,
+    "oldSupported": true,
+    "probe": 19,
+    "reader": 7
+  },
+  {
+    "new": -0.1696493975897974,
+    "newSupported": true,
+    "old": -0.1696493975897974,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 0
+  },
+  {
+    "new": -0.14285475993817925,
+    "newSupported": true,
+    "old": -0.14285475993817925,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 1
+  },
+  {
+    "new": -0.04921909136006546,
+    "newSupported": true,
+    "old": -0.04921909136006546,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 2
+  },
+  {
+    "new": -0.21171911607773855,
+    "newSupported": true,
+    "old": -0.21171911607773855,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 3
+  },
+  {
+    "new": -0.15445869000701,
+    "newSupported": true,
+    "old": -0.15445869000701,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 4
+  },
+  {
+    "new": -0.1561277471057385,
+    "newSupported": true,
+    "old": -0.1561277471057385,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 6
+  },
+  {
+    "new": -0.07172036747402591,
+    "newSupported": true,
+    "old": -0.07172036747402591,
+    "oldSupported": true,
+    "probe": 20,
+    "reader": 7
+  },
+  {
+    "new": 0.4923706248456369,
+    "newSupported": true,
+    "old": 0.4923706248456369,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 0
+  },
+  {
+    "new": -0.16253163179536373,
+    "newSupported": true,
+    "old": -0.16253163179536373,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 1
+  },
+  {
+    "new": -0.2404203242868908,
+    "newSupported": true,
+    "old": -0.2404203242868908,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 2
+  },
+  {
+    "new": 0.1831560009897487,
+    "newSupported": true,
+    "old": 0.1831560009897487,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 3
+  },
+  {
+    "new": -0.10888015438964203,
+    "newSupported": true,
+    "old": -0.10888015438964203,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 4
+  },
+  {
+    "new": 0.31407862410888854,
+    "newSupported": true,
+    "old": 0.31407862410888854,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 6
+  },
+  {
+    "new": 0.32315260029039916,
+    "newSupported": true,
+    "old": 0.32315260029039916,
+    "oldSupported": true,
+    "probe": 21,
+    "reader": 7
+  },
+  {
+    "new": 0.496005861150081,
+    "newSupported": true,
+    "old": 0.496005861150081,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 0
+  },
+  {
+    "new": -0.1840194550431651,
+    "newSupported": true,
+    "old": -0.1840194550431651,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 1
+  },
+  {
+    "new": -0.36939485739298084,
+    "newSupported": true,
+    "old": -0.36939485739298084,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 2
+  },
+  {
+    "new": 0.1413964545319658,
+    "newSupported": true,
+    "old": 0.1413964545319658,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 3
+  },
+  {
+    "new": 0.2939728165287037,
+    "newSupported": true,
+    "old": 0.2939728165287037,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 4
+  },
+  {
+    "new": 0.39333716094002713,
+    "newSupported": true,
+    "old": 0.39333716094002713,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 6
+  },
+  {
+    "new": 0.2814076615388167,
+    "newSupported": true,
+    "old": 0.2814076615388167,
+    "oldSupported": true,
+    "probe": 22,
+    "reader": 7
+  },
+  {
+    "new": -0.54743048767165,
+    "newSupported": true,
+    "old": -0.54743048767165,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 0
+  },
+  {
+    "new": 0.0737793926478412,
+    "newSupported": true,
+    "old": 0.0737793926478412,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 1
+  },
+  {
+    "new": -0.16797671122632374,
+    "newSupported": true,
+    "old": -0.16797671122632374,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 2
+  },
+  {
+    "new": -0.41626277527461303,
+    "newSupported": true,
+    "old": -0.41626277527461303,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 3
+  },
+  {
+    "new": 0.45588485245327054,
+    "newSupported": true,
+    "old": 0.45588485245327054,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 4
+  },
+  {
+    "new": -0.20998447861804337,
+    "newSupported": true,
+    "old": -0.20998447861804337,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 6
+  },
+  {
+    "new": -0.2762624040654366,
+    "newSupported": true,
+    "old": -0.2762624040654366,
+    "oldSupported": true,
+    "probe": 23,
+    "reader": 7
+  },
+  {
+    "new": -0.3015742374815716,
+    "newSupported": true,
+    "old": -0.3015742374815716,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 0
+  },
+  {
+    "new": -0.19337485400042081,
+    "newSupported": true,
+    "old": -0.19337485400042081,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 1
+  },
+  {
+    "new": -0.0037507318606982932,
+    "newSupported": true,
+    "old": -0.0037507318606982932,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 2
+  },
+  {
+    "new": -0.12180062825248608,
+    "newSupported": true,
+    "old": -0.12180062825248608,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 3
+  },
+  {
+    "new": 0.221539147746929,
+    "newSupported": true,
+    "old": 0.221539147746929,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 4
+  },
+  {
+    "new": -0.07202923395000756,
+    "newSupported": true,
+    "old": -0.07202923395000756,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 6
+  },
+  {
+    "new": 0.018205127724035708,
+    "newSupported": true,
+    "old": 0.018205127724035708,
+    "oldSupported": true,
+    "probe": 24,
+    "reader": 7
+  },
+  {
+    "new": 0.453540544890336,
+    "newSupported": true,
+    "old": 0.453540544890336,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 0
+  },
+  {
+    "new": -0.17269274982753294,
+    "newSupported": true,
+    "old": -0.17269274982753294,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 1
+  },
+  {
+    "new": -0.2846730578445714,
+    "newSupported": true,
+    "old": -0.2846730578445714,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 2
+  },
+  {
+    "new": 0.1665880610407338,
+    "newSupported": true,
+    "old": 0.1665880610407338,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 3
+  },
+  {
+    "new": 0.4310061250688055,
+    "newSupported": true,
+    "old": 0.4310061250688055,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 4
+  },
+  {
+    "new": 0.35557383374765766,
+    "newSupported": true,
+    "old": 0.35557383374765766,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 6
+  },
+  {
+    "new": 0.30659356109739616,
+    "newSupported": true,
+    "old": 0.30659356109739616,
+    "oldSupported": true,
+    "probe": 25,
+    "reader": 7
+  },
+  {
+    "new": -0.04619905675475867,
+    "newSupported": true,
+    "old": -0.04619905675475867,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 0
+  },
+  {
+    "new": -0.013949812044913856,
+    "newSupported": true,
+    "old": -0.013949812044913856,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 1
+  },
+  {
+    "new": -0.466400414401441,
+    "newSupported": true,
+    "old": -0.466400414401441,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 2
+  },
+  {
+    "new": -0.3462624357340154,
+    "newSupported": true,
+    "old": -0.3462624357340154,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 3
+  },
+  {
+    "new": -0.029517951202403733,
+    "newSupported": true,
+    "old": -0.029517951202403733,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 4
+  },
+  {
+    "new": 0.03019420994359398,
+    "newSupported": true,
+    "old": 0.03019420994359398,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 6
+  },
+  {
+    "new": -0.20625762867112385,
+    "newSupported": true,
+    "old": -0.20625762867112385,
+    "oldSupported": true,
+    "probe": 26,
+    "reader": 7
+  },
+  {
+    "new": 0.6917134730428638,
+    "newSupported": true,
+    "old": 0.6917134730428638,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 0
+  },
+  {
+    "new": -0.10904352587844504,
+    "newSupported": true,
+    "old": -0.10904352587844504,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 1
+  },
+  {
+    "new": -0.3366810592341858,
+    "newSupported": true,
+    "old": -0.3366810592341858,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 2
+  },
+  {
+    "new": 0.2560287659394144,
+    "newSupported": true,
+    "old": 0.2560287659394144,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 3
+  },
+  {
+    "new": 0.4644566391369577,
+    "newSupported": true,
+    "old": 0.4644566391369577,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 4
+  },
+  {
+    "new": 0.451340189526401,
+    "newSupported": true,
+    "old": 0.451340189526401,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 6
+  },
+  {
+    "new": 0.3960347841393538,
+    "newSupported": true,
+    "old": 0.3960347841393538,
+    "oldSupported": true,
+    "probe": 27,
+    "reader": 7
+  },
+  {
+    "new": -0.35170305951127334,
+    "newSupported": true,
+    "old": -0.35170305951127334,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 0
+  },
+  {
+    "new": -0.17150793054832708,
+    "newSupported": true,
+    "old": -0.17150793054832708,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 1
+  },
+  {
+    "new": 0.14321635189068985,
+    "newSupported": true,
+    "old": 0.14321635189068985,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 2
+  },
+  {
+    "new": -0.16740962352266342,
+    "newSupported": true,
+    "old": -0.16740962352266342,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 3
+  },
+  {
+    "new": 0.3163798343516239,
+    "newSupported": true,
+    "old": 0.3163798343516239,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 4
+  },
+  {
+    "new": -0.248442904508944,
+    "newSupported": true,
+    "old": -0.248442904508944,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 6
+  },
+  {
+    "new": -0.027398630108731364,
+    "newSupported": true,
+    "old": -0.027398630108731364,
+    "oldSupported": true,
+    "probe": 28,
+    "reader": 7
+  },
+  {
+    "new": 0.5902414378451395,
+    "newSupported": true,
+    "old": 0.5902414378451395,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 0
+  },
+  {
+    "new": -0.16609074797909745,
+    "newSupported": true,
+    "old": -0.16609074797909745,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 1
+  },
+  {
+    "new": -0.20313061660123732,
+    "newSupported": true,
+    "old": -0.20313061660123732,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 2
+  },
+  {
+    "new": 0.1756224800244438,
+    "newSupported": true,
+    "old": 0.1756224800244438,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 3
+  },
+  {
+    "new": -0.016358178308953045,
+    "newSupported": true,
+    "old": -0.016358178308953045,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 4
+  },
+  {
+    "new": 0.24611440606354407,
+    "newSupported": true,
+    "old": 0.24611440606354407,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 6
+  },
+  {
+    "new": 0.3156104359718463,
+    "newSupported": true,
+    "old": 0.3156104359718463,
+    "oldSupported": true,
+    "probe": 29,
+    "reader": 7
+  },
+  {
+    "new": -0.0917931266226848,
+    "newSupported": true,
+    "old": -0.0917931266226848,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 0
+  },
+  {
+    "new": -0.2036276422099542,
+    "newSupported": true,
+    "old": -0.2036276422099542,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 1
+  },
+  {
+    "new": 0.2704875172118181,
+    "newSupported": true,
+    "old": 0.2704875172118181,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 2
+  },
+  {
+    "new": 0.09739532948262797,
+    "newSupported": true,
+    "old": 0.09739532948262797,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 3
+  },
+  {
+    "new": -0.09793141012935842,
+    "newSupported": true,
+    "old": -0.09793141012935842,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 4
+  },
+  {
+    "new": -0.11302864224178431,
+    "newSupported": true,
+    "old": -0.11302864224178431,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 6
+  },
+  {
+    "new": 0.23739010186508075,
+    "newSupported": true,
+    "old": 0.23739010186508075,
+    "oldSupported": true,
+    "probe": 30,
+    "reader": 7
+  },
+  {
+    "new": 0.6102495276558789,
+    "newSupported": true,
+    "old": 0.6102495276558789,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 0
+  },
+  {
+    "new": 0.0035642015534169402,
+    "newSupported": true,
+    "old": 0.0035642015534169402,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 1
+  },
+  {
+    "new": -0.15650846365915952,
+    "newSupported": true,
+    "old": -0.15650846365915952,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 2
+  },
+  {
+    "new": 0.3613616342570893,
+    "newSupported": true,
+    "old": 0.3613616342570893,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 3
+  },
+  {
+    "new": -0.10832231357477869,
+    "newSupported": true,
+    "old": -0.10832231357477869,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 4
+  },
+  {
+    "new": 0.41427637086262725,
+    "newSupported": true,
+    "old": 0.41427637086262725,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 6
+  },
+  {
+    "new": 0.5013621342413415,
+    "newSupported": true,
+    "old": 0.5013621342413415,
+    "oldSupported": true,
+    "probe": 31,
+    "reader": 7
+  },
+  {
+    "new": -0.1263921612551265,
+    "newSupported": true,
+    "old": -0.1263921612551265,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 0
+  },
+  {
+    "new": 0.08283516580621972,
+    "newSupported": true,
+    "old": 0.08283516580621972,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 1
+  },
+  {
+    "new": -0.45602719022415106,
+    "newSupported": true,
+    "old": -0.45602719022415106,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 2
+  },
+  {
+    "new": -0.420195187059573,
+    "newSupported": true,
+    "old": -0.420195187059573,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 3
+  },
+  {
+    "new": -0.11808750258926817,
+    "newSupported": true,
+    "old": -0.11808750258926817,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 4
+  },
+  {
+    "new": -0.045940335776599416,
+    "newSupported": true,
+    "old": -0.045940335776599416,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 6
+  },
+  {
+    "new": -0.28020250181959755,
+    "newSupported": true,
+    "old": -0.28020250181959755,
+    "oldSupported": true,
+    "probe": 32,
+    "reader": 7
+  },
+  {
+    "new": -0.5758864611274318,
+    "newSupported": true,
+    "old": -0.5758864611274318,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 0
+  },
+  {
+    "new": 0.11007208360206436,
+    "newSupported": true,
+    "old": 0.11007208360206436,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 1
+  },
+  {
+    "new": -0.12552444114242436,
+    "newSupported": true,
+    "old": -0.12552444114242436,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 2
+  },
+  {
+    "new": -0.43809349919111745,
+    "newSupported": true,
+    "old": -0.43809349919111745,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 3
+  },
+  {
+    "new": -0.18279207143443954,
+    "newSupported": true,
+    "old": -0.18279207143443954,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 4
+  },
+  {
+    "new": -0.2618234199381636,
+    "newSupported": true,
+    "old": -0.2618234199381636,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 6
+  },
+  {
+    "new": -0.2980841443259509,
+    "newSupported": true,
+    "old": -0.2980841443259509,
+    "oldSupported": true,
+    "probe": 33,
+    "reader": 7
+  },
+  {
+    "new": 0.28323259738478157,
+    "newSupported": true,
+    "old": 0.28323259738478157,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 0
+  },
+  {
+    "new": -0.12002871891505605,
+    "newSupported": true,
+    "old": -0.12002871891505605,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 1
+  },
+  {
+    "new": 0.013089479231971323,
+    "newSupported": true,
+    "old": 0.013089479231971323,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 2
+  },
+  {
+    "new": 0.24038237468764137,
+    "newSupported": true,
+    "old": 0.24038237468764137,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 3
+  },
+  {
+    "new": 0.3384557049386356,
+    "newSupported": true,
+    "old": 0.3384557049386356,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 4
+  },
+  {
+    "new": 0.20642663752694979,
+    "newSupported": true,
+    "old": 0.20642663752694979,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 6
+  },
+  {
+    "new": 0.3804105749662242,
+    "newSupported": true,
+    "old": 0.3804105749662242,
+    "oldSupported": true,
+    "probe": 34,
+    "reader": 7
+  },
+  {
+    "new": -0.1537632498350751,
+    "newSupported": true,
+    "old": -0.1537632498350751,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 0
+  },
+  {
+    "new": 0.009673509656927537,
+    "newSupported": true,
+    "old": 0.009673509656927537,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 1
+  },
+  {
+    "new": -0.137356244702771,
+    "newSupported": true,
+    "old": -0.137356244702771,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 2
+  },
+  {
+    "new": -0.3666960675298975,
+    "newSupported": true,
+    "old": -0.3666960675298975,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 3
+  },
+  {
+    "new": 0.3609810987892698,
+    "newSupported": true,
+    "old": 0.3609810987892698,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 4
+  },
+  {
+    "new": -0.26440125371189194,
+    "newSupported": true,
+    "old": -0.26440125371189194,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 6
+  },
+  {
+    "new": -0.2266962243023506,
+    "newSupported": true,
+    "old": -0.2266962243023506,
+    "oldSupported": true,
+    "probe": 35,
+    "reader": 7
+  },
+  {
+    "new": -0.3017648846316156,
+    "newSupported": true,
+    "old": -0.3017648846316156,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 0
+  },
+  {
+    "new": -0.19440005279446299,
+    "newSupported": true,
+    "old": -0.19440005279446299,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 1
+  },
+  {
+    "new": -0.0028145942103227307,
+    "newSupported": true,
+    "old": -0.0028145942103227307,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 2
+  },
+  {
+    "new": -0.11787276152299951,
+    "newSupported": true,
+    "old": -0.11787276152299951,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 3
+  },
+  {
+    "new": -0.03732855456146633,
+    "newSupported": true,
+    "old": -0.03732855456146633,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 4
+  },
+  {
+    "new": -0.06214495500083873,
+    "newSupported": true,
+    "old": -0.06214495500083873,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 6
+  },
+  {
+    "new": 0.022136890769907158,
+    "newSupported": true,
+    "old": 0.022136890769907158,
+    "oldSupported": true,
+    "probe": 36,
+    "reader": 7
+  },
+  {
+    "new": 0.5437318463818133,
+    "newSupported": true,
+    "old": 0.5437318463818133,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 0
+  },
+  {
+    "new": 0.07229080881519753,
+    "newSupported": true,
+    "old": 0.07229080881519753,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 1
+  },
+  {
+    "new": -0.09324631751076842,
+    "newSupported": true,
+    "old": -0.09324631751076842,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 2
+  },
+  {
+    "new": 0.412896814499907,
+    "newSupported": true,
+    "old": 0.412896814499907,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 3
+  },
+  {
+    "new": -0.04971089831974124,
+    "newSupported": true,
+    "old": -0.04971089831974124,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 4
+  },
+  {
+    "new": 0.43670548324409975,
+    "newSupported": true,
+    "old": 0.43670548324409975,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 6
+  },
+  {
+    "new": 0.5529025930710664,
+    "newSupported": true,
+    "old": 0.5529025930710664,
+    "oldSupported": true,
+    "probe": 37,
+    "reader": 7
+  },
+  {
+    "new": -0.0888699585070349,
+    "newSupported": true,
+    "old": -0.0888699585070349,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 0
+  },
+  {
+    "new": -0.06162559538100293,
+    "newSupported": true,
+    "old": -0.06162559538100293,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 1
+  },
+  {
+    "new": 0.3484212462417622,
+    "newSupported": true,
+    "old": 0.3484212462417622,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 2
+  },
+  {
+    "new": 0.30287435771379717,
+    "newSupported": true,
+    "old": 0.30287435771379717,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 3
+  },
+  {
+    "new": 0.19536435756245824,
+    "newSupported": true,
+    "old": 0.19536435756245824,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 4
+  },
+  {
+    "new": 0.057905630627953626,
+    "newSupported": true,
+    "old": 0.057905630627953626,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 6
+  },
+  {
+    "new": 0.44288992304929337,
+    "newSupported": true,
+    "old": 0.44288992304929337,
+    "oldSupported": true,
+    "probe": 38,
+    "reader": 7
+  },
+  {
+    "new": -0.6169935540842563,
+    "newSupported": true,
+    "old": -0.6169935540842563,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 0
+  },
+  {
+    "new": -0.16187597190562808,
+    "newSupported": true,
+    "old": -0.16187597190562808,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 1
+  },
+  {
+    "new": 0.437499287419876,
+    "newSupported": true,
+    "old": 0.437499287419876,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 2
+  },
+  {
+    "new": -0.18499754784412084,
+    "newSupported": true,
+    "old": -0.18499754784412084,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 3
+  },
+  {
+    "new": 0.37882337287404727,
+    "newSupported": true,
+    "old": 0.37882337287404727,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 4
+  },
+  {
+    "new": -0.48373056759956556,
+    "newSupported": true,
+    "old": -0.48373056759956556,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 6
+  },
+  {
+    "new": -0.04499524900825738,
+    "newSupported": true,
+    "old": -0.04499524900825738,
+    "oldSupported": true,
+    "probe": 39,
+    "reader": 7
+  },
+  {
+    "new": 0.6705956650372444,
+    "newSupported": true,
+    "old": 0.6705956650372444,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 0
+  },
+  {
+    "new": 0.18563670540718483,
+    "newSupported": true,
+    "old": 0.18563670540718483,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 1
+  },
+  {
+    "new": -0.05558626563699423,
+    "newSupported": true,
+    "old": -0.05558626563699423,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 2
+  },
+  {
+    "new": 0.48607096261739136,
+    "newSupported": true,
+    "old": 0.48607096261739136,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 3
+  },
+  {
+    "new": 0.2468992568172333,
+    "newSupported": true,
+    "old": 0.2468992568172333,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 4
+  },
+  {
+    "new": 0.45776494292069386,
+    "newSupported": true,
+    "old": 0.45776494292069386,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 6
+  },
+  {
+    "new": 0.626046534715452,
+    "newSupported": true,
+    "old": 0.626046534715452,
+    "oldSupported": true,
+    "probe": 40,
+    "reader": 7
+  },
+  {
+    "new": -0.13427395567537193,
+    "newSupported": true,
+    "old": -0.13427395567537193,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 0
+  },
+  {
+    "new": -0.14765881013598323,
+    "newSupported": true,
+    "old": -0.14765881013598323,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 1
+  },
+  {
+    "new": 0.40558707082564377,
+    "newSupported": true,
+    "old": 0.40558707082564377,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 2
+  },
+  {
+    "new": 0.2032968002737731,
+    "newSupported": true,
+    "old": 0.2032968002737731,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 3
+  },
+  {
+    "new": 0.3067044102001217,
+    "newSupported": true,
+    "old": 0.3067044102001217,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 4
+  },
+  {
+    "new": -0.09458592604825354,
+    "newSupported": true,
+    "old": -0.09458592604825354,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 6
+  },
+  {
+    "new": 0.3433091596049447,
+    "newSupported": true,
+    "old": 0.3433091596049447,
+    "oldSupported": true,
+    "probe": 41,
+    "reader": 7
+  },
+  {
+    "new": -0.0729901528743026,
+    "newSupported": true,
+    "old": -0.0729901528743026,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 0
+  },
+  {
+    "new": -0.12619484793413827,
+    "newSupported": true,
+    "old": -0.12619484793413827,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 1
+  },
+  {
+    "new": -0.1805480324828534,
+    "newSupported": true,
+    "old": -0.1805480324828534,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 2
+  },
+  {
+    "new": -0.23283858036344857,
+    "newSupported": true,
+    "old": -0.23283858036344857,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 3
+  },
+  {
+    "new": 0.2620933317114095,
+    "newSupported": true,
+    "old": 0.2620933317114095,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 4
+  },
+  {
+    "new": -0.09537606534310632,
+    "newSupported": true,
+    "old": -0.09537606534310632,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 6
+  },
+  {
+    "new": -0.09283743395347435,
+    "newSupported": true,
+    "old": -0.09283743395347435,
+    "oldSupported": true,
+    "probe": 42,
+    "reader": 7
+  },
+  {
+    "new": 0.1806324682889421,
+    "newSupported": true,
+    "old": 0.1806324682889421,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 0
+  },
+  {
+    "new": 0.26291696115719143,
+    "newSupported": true,
+    "old": 0.26291696115719143,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 1
+  },
+  {
+    "new": 0.4751204614353242,
+    "newSupported": true,
+    "old": 0.4751204614353242,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 2
+  },
+  {
+    "new": 0.5305349509430775,
+    "newSupported": true,
+    "old": 0.5305349509430775,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 3
+  },
+  {
+    "new": 0.06201146971210951,
+    "newSupported": true,
+    "old": 0.06201146971210951,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 4
+  },
+  {
+    "new": 0.14063426620652045,
+    "newSupported": true,
+    "old": 0.14063426620652045,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 6
+  },
+  {
+    "new": 0.67049159937163,
+    "newSupported": true,
+    "old": 0.67049159937163,
+    "oldSupported": true,
+    "probe": 43,
+    "reader": 7
+  },
+  {
+    "new": -0.17655098621519116,
+    "newSupported": true,
+    "old": -0.17655098621519116,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 0
+  },
+  {
+    "new": -0.06697641008895178,
+    "newSupported": true,
+    "old": -0.06697641008895178,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 1
+  },
+  {
+    "new": -0.09616875804977035,
+    "newSupported": true,
+    "old": -0.09616875804977035,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 2
+  },
+  {
+    "new": -0.29853477238870224,
+    "newSupported": true,
+    "old": -0.29853477238870224,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 3
+  },
+  {
+    "new": -0.08184484711867183,
+    "newSupported": true,
+    "old": -0.08184484711867183,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 4
+  },
+  {
+    "new": -0.2140040103651759,
+    "newSupported": true,
+    "old": -0.2140040103651759,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 6
+  },
+  {
+    "new": -0.1585287667973339,
+    "newSupported": true,
+    "old": -0.1585287667973339,
+    "oldSupported": true,
+    "probe": 44,
+    "reader": 7
+  },
+  {
+    "new": -0.7737788788727724,
+    "newSupported": true,
+    "old": -0.7737788788727724,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 0
+  },
+  {
+    "new": 0.2853998867988212,
+    "newSupported": true,
+    "old": 0.2853998867988212,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 1
+  },
+  {
+    "new": 0.16307154830826287,
+    "newSupported": true,
+    "old": 0.16307154830826287,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 2
+  },
+  {
+    "new": -0.5426800139676222,
+    "newSupported": true,
+    "old": -0.5426800139676222,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 3
+  },
+  {
+    "new": 0.018784256467981528,
+    "newSupported": true,
+    "old": 0.018784256467981528,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 4
+  },
+  {
+    "new": -0.6000951180551566,
+    "newSupported": true,
+    "old": -0.6000951180551566,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 6
+  },
+  {
+    "new": -0.4026423997015615,
+    "newSupported": true,
+    "old": -0.4026423997015615,
+    "oldSupported": true,
+    "probe": 45,
+    "reader": 7
+  },
+  {
+    "new": 0.13897709082405957,
+    "newSupported": true,
+    "old": 0.13897709082405957,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 0
+  },
+  {
+    "new": 0.14747469209488392,
+    "newSupported": true,
+    "old": 0.14747469209488392,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 1
+  },
+  {
+    "new": 0.5120055557501745,
+    "newSupported": true,
+    "old": 0.5120055557501745,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 2
+  },
+  {
+    "new": 0.46320303070839525,
+    "newSupported": true,
+    "old": 0.46320303070839525,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 3
+  },
+  {
+    "new": -0.1090430870673029,
+    "newSupported": true,
+    "old": -0.1090430870673029,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 4
+  },
+  {
+    "new": 0.03638315586819348,
+    "newSupported": true,
+    "old": 0.03638315586819348,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 6
+  },
+  {
+    "new": 0.6031740173524796,
+    "newSupported": true,
+    "old": 0.6031740173524796,
+    "oldSupported": true,
+    "probe": 46,
+    "reader": 7
+  },
+  {
+    "new": 0.2131876884722505,
+    "newSupported": true,
+    "old": 0.2131876884722505,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 0
+  },
+  {
+    "new": -0.14883180059296033,
+    "newSupported": true,
+    "old": -0.14883180059296033,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 1
+  },
+  {
+    "new": -0.27073919436327537,
+    "newSupported": true,
+    "old": -0.27073919436327537,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 2
+  },
+  {
+    "new": -0.2033965727623263,
+    "newSupported": true,
+    "old": -0.2033965727623263,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 3
+  },
+  {
+    "new": -0.15436242489487279,
+    "newSupported": true,
+    "old": -0.15436242489487279,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 4
+  },
+  {
+    "new": -0.029648238662819914,
+    "newSupported": true,
+    "old": -0.029648238662819914,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 6
+  },
+  {
+    "new": -0.06339385762279151,
+    "newSupported": true,
+    "old": -0.06339385762279151,
+    "oldSupported": true,
+    "probe": 47,
+    "reader": 7
+  },
+  {
+    "new": 0.25689723535234243,
+    "newSupported": true,
+    "old": 0.25689723535234243,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 0
+  },
+  {
+    "new": -0.19373097416968638,
+    "newSupported": true,
+    "old": -0.19373097416968638,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 1
+  },
+  {
+    "new": -0.19745693856346078,
+    "newSupported": true,
+    "old": -0.19745693856346078,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 2
+  },
+  {
+    "new": -0.12006202576859278,
+    "newSupported": true,
+    "old": -0.12006202576859278,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 3
+  },
+  {
+    "new": -0.05656608633717006,
+    "newSupported": true,
+    "old": -0.05656608633717006,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 4
+  },
+  {
+    "new": -0.0075237690240306885,
+    "newSupported": true,
+    "old": -0.0075237690240306885,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 6
+  },
+  {
+    "new": 0.0199287520848032,
+    "newSupported": true,
+    "old": 0.0199287520848032,
+    "oldSupported": true,
+    "probe": 48,
+    "reader": 7
+  },
+  {
+    "new": -0.29897563816349054,
+    "newSupported": true,
+    "old": -0.29897563816349054,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 0
+  },
+  {
+    "new": 0.2789542969675708,
+    "newSupported": true,
+    "old": 0.2789542969675708,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 1
+  },
+  {
+    "new": -0.22874878173503577,
+    "newSupported": true,
+    "old": -0.22874878173503577,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 2
+  },
+  {
+    "new": -0.544214410768749,
+    "newSupported": true,
+    "old": -0.544214410768749,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 3
+  },
+  {
+    "new": 0.5413315059993173,
+    "newSupported": true,
+    "old": 0.5413315059993173,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 4
+  },
+  {
+    "new": -0.3530935070967698,
+    "newSupported": true,
+    "old": -0.3530935070967698,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 5
+  },
+  {
+    "new": -0.49999999999998956,
+    "newSupported": true,
+    "old": -0.49999999999998956,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 6
+  },
+  {
+    "new": -0.4041725208826021,
+    "newSupported": true,
+    "old": -0.4041725208826021,
+    "oldSupported": true,
+    "probe": 49,
+    "reader": 7
+  },
+  {
+    "new": 0.3478711350020649,
+    "newSupported": true,
+    "old": 0.3478711350020649,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 0
+  },
+  {
+    "new": -0.21791171299244336,
+    "newSupported": true,
+    "old": -0.21791171299244336,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 1
+  },
+  {
+    "new": -0.22314047901843115,
+    "newSupported": true,
+    "old": -0.22314047901843115,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 2
+  },
+  {
+    "new": 0.03413330177981391,
+    "newSupported": true,
+    "old": 0.03413330177981391,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 3
+  },
+  {
+    "new": -0.11745626433071153,
+    "newSupported": true,
+    "old": -0.11745626433071153,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 4
+  },
+  {
+    "new": 0.16192671891086255,
+    "newSupported": true,
+    "old": 0.16192671891086255,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 6
+  },
+  {
+    "new": 0.17414707934052043,
+    "newSupported": true,
+    "old": 0.17414707934052043,
+    "oldSupported": true,
+    "probe": 50,
+    "reader": 7
+  },
+  {
+    "new": -0.15535924364525378,
+    "newSupported": true,
+    "old": -0.15535924364525378,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 0
+  },
+  {
+    "new": -0.13413496571340777,
+    "newSupported": true,
+    "old": -0.13413496571340777,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 1
+  },
+  {
+    "new": 0.24837897553059873,
+    "newSupported": true,
+    "old": 0.24837897553059873,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 2
+  },
+  {
+    "new": 0.22308173537515372,
+    "newSupported": true,
+    "old": 0.22308173537515372,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 3
+  },
+  {
+    "new": -0.06418392660652161,
+    "newSupported": true,
+    "old": -0.06418392660652161,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 4
+  },
+  {
+    "new": 0.06338736448879291,
+    "newSupported": true,
+    "old": 0.06338736448879291,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 6
+  },
+  {
+    "new": 0.36307546059241863,
+    "newSupported": true,
+    "old": 0.36307546059241863,
+    "oldSupported": true,
+    "probe": 51,
+    "reader": 7
+  },
+  {
+    "new": 0.4316491961729665,
+    "newSupported": true,
+    "old": 0.4316491961729665,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 0
+  },
+  {
+    "new": -0.2191756273638858,
+    "newSupported": true,
+    "old": -0.2191756273638858,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 1
+  },
+  {
+    "new": -0.19069003216764893,
+    "newSupported": true,
+    "old": -0.19069003216764893,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 2
+  },
+  {
+    "new": 0.017084900170500652,
+    "newSupported": true,
+    "old": 0.017084900170500652,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 3
+  },
+  {
+    "new": -0.0767421329886562,
+    "newSupported": true,
+    "old": -0.0767421329886562,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 4
+  },
+  {
+    "new": 0.09307314508792128,
+    "newSupported": true,
+    "old": 0.09307314508792128,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 6
+  },
+  {
+    "new": 0.15709506662788617,
+    "newSupported": true,
+    "old": 0.15709506662788617,
+    "oldSupported": true,
+    "probe": 52,
+    "reader": 7
+  },
+  {
+    "new": -0.5542488048265155,
+    "newSupported": true,
+    "old": -0.5542488048265155,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 0
+  },
+  {
+    "new": 0.0031965902208593022,
+    "newSupported": true,
+    "old": 0.0031965902208593022,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 1
+  },
+  {
+    "new": -0.0921577395372783,
+    "newSupported": true,
+    "old": -0.0921577395372783,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 2
+  },
+  {
+    "new": -0.3613163157934032,
+    "newSupported": true,
+    "old": -0.3613163157934032,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 3
+  },
+  {
+    "new": 0.34665274090906667,
+    "newSupported": true,
+    "old": 0.34665274090906667,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 4
+  },
+  {
+    "new": -0.2117547627807925,
+    "newSupported": true,
+    "old": -0.2117547627807925,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 6
+  },
+  {
+    "new": -0.22131103097992777,
+    "newSupported": true,
+    "old": -0.22131103097992777,
+    "oldSupported": true,
+    "probe": 53,
+    "reader": 7
+  },
+  {
+    "new": -0.6110643314997325,
+    "newSupported": true,
+    "old": -0.6110643314997325,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 0
+  },
+  {
+    "new": -0.16556811200041063,
+    "newSupported": true,
+    "old": -0.16556811200041063,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 1
+  },
+  {
+    "new": 0.38825975381314,
+    "newSupported": true,
+    "old": 0.38825975381314,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 2
+  },
+  {
+    "new": -0.1783338670606609,
+    "newSupported": true,
+    "old": -0.1783338670606609,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 3
+  },
+  {
+    "new": -0.1563618321099562,
+    "newSupported": true,
+    "old": -0.1563618321099562,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 4
+  },
+  {
+    "new": -0.41315740919090405,
+    "newSupported": true,
+    "old": -0.41315740919090405,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 6
+  },
+  {
+    "new": -0.0383323006382493,
+    "newSupported": true,
+    "old": -0.0383323006382493,
+    "oldSupported": true,
+    "probe": 54,
+    "reader": 7
+  },
+  {
+    "new": -0.13300408426658672,
+    "newSupported": true,
+    "old": -0.13300408426658672,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 0
+  },
+  {
+    "new": 0.01917550132904433,
+    "newSupported": true,
+    "old": 0.01917550132904433,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 1
+  },
+  {
+    "new": 0.43413646588748145,
+    "newSupported": true,
+    "old": 0.43413646588748145,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 2
+  },
+  {
+    "new": 0.3749039343496734,
+    "newSupported": true,
+    "old": 0.3749039343496734,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 3
+  },
+  {
+    "new": 0.46141686410201305,
+    "newSupported": true,
+    "old": 0.46141686410201305,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 4
+  },
+  {
+    "new": 0.07745742393857362,
+    "newSupported": true,
+    "old": 0.07745742393857362,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 6
+  },
+  {
+    "new": 0.5149186965454864,
+    "newSupported": true,
+    "old": 0.5149186965454864,
+    "oldSupported": true,
+    "probe": 55,
+    "reader": 7
+  },
+  {
+    "new": -0.3239530858714078,
+    "newSupported": true,
+    "old": -0.3239530858714078,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 0
+  },
+  {
+    "new": -0.0700042547100587,
+    "newSupported": true,
+    "old": -0.0700042547100587,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 1
+  },
+  {
+    "new": 0.07808241581134978,
+    "newSupported": true,
+    "old": 0.07808241581134978,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 2
+  },
+  {
+    "new": -0.29503019625643195,
+    "newSupported": true,
+    "old": -0.29503019625643195,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 3
+  },
+  {
+    "new": 0.1665710817482971,
+    "newSupported": true,
+    "old": 0.1665710817482971,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 4
+  },
+  {
+    "new": -0.33524511415265146,
+    "newSupported": true,
+    "old": -0.33524511415265146,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 5
+  },
+  {
+    "new": -0.4999999999999894,
+    "newSupported": true,
+    "old": -0.4999999999999894,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 6
+  },
+  {
+    "new": -0.1550342673537653,
+    "newSupported": true,
+    "old": -0.1550342673537653,
+    "oldSupported": true,
+    "probe": 56,
+    "reader": 7
+  },
+  {
+    "new": -0.8184781531396641,
+    "newSupported": true,
+    "old": -0.8184781531396641,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 0
+  },
+  {
+    "new": 0.14777595019107395,
+    "newSupported": true,
+    "old": 0.14777595019107395,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 1
+  },
+  {
+    "new": 0.19575593114663908,
+    "newSupported": true,
+    "old": 0.19575593114663908,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 2
+  },
+  {
+    "new": -0.4744862929605524,
+    "newSupported": true,
+    "old": -0.4744862929605524,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 3
+  },
+  {
+    "new": 0.6427986810012031,
+    "newSupported": true,
+    "old": 0.6427986810012031,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 4
+  },
+  {
+    "new": -0.5450649469063855,
+    "newSupported": true,
+    "old": -0.5450649469063855,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 5
+  },
+  {
+    "new": -0.49999999999998956,
+    "newSupported": true,
+    "old": -0.49999999999998956,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 6
+  },
+  {
+    "new": -0.3344544188077175,
+    "newSupported": true,
+    "old": -0.3344544188077175,
+    "oldSupported": true,
+    "probe": 57,
+    "reader": 7
+  },
+  {
+    "new": 0.008627981372622157,
+    "newSupported": true,
+    "old": 0.008627981372622157,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 0
+  },
+  {
+    "new": -0.2182381277828964,
+    "newSupported": true,
+    "old": -0.2182381277828964,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 1
+  },
+  {
+    "new": 0.1435963600830995,
+    "newSupported": true,
+    "old": 0.1435963600830995,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 2
+  },
+  {
+    "new": 0.0277825449752215,
+    "newSupported": true,
+    "old": 0.0277825449752215,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 3
+  },
+  {
+    "new": -0.09404679489872557,
+    "newSupported": true,
+    "old": -0.09404679489872557,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 4
+  },
+  {
+    "new": -0.09464221270983743,
+    "newSupported": true,
+    "old": -0.09464221270983743,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 6
+  },
+  {
+    "new": 0.16777133539539205,
+    "newSupported": true,
+    "old": 0.16777133539539205,
+    "oldSupported": true,
+    "probe": 58,
+    "reader": 7
+  },
+  {
+    "new": 0.06065859923674443,
+    "newSupported": true,
+    "old": 0.06065859923674443,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 0
+  },
+  {
+    "new": 0.14566773779477085,
+    "newSupported": true,
+    "old": 0.14566773779477085,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 1
+  },
+  {
+    "new": 0.3934700256903087,
+    "newSupported": true,
+    "old": 0.3934700256903087,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 2
+  },
+  {
+    "new": 0.47604222329139456,
+    "newSupported": true,
+    "old": 0.47604222329139456,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 3
+  },
+  {
+    "new": 0.7037990794074609,
+    "newSupported": true,
+    "old": 0.7037990794074609,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 4
+  },
+  {
+    "new": 0.19011940381192624,
+    "newSupported": true,
+    "old": 0.19011940381192624,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 6
+  },
+  {
+    "new": 0.6160377144256879,
+    "newSupported": true,
+    "old": 0.6160377144256879,
+    "oldSupported": true,
+    "probe": 59,
+    "reader": 7
+  },
+  {
+    "new": -0.1417638997802243,
+    "newSupported": true,
+    "old": -0.1417638997802243,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 0
+  },
+  {
+    "new": -0.17858065998947636,
+    "newSupported": true,
+    "old": -0.17858065998947636,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 1
+  },
+  {
+    "new": 0.23063543083340898,
+    "newSupported": true,
+    "old": 0.23063543083340898,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 2
+  },
+  {
+    "new": 0.15427666873194795,
+    "newSupported": true,
+    "old": 0.15427666873194795,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 3
+  },
+  {
+    "new": -0.04585476021843242,
+    "newSupported": true,
+    "old": -0.04585476021843242,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 4
+  },
+  {
+    "new": 0.002992040692278206,
+    "newSupported": true,
+    "old": 0.002992040692278206,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999084,
+    "newSupported": true,
+    "old": 0.49999999999999084,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 6
+  },
+  {
+    "new": 0.29428773521419,
+    "newSupported": true,
+    "old": 0.29428773521419,
+    "oldSupported": true,
+    "probe": 60,
+    "reader": 7
+  },
+  {
+    "new": 0.7311843118177505,
+    "newSupported": true,
+    "old": 0.7311843118177505,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 0
+  },
+  {
+    "new": 0.23814125151244228,
+    "newSupported": true,
+    "old": 0.23814125151244228,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 1
+  },
+  {
+    "new": -0.10751698908134989,
+    "newSupported": true,
+    "old": -0.10751698908134989,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 2
+  },
+  {
+    "new": 0.5168798761261335,
+    "newSupported": true,
+    "old": 0.5168798761261335,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 3
+  },
+  {
+    "new": -0.0004217759606696403,
+    "newSupported": true,
+    "old": -0.0004217759606696403,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 4
+  },
+  {
+    "new": 0.526722102469054,
+    "newSupported": true,
+    "old": 0.526722102469054,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 6
+  },
+  {
+    "new": 0.6568544982988807,
+    "newSupported": true,
+    "old": 0.6568544982988807,
+    "oldSupported": true,
+    "probe": 61,
+    "reader": 7
+  },
+  {
+    "new": 0.2598295085613947,
+    "newSupported": true,
+    "old": 0.2598295085613947,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 0
+  },
+  {
+    "new": 0.2009542430676106,
+    "newSupported": true,
+    "old": 0.2009542430676106,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 1
+  },
+  {
+    "new": 0.2291621595287764,
+    "newSupported": true,
+    "old": 0.2291621595287764,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 2
+  },
+  {
+    "new": 0.49617146821919855,
+    "newSupported": true,
+    "old": 0.49617146821919855,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 3
+  },
+  {
+    "new": 0.4056683984429558,
+    "newSupported": true,
+    "old": 0.4056683984429558,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 4
+  },
+  {
+    "new": 0.31015666407170206,
+    "newSupported": true,
+    "old": 0.31015666407170206,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 6
+  },
+  {
+    "new": 0.6361619090468402,
+    "newSupported": true,
+    "old": 0.6361619090468402,
+    "oldSupported": true,
+    "probe": 62,
+    "reader": 7
+  },
+  {
+    "new": -0.18102886181496897,
+    "newSupported": true,
+    "old": -0.18102886181496897,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 0
+  },
+  {
+    "new": -0.03972752524176662,
+    "newSupported": true,
+    "old": -0.03972752524176662,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 1
+  },
+  {
+    "new": 0.36406404062168,
+    "newSupported": true,
+    "old": 0.36406404062168,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 2
+  },
+  {
+    "new": 0.32467095760733217,
+    "newSupported": true,
+    "old": 0.32467095760733217,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 3
+  },
+  {
+    "new": 0.4093344207161386,
+    "newSupported": true,
+    "old": 0.4093344207161386,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 4
+  },
+  {
+    "new": 0.0958089926588261,
+    "newSupported": true,
+    "old": 0.0958089926588261,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 5
+  },
+  {
+    "new": 0.49999999999999317,
+    "newSupported": true,
+    "old": 0.49999999999999317,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 6
+  },
+  {
+    "new": 0.46469152367665595,
+    "newSupported": true,
+    "old": 0.46469152367665595,
+    "oldSupported": true,
+    "probe": 63,
+    "reader": 7
+  }
+]

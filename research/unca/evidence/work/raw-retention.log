@@ -1,0 +1,12 @@
+=== RUN   TestArchivedRawRetention
+    unca_paired_sensor_test.go:88: delay=1s arm=0 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1946649436889887 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=1s arm=0 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.2519739072418365 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=0 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.0799131905706632 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=0 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1329127909214154 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=1s arm=1 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1556067697595842 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=1s arm=1 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.2519739072418365 0.1979838508498434 0.1979838508498434 0.1979838508498434]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=1 ablated=0 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.065030916562329 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+    unca_paired_sensor_test.go:88: delay=24h0m0s arm=1 ablated=1 edge={480 480 false  0} detector=[480 484 485 486] rank=[480 481 482 483] values=[1.1329127909214154 0.10757001710440178 0.10757001710440178 0.10757001710440178]
+--- PASS: TestArchivedRawRetention (20.05s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	20.062s

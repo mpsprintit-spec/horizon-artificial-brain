@@ -62,12 +62,21 @@ func (e *Engine) advanceHypothetical(state, confidence map[knowledge.NodeID]floa
 // Only the new, explicitly versioned continuation readout uses total ordering
 // of opposing channels. Historical hypothetical/recurrent laws stay intact.
 func (e *Engine) advanceHypotheticalWithSynapseOrder(state, confidence map[knowledge.NodeID]float64, now time.Time, cycles int, totalOrder bool) (map[knowledge.NodeID]float64, map[knowledge.NodeID]float64) {
+	return e.previewAdvance(state, confidence, now, cycles, totalOrder, nil)
+}
+func (e *Engine) previewAdvance(state, confidence map[knowledge.NodeID]float64, now time.Time, cycles int, totalOrder bool, flow *activityFlow) (map[knowledge.NodeID]float64, map[knowledge.NodeID]float64) {
 	if e == nil || e.Memory == nil {
 		return cloneState(state), cloneState(confidence)
 	}
 	state = cloneState(state)
 	confidence = cloneState(confidence)
+	if cycles > 0 {
+		e.microsteps.Add(uint64(cycles))
+	}
 	for i := 0; i < cycles; i++ {
+		if flow != nil {
+			flow.begin(state)
+		}
 		next := map[knowledge.NodeID]float64{}
 		nextConfidence := map[knowledge.NodeID]float64{}
 		for _, id := range sortedNodeIDs(state) {
@@ -77,12 +86,14 @@ func (e *Engine) advanceHypotheticalWithSynapseOrder(state, confidence map[knowl
 			}
 			next[id] = n.RestingActivation
 		}
+		audit := e.DCCT.beginStep(now, next)
 		for _, id := range sortedNodeIDs(state) {
 			level := state[id]
 			n := e.Memory.Registry.GetByID(id)
 			if n == nil {
 				continue
 			}
+			audit.carry(id, level, confidence[id], 1-e.Decay)
 			next[id] += level * (1 - e.Decay)
 			nextConfidence[id] = max(nextConfidence[id], confidence[id])
 			synapses := n.OutboundAll()
@@ -98,14 +109,22 @@ func (e *Engine) advanceHypotheticalWithSynapseOrder(state, confidence map[knowl
 			for _, s := range synapses {
 				age := temporalPenalty(now, s.LastActivation)
 				pulse := level * s.Weight * s.Confidence * e.SpreadRate * age
+				gain := 1.0
+				if flow != nil && s.Dynamic.Conductance != nil {
+					gain = e.Memory.Patterns.SynapticGain(s.Dynamic.Conductance, flow.cue, flow.sensory, func(g knowledge.ContributionGroup) bool { return flow.ready(e.Memory, g) }, func(frame []knowledge.NodeID) float64 { return e.Memory.LocalAlignment(s.TargetID, frame) })
+					pulse *= gain
+				}
+				ch := confidence[id] * s.Confidence * age
+				pulse, ch = audit.pulse(knowledge.ConductedEdge{Source: id, Target: s.TargetID, Inhibitory: s.Inhibitory, Kind: s.Kind}, level, confidence[id], pulse, ch, s.Weight*s.Confidence*e.SpreadRate*age*gain, s.Confidence*age, e.Inhibition)
 				if s.Inhibitory {
 					next[s.TargetID] -= pulse * e.Inhibition
 				} else {
 					next[s.TargetID] += pulse
 				}
-				nextConfidence[s.TargetID] = max(nextConfidence[s.TargetID], confidence[id]*s.Confidence*age)
+				nextConfidence[s.TargetID] = max(nextConfidence[s.TargetID], ch)
 			}
 		}
+		audit.end(next, nextConfidence)
 		state = normalize(next)
 		confidence = normalize(nextConfidence)
 	}

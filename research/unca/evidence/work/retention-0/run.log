@@ -1,0 +1,11 @@
+=== RUN   TestExperimentBlockHistorics
+    block_circuit_experiment_test.go:333: historical learned stops=432/432 (existing scalar harness; not raw blocks)
+--- PASS: TestExperimentBlockHistorics (8.18s)
+=== RUN   TestExperimentBlockAERetention
+    block_circuit_experiment_test.go:346: A-D full metrics identical: false; E1 full metrics identical: false
+--- PASS: TestExperimentBlockAERetention (128.93s)
+=== RUN   TestODPriorNumericalReadouts
+    order_distance_research_test.go:363: historical eight numeric readers exact=512/512 max_abs_drift=0
+--- PASS: TestODPriorNumericalReadouts (11.64s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	148.779s

@@ -1,0 +1,6 @@
+=== RUN   TestArchivedEqualExposure
+    unca_paired_sensor_test.go:262: arm=0 learned=1.0799131905706632 equal-exposure=1.1329127909214154 affected=1 ranks=[480 481 482 483]/[480 481 482 483]
+    unca_paired_sensor_test.go:262: arm=1 learned=1.065030916562329 equal-exposure=1.1329127909214154 affected=1 ranks=[480 481 482 483]/[480 481 482 483]
+--- PASS: TestArchivedEqualExposure (8.02s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	8.043s

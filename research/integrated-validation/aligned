@@ -1,0 +1,10 @@
+set -eu
+python3 - <<'PY'
+from pathlib import Path as P
+import json
+p=P('r/services/ai/runtime/post_test.go').resolve()
+s=p.read_text().replace('"educated", "day"','"measured", "prior", "corrected", "later"').replace('if stage == "day"','if stage != ""').replace('"YQ", "YQZ"','"YQ", "YQZ", "Y"').replace('if role == "YQZ" {','if role=="Y" {query=slices.Clone(pop[n+"Y"])}; if role == "YQZ" {')
+q=P('aligned.go').resolve();q.write_text(s);P('aligned-overlay.json').write_text(json.dumps({'Replace':{str(p):str(q)}}))
+PY
+GOFLAGS="-overlay=$PWD/aligned-overlay.json" bash build r alignedtest
+UC_ROOT=$PWD/new ./alignedtest -test.run '^TestUnifiedAblate$' -test.v -test.timeout 60m >new/aligned.log

@@ -1,0 +1,13 @@
+# Harness corrections, excluded from capability evidence
+
+The first information audit constructed two new circuits separately. Native construction timestamps differed, making the canonical states different before the witness intervention. The comparison was rejected and corrected to load the exact same saved parent; the corrected audit passes. This is a harness failure, not evidence that witness magnitudes affect adaptation.
+
+The first historical A–E1 invocation ran the test binary from the package root instead of services/ai/runtime; its relative testdata path was unavailable. Historical numeric/L1/STOP tests did run and passed. A–E1 is rerun from the correct working directory. No failed run is counted as capability failure or success.
+
+GNU /usr/bin/time was unavailable. Resource capture uses the included Python resource.getrusage/subprocess wrapper instead.
+
+The older odInit/cwInit fixture constructor rejected the edge parent's pre-existing sensor channel 0 (exact prototype), so that edge setup and the dependent launch failed before adaptation. The research initializer was corrected to reuse exact existing native sensor populations while still checking that ADC bit carriers are injective. No computation, matching or learning law changed. Raw's frozen main binary remains unchanged; edge receives the same main experiment code and a different setup helper only. Both binaries and checksums are retained.
+
+The first broad native runs filled workspace storage with full native JSON checkpoints. They stopped during round-trip restore, not because of a failed neural capability assertion. Completed conditions were retained; incomplete conditions were archived under evidence/failed and rerun from their exact parent. The resumed harness uses verified lossless gzip backup after native JSON save-and-restore, retaining an uncompressed SHA-256 manifest. It does not change the native serializer or Engine storage architecture. A complete marker is written only after all 100 experiences and all measurement stages. Completed D records provide the exact swapped-feedback yoke when resuming.
+
+The first complete-package restore detected that a standalone bundle did not carry the source's existing history boundary at 7196c8a. Default git clone therefore tried to traverse its unavailable parent. All archived bytes verified before that failure. The portable recovery now carries the original boundary metadata, unbundles objects into a fresh repository, restores refs and checks out the exact commit without rewriting history. A fresh Git fsck and full candidate metric rerun are required for final acceptance. The failed d428b80 recovery log is retained.

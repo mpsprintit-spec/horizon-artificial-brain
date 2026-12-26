@@ -10,6 +10,18 @@ import (
 // Reject foreign payloads rather than replaying only the recognized fraction
 // of a mixed record. Legacy process/think retain their lower-level meaning.
 func validateJournalPayload(event LoggedEvent) error {
+	if event.ThoughtContinuationVersion != 0 && ((event.ThoughtContinuationVersion != thoughtContinuationVersion &&
+		event.ThoughtContinuationVersion != 2 && event.ThoughtContinuationVersion != legacyThoughtContinuationVersion) ||
+		event.Type != EventTypeCognitiveThink || !event.DynamicsEncoding.HasEvidenceProvenance()) {
+		return errors.New("unsupported thought continuation contract")
+	}
+	if event.SensorFeedbackVersion != 0 &&
+		((event.SensorFeedbackVersion != scopedSensorFeedbackVersion &&
+			event.SensorFeedbackVersion != orderedSensorBindingVersion && event.SensorFeedbackVersion != boundVersion && event.SensorFeedbackVersion != continuityVersion && event.SensorFeedbackVersion != measuredCorrectionVersion) || (event.Type != EventTypeSensorIntent && event.Type != EventTypeProcess) ||
+			event.Event == nil || event.Event.SensorObservation == nil ||
+			!event.DynamicsEncoding.HasObservedFeedback()) {
+		return errors.New("unsupported sensor feedback contract")
+	}
 	if (event.Type == EventTypeNativeControl) != (event.SchemaVersion == nativeJournalSchemaVersion) {
 		return errors.New("native command requires WAL14")
 	}

@@ -1,0 +1,31 @@
+{
+  "stages": [
+    0,
+    8,
+    16,
+    25,
+    50,
+    100
+  ],
+  "fluid_domain": 51817,
+  "coupled_domain": 54239,
+  "step_ms": 50,
+  "tolerance": 0.025,
+  "rollout_read": 0.07,
+  "rollout_score": 0.04,
+  "meter_shift": 0.01,
+  "relevant_shift": 0.02,
+  "meter_pair": [
+    -0.85,
+    0.85
+  ],
+  "minimum_development": 0.9,
+  "minimum_held": 0.8,
+  "minimum_gain": 0.1,
+  "minimum_drop": 0.1,
+  "minimum_selection": 0.8,
+  "minimum_composition": 0.8,
+  "minimum_meter": 0.9,
+  "coupled_read": 0.09,
+  "coupled_score": 0.035
+}

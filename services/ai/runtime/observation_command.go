@@ -94,6 +94,7 @@ func (r *BrainRuntime) processObservationCommand(event Event, command Observatio
 		return CognitiveInterpretation{}, false, err
 	}
 	if command.Experience != nil {
+		r.stampExperienceLocked(command.Experience)
 		if err = r.validateExperienceLocked(*command.Experience); err != nil {
 			return CognitiveInterpretation{}, false, err
 		}
@@ -144,10 +145,14 @@ func normalizeObservationCommand(event Event, command ObservationCommand, at tim
 
 func (r *BrainRuntime) applyObservationCommandLocked(event Event, command ObservationCommand) (CognitiveInterpretation, bool, error) {
 	input := command.Input
-	if r.composition!=nil && knowledge.CanonicalSurfaceModality(input.Modality)=="language" && len(input.Tokens)>0 {
-		r.composition.Words=nil
-		r.composition.Unsupported=len(input.Tokens)>knowledge.MaxCompositionWords
-		if !r.composition.Unsupported {for _,word:=range input.Tokens {r.composition.Words=append(r.composition.Words,knowledge.EncodeObservation(word,"language").Values)}}
+	if r.composition != nil && knowledge.CanonicalSurfaceModality(input.Modality) == "language" && len(input.Tokens) > 0 {
+		r.composition.Words = nil
+		r.composition.Unsupported = len(input.Tokens) > knowledge.MaxCompositionWords
+		if !r.composition.Unsupported {
+			for _, word := range input.Tokens {
+				r.composition.Words = append(r.composition.Words, knowledge.EncodeObservation(word, "language").Values)
+			}
+		}
 	}
 	grounded := make([]knowledge.GroundedRepresentation, 0)
 	cache := make(map[string]knowledge.GroundedRepresentation)

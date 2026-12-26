@@ -14,6 +14,12 @@ import (
 
 const NMetricBoundedV1 = "incumbent-relative-v1"
 
+// NMetricMarginResearchV1 opts into a single additional feature in a research checkpoint.
+const NMetricMarginResearchV1 = "full-refit-margin-research-v1"
+
+const NMetricCurriculumResearchV1 = "full-refit-curriculum-research-v1"
+const nCurriculumResearchFeatureCeiling = 48
+
 type NMetricProposalConfig struct {
 	Protocol       string    `json:"protocol"`
 	Strategy       string    `json:"strategy"` // full-refit, new-feature, bounded-joint, combined
@@ -35,10 +41,13 @@ func validateNMetricProposal(p *NMetricProposalConfig) error {
 	if p.Protocol != NMetricBoundedV1 {
 		return errors.New("unknown numerical proposal protocol")
 	}
-	if !slices.Contains([]string{"full-refit", "new-feature", "bounded-joint", "combined"}, p.Strategy) {
+	if !slices.Contains([]string{"full-refit", "new-feature", "bounded-joint", "combined", NMetricMarginResearchV1, NMetricCurriculumResearchV1, NSparsePrecisionResearchV1}, p.Strategy) {
 		return errors.New("invalid numerical proposal strategy")
 	}
-	if len(p.Fractions) > 4 || (p.Strategy != "full-refit" && len(p.Fractions) == 0) {
+	if (p.Strategy == NMetricMarginResearchV1 || p.Strategy == NMetricCurriculumResearchV1 || p.Strategy == NSparsePrecisionResearchV1) && (!p.PreserveShared || len(p.Fractions) != 0) {
+		return errors.New("research margin proposal requires shared preservation and no fractions")
+	}
+	if len(p.Fractions) > 4 || (p.Strategy != "full-refit" && p.Strategy != NMetricMarginResearchV1 && p.Strategy != NMetricCurriculumResearchV1 && p.Strategy != NSparsePrecisionResearchV1 && len(p.Fractions) == 0) {
 		return errors.New("bounded proposal requires one to four frozen fractions")
 	}
 	previous := 0.
@@ -130,7 +139,10 @@ func nMetricProposals(before, full nModel, query []NodeID, fit []NWitness, p *NM
 		// to revise another head's representation; query weights stay plastic.
 		return []nMetricProposal{{Model: full, Name: "full-refit", Fraction: 1, Valid: fullValid, Rejection: "cross-query-representation-change"}}
 	}
-	if p.Strategy == "full-refit" || p.Strategy == "combined" || p.Strategy == "bounded-joint" {
+	if p.Strategy == NSparsePrecisionResearchV1 {
+		return []nMetricProposal{{Model: full, Name: NSparsePrecisionResearchV1, Fraction: 1, Valid: fullValid}}
+	}
+	if p.Strategy == "full-refit" || p.Strategy == NMetricMarginResearchV1 || p.Strategy == NMetricCurriculumResearchV1 || p.Strategy == "combined" || p.Strategy == "bounded-joint" {
 		out = append(out, nMetricProposal{Model: full, Name: "full-refit", Fraction: 1, Valid: fullValid})
 	}
 	// Interpolating coefficients from different readout bases has no meaning.

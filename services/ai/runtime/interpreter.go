@@ -23,6 +23,7 @@ type Interpretation struct {
 	Activations          map[knowledge.NodeID]float64
 	Confidence           map[knowledge.NodeID]float64
 	Resonance            float64
+	ErrorStatus          string
 	PredictionError      float64
 	Source               string
 }
@@ -35,16 +36,20 @@ func (NeuralInterpreter) Interpret(output CognitiveOutput) (Interpretation, erro
 	if output.BrainIdentity == "" {
 		return Interpretation{}, errors.New("cognitive output has no brain identity")
 	}
+	assessment := output.PredictionAssessment
+	if output.ThoughtAssessment != nil {
+		assessment = output.ThoughtAssessment
+	}
 	return Interpretation{
-		BrainIdentity:        output.BrainIdentity,
-		Sequence:             output.Sequence,
-		RankedNodeIDs:        append([]knowledge.NodeID(nil), output.RankedNodeIDs...),
-		Activations:          cloneNodeValues(output.Activations),
-		Confidence:           cloneNodeValues(output.Confidence),
-		Resonance:            output.Resonance,
-		PredictionError:      output.PredictionError,
+		BrainIdentity: output.BrainIdentity,
+		Sequence:      output.Sequence,
+		RankedNodeIDs: append([]knowledge.NodeID(nil), output.RankedNodeIDs...),
+		Activations:   cloneNodeValues(output.Activations),
+		Confidence:    cloneNodeValues(output.Confidence),
+		Resonance:     output.Resonance,
+		ErrorStatus:   output.ErrorStatus, PredictionError: output.PredictionError,
 		Source:               "neural",
-		PredictionAssessment: output.PredictionAssessment.Clone(),
+		PredictionAssessment: assessment.Clone(),
 	}, nil
 }
 

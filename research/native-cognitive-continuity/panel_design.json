@@ -1,0 +1,19 @@
+{
+  "protocol": "native-cognitive-continuity-phase-III",
+  "parent": "c6453223aed94f9b7272505b3c8b11e02aec7126",
+  "variants": ["raw", "edge"],
+  "family_rotation": ["objek-material", "pengukuran", "alat", "ruang", "urutan", "sebab-akibat"],
+  "case_numbers": [0, 63],
+  "episodes_per_constituent": 4,
+  "weight": 0.9,
+  "confidence": 0.9,
+  "core": {
+    "context": {"cases_per_variant": 64, "required": 61, "even": "A → B → C", "odd": "D → B → E"},
+    "composition": {"cases_per_variant": 64, "required": 58, "even": "A → B → C → F", "odd": "D → B → E → G"},
+    "rejection": {"cases_per_variant": 64, "required": 61, "even": "B with no context", "odd": "B with two equally supported contexts"},
+    "irrelevant_context": {"cases_per_variant": 64, "report_separately": true},
+    "basic": {"complete_two_step_on_both_variants": true, "cycles": [1, 2, 4, 8], "include_repeated_calls": true}
+  },
+  "teacher": "Teach only each constituent, with a contextual frame on B→C, B→E, C→F and E→G. Never teach the combined chain. Keep held cue order, distractor, and interpretations outside teaching input.",
+  "readout": "Complete target population and confidence above the existing continuation gate. Unsupported or exactly competing outcomes yield an uninterpreted answer. Score context, composition and rejection independently."
+}

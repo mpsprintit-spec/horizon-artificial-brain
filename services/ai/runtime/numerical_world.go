@@ -91,6 +91,12 @@ func numericalTransitionQuery(d NumericalDomain, output int) []float64 {
 	return v
 }
 func numericalTransitionInput(d NumericalDomain, output int, before NumericalFrame, action, context []float64, tolerance *float64) knowledge.CompositionInput {
+	in := numericalTransitionObservation(d, before, action, context, tolerance)
+	in.Words = [][]float64{numericalTransitionQuery(d, output)}
+	return in
+}
+
+func numericalTransitionObservation(d NumericalDomain, before NumericalFrame, action, context []float64, tolerance *float64) knowledge.CompositionInput {
 	// Temporal order is timestep, context, commanded action, observed state.
 	seq := make([][]float64, 4)
 	for i := range seq {
@@ -108,7 +114,7 @@ func numericalTransitionInput(d NumericalDomain, output int, before NumericalFra
 	}
 	copy(seq[3], before.Values)
 	seq[3][6] = 1
-	in := knowledge.CompositionInput{Words: [][]float64{numericalTransitionQuery(d, output)}, Sequence: seq, Scene: numericalScene(before.At)}
+	in := knowledge.CompositionInput{Sequence: seq, Scene: numericalScene(before.At)}
 	if tolerance != nil {
 		v := *tolerance
 		in.RequiredPrecision = &v

@@ -1,0 +1,9 @@
+=== RUN   TestReconstructedSynapticFlow
+    unca_reconstruction_test.go:138: arm=0 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:177: arm=0 replay canonical equal, events=3 walBytes=1364
+    unca_reconstruction_test.go:138: arm=1 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:177: arm=1 replay canonical equal, events=3 walBytes=1364
+    unca_reconstruction_test.go:192: downstream activation factual/ablated=[0.7993579680549602 0.6115349831772865] swapped/ablated=[0.6115349831772865 0.6115349831772865]
+--- PASS: TestReconstructedSynapticFlow (20.39s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	20.404s

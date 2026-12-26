@@ -1,0 +1,4 @@
+set -eu
+python3 instrument.py
+GOFLAGS="-overlay=$PWD/overlay.json" bash build r traced
+for v in raw edge;do IV=$PWD/new/$v ./traced -test.run '^TestIVLedger$' -test.v -test.timeout 40m >new/$v/ledger.log;done

@@ -1,0 +1,14 @@
+=== RUN   TestReconstructedSensorOnly
+    unca_reconstruction_test.go:95: sensor-only matched=9 changed=9 bothReleased=5 changedAfterAblation=0
+--- PASS: TestReconstructedSensorOnly (21.23s)
+=== RUN   TestReconstructedSynapticFlow
+    unca_reconstruction_test.go:134: arm=0 captured 4 actual pulse addresses, ranked size=4
+    unca_reconstruction_test.go:144: missing chain: [{483 489 false  0} {486 489 false  0} {483 489 false  1} {486 489 false  1}]
+    unca_reconstruction_test.go:134: arm=1 captured 4 actual pulse addresses, ranked size=4
+    unca_reconstruction_test.go:144: missing chain: [{483 489 false  0} {486 489 false  0} {483 489 false  1} {486 489 false  1}]
+    unca_reconstruction_test.go:169: downstream activation factual/ablated=[0.21123469950494828 0.21123469950494828] swapped/ablated=[0.21123469950494828 0.21123469950494828]
+    unca_reconstruction_test.go:171: no mediated effect on returned neural output
+--- FAIL: TestReconstructedSynapticFlow (17.01s)
+FAIL
+FAIL	github.com/project-horizon/horizon-core/services/ai/runtime	38.255s
+FAIL

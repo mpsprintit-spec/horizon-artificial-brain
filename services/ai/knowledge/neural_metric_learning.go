@@ -100,12 +100,21 @@ func (k *KnowledgeBase) learnNMetric(bank [compositionBanks][]NodeID, query []No
 		goal = *e.Input.RequiredPrecision
 	}
 	seenProposals := map[string]bool{}
+	curriculum := proposal != nil && proposal.Strategy == NMetricCurriculumResearchV1
+	sparsePrecision := proposal != nil && proposal.Strategy == NSparsePrecisionResearchV1
 	consider := func(kind string, feature NodeID, candidate nModel) {
 		for _, mode := range []bool{false, true} {
 			m := nClone(candidate)
 			hi := nHeadIndex(m, query)
 			m.Heads[hi].Metric = mode
-			fullValid := nFit(&m, query, fit)
+			fullValid := false
+			if sparsePrecision {
+				fullValid = nSparsePrecisionFit(&m, hi, fit, goal)
+			} else if curriculum {
+				fullValid = nBoxFitCurriculum(&m, hi, fit)
+			} else {
+				fullValid = nFit(&m, query, fit)
+			}
 			for _, step := range nMetricProposals(before, m, query, fit, proposal, fullValid) {
 				m := step.Model
 				valid := step.Valid
@@ -186,7 +195,46 @@ func (k *KnowledgeBase) learnNMetric(bank [compositionBanks][]NodeID, query []No
 		}
 	}
 	consider("readout", 0, nClone(before))
+	if curriculum && len(before.Circuits) < nCurriculumResearchFeatureCeiling {
+		for _, candidate := range nCurriculumDirections(before, fit, query) {
+			consider("missing-direction", 0, candidate)
+			if len(before.Circuits)+2 <= nCurriculumResearchFeatureCeiling {
+				const scratchProjection = ^NodeID(0)
+				m := nClone(candidate)
+				m.Circuits[len(m.Circuits)-1].Meta.Node = scratchProjection
+				v := make([]float64, len(fit))
+				for i, r := range fit {
+					e := nMetricEvaluate(m, r.X, nil)
+					x := e.Metric[len(e.Metric)-1]
+					v[i] = x * x
+				}
+				delta := nMetricDelta(v, fit)
+				if delta > 0 && nFinite(delta) {
+					m.Circuits = append(m.Circuits, nCircuit{Meta: NFeature{Kind: 3, Parents: []NodeID{scratchProjection, scratchProjection}}, Delta: delta})
+					for i := range m.Heads {
+						m.Heads[i].W = append(m.Heads[i].W, 0)
+					}
+					consider("missing-relation", 0, m)
+				}
+			}
+
+		}
+	}
+	if proposal != nil && proposal.Strategy == NMetricMarginResearchV1 && len(before.Circuits) < maxNFeatures+1 {
+		if axis, center, delta, ok := nLearnSparseMarginResearch(fit); ok {
+			m := nClone(before)
+			m.Circuits = append(m.Circuits, nCircuit{Meta: NFeature{Kind: 1}, Axis: axis, Center: center, Delta: delta})
+			for i := range m.Heads {
+				m.Heads[i].W = append(m.Heads[i].W, 0)
+			}
+			consider("missing-direction", 0, m)
+		}
+	}
+
 	for i, c := range before.Circuits {
+		if curriculum || sparsePrecision {
+			break
+		} // protect existing resolutions; test additive proposals instead
 		raw, floor := nMetricFeatureRaw(before, i, fit)
 		delta := nMetricDelta(raw, fit)
 		if goal > 0 && nMetricQuality(best, query, check) > goal {
@@ -198,7 +246,7 @@ func (k *KnowledgeBase) learnNMetric(bank [compositionBanks][]NodeID, query []No
 			consider("resolution", c.Meta.Node, m)
 		}
 	}
-	if len(before.Circuits) < maxNFeatures {
+	if len(before.Circuits) < maxNFeatures || (curriculum && len(before.Circuits) < nCurriculumResearchFeatureCeiling) {
 		axis, mean := make([]float64, nDimensions), make([]float64, nDimensions)
 		for j := range mean {
 			base := fit[0].X[j]
@@ -351,10 +399,19 @@ func (k *KnowledgeBase) learnNMetric(bank [compositionBanks][]NodeID, query []No
 			}
 			d.Query = slices.Clone(query)
 		}
-		if len(best.Circuits) > len(before.Circuits) {
-			i := len(best.Circuits) - 1
+		for i := len(before.Circuits); i < len(best.Circuits); i++ {
 			c := &best.Circuits[i]
+			scratch := c.Meta.Node
 			c.Meta.Node = k.newNNode(2, i, at)
+			if curriculum && scratch == ^NodeID(0) {
+				for j := i + 1; j < len(best.Circuits); j++ {
+					for a, p := range best.Circuits[j].Meta.Parents {
+						if p == scratch {
+							best.Circuits[j].Meta.Parents[a] = c.Meta.Node
+						}
+					}
+				}
+			}
 			d.Grown = c.Meta.Node
 			if c.Meta.Kind == 1 {
 				for j, w := range c.Axis {

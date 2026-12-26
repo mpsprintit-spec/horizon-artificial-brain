@@ -1,0 +1,902 @@
+[
+  {
+    "id": "heat-meter-000",
+    "start": [
+      0.516,
+      -0.582
+    ],
+    "meter": -0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-001",
+    "start": [
+      0.516,
+      -0.582
+    ],
+    "meter": 0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-002",
+    "start": [
+      0.363,
+      -0.105
+    ],
+    "meter": -0.93,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-003",
+    "start": [
+      0.363,
+      -0.105
+    ],
+    "meter": 0.93,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-004",
+    "start": [
+      -0.573,
+      0.084
+    ],
+    "meter": -0.883,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-005",
+    "start": [
+      -0.573,
+      0.084
+    ],
+    "meter": 0.883,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-006",
+    "start": [
+      0.399,
+      -0.555
+    ],
+    "meter": -0.897,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-007",
+    "start": [
+      0.399,
+      -0.555
+    ],
+    "meter": 0.897,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-008",
+    "start": [
+      -0.519,
+      -0.465
+    ],
+    "meter": -0.845,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-009",
+    "start": [
+      -0.519,
+      -0.465
+    ],
+    "meter": 0.845,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-010",
+    "start": [
+      -0.429,
+      0.3
+    ],
+    "meter": -0.897,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-011",
+    "start": [
+      -0.429,
+      0.3
+    ],
+    "meter": 0.897,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-012",
+    "start": [
+      -0.501,
+      0.399
+    ],
+    "meter": -0.877,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-013",
+    "start": [
+      -0.501,
+      0.399
+    ],
+    "meter": 0.877,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-014",
+    "start": [
+      -0.33,
+      0.084
+    ],
+    "meter": -0.875,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-015",
+    "start": [
+      -0.33,
+      0.084
+    ],
+    "meter": 0.875,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-016",
+    "start": [
+      -0.159,
+      -0.51
+    ],
+    "meter": -0.863,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-017",
+    "start": [
+      -0.159,
+      -0.51
+    ],
+    "meter": 0.863,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-018",
+    "start": [
+      0.309,
+      -0.294
+    ],
+    "meter": -0.858,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-019",
+    "start": [
+      0.309,
+      -0.294
+    ],
+    "meter": 0.858,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-020",
+    "start": [
+      0.255,
+      -0.177
+    ],
+    "meter": -0.904,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-021",
+    "start": [
+      0.255,
+      -0.177
+    ],
+    "meter": 0.904,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-022",
+    "start": [
+      -0.069,
+      -0.222
+    ],
+    "meter": -0.941,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-023",
+    "start": [
+      -0.069,
+      -0.222
+    ],
+    "meter": 0.941,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-024",
+    "start": [
+      -0.456,
+      0.282
+    ],
+    "meter": -0.945,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-025",
+    "start": [
+      -0.456,
+      0.282
+    ],
+    "meter": 0.945,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-026",
+    "start": [
+      -0.321,
+      -0.447
+    ],
+    "meter": -0.91,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-027",
+    "start": [
+      -0.321,
+      -0.447
+    ],
+    "meter": 0.91,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-028",
+    "start": [
+      0.543,
+      -0.15
+    ],
+    "meter": -0.936,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-029",
+    "start": [
+      0.543,
+      -0.15
+    ],
+    "meter": 0.936,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-030",
+    "start": [
+      -0.456,
+      0.543
+    ],
+    "meter": -0.863,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-031",
+    "start": [
+      -0.456,
+      0.543
+    ],
+    "meter": 0.863,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-032",
+    "start": [
+      -0.348,
+      -0.402
+    ],
+    "meter": -0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-033",
+    "start": [
+      -0.348,
+      -0.402
+    ],
+    "meter": 0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-034",
+    "start": [
+      0.039,
+      -0.528
+    ],
+    "meter": -0.943,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-035",
+    "start": [
+      0.039,
+      -0.528
+    ],
+    "meter": 0.943,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-036",
+    "start": [
+      -0.249,
+      0.408
+    ],
+    "meter": -0.936,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-037",
+    "start": [
+      -0.249,
+      0.408
+    ],
+    "meter": 0.936,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-038",
+    "start": [
+      0.363,
+      -0.339
+    ],
+    "meter": -0.967,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-039",
+    "start": [
+      0.363,
+      -0.339
+    ],
+    "meter": 0.967,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-040",
+    "start": [
+      0.489,
+      -0.33
+    ],
+    "meter": -0.852,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-041",
+    "start": [
+      0.489,
+      -0.33
+    ],
+    "meter": 0.852,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-042",
+    "start": [
+      -0.537,
+      -0.276
+    ],
+    "meter": -0.872,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-043",
+    "start": [
+      -0.537,
+      -0.276
+    ],
+    "meter": 0.872,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-044",
+    "start": [
+      -0.033,
+      -0.222
+    ],
+    "meter": -0.875,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-045",
+    "start": [
+      -0.033,
+      -0.222
+    ],
+    "meter": 0.875,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-046",
+    "start": [
+      0.489,
+      -0.402
+    ],
+    "meter": -0.871,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-047",
+    "start": [
+      0.489,
+      -0.402
+    ],
+    "meter": 0.871,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-048",
+    "start": [
+      0.012,
+      -0.285
+    ],
+    "meter": -0.923,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-049",
+    "start": [
+      0.012,
+      -0.285
+    ],
+    "meter": 0.923,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-050",
+    "start": [
+      -0.258,
+      -0.186
+    ],
+    "meter": -0.879,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-051",
+    "start": [
+      -0.258,
+      -0.186
+    ],
+    "meter": 0.879,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-052",
+    "start": [
+      -0.222,
+      0.309
+    ],
+    "meter": -0.86,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-053",
+    "start": [
+      -0.222,
+      0.309
+    ],
+    "meter": 0.86,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-054",
+    "start": [
+      -0.411,
+      -0.141
+    ],
+    "meter": -0.918,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-055",
+    "start": [
+      -0.411,
+      -0.141
+    ],
+    "meter": 0.918,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-056",
+    "start": [
+      -0.384,
+      0.39
+    ],
+    "meter": -0.869,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-057",
+    "start": [
+      -0.384,
+      0.39
+    ],
+    "meter": 0.869,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-058",
+    "start": [
+      0.039,
+      -0.519
+    ],
+    "meter": -0.868,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-059",
+    "start": [
+      0.039,
+      -0.519
+    ],
+    "meter": 0.868,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-060",
+    "start": [
+      0.417,
+      -0.159
+    ],
+    "meter": -0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-061",
+    "start": [
+      0.417,
+      -0.159
+    ],
+    "meter": 0.921,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-062",
+    "start": [
+      -0.321,
+      -0.006
+    ],
+    "meter": -0.894,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-063",
+    "start": [
+      -0.321,
+      -0.006
+    ],
+    "meter": 0.894,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-064",
+    "start": [
+      0.165,
+      -0.015
+    ],
+    "meter": -0.855,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-065",
+    "start": [
+      0.165,
+      -0.015
+    ],
+    "meter": 0.855,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-066",
+    "start": [
+      0.39,
+      -0.06
+    ],
+    "meter": -0.882,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-067",
+    "start": [
+      0.39,
+      -0.06
+    ],
+    "meter": 0.882,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-068",
+    "start": [
+      -0.537,
+      -0.546
+    ],
+    "meter": -0.884,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-069",
+    "start": [
+      -0.537,
+      -0.546
+    ],
+    "meter": 0.884,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-070",
+    "start": [
+      -0.492,
+      -0.528
+    ],
+    "meter": -0.945,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-071",
+    "start": [
+      -0.492,
+      -0.528
+    ],
+    "meter": 0.945,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-072",
+    "start": [
+      -0.222,
+      -0.195
+    ],
+    "meter": -0.904,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-073",
+    "start": [
+      -0.222,
+      -0.195
+    ],
+    "meter": 0.904,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-074",
+    "start": [
+      -0.159,
+      0.408
+    ],
+    "meter": -0.902,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-075",
+    "start": [
+      -0.159,
+      0.408
+    ],
+    "meter": 0.902,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-076",
+    "start": [
+      0.507,
+      -0.168
+    ],
+    "meter": -0.93,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-077",
+    "start": [
+      0.507,
+      -0.168
+    ],
+    "meter": 0.93,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-078",
+    "start": [
+      -0.267,
+      -0.06
+    ],
+    "meter": -0.963,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-079",
+    "start": [
+      -0.267,
+      -0.06
+    ],
+    "meter": 0.963,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-080",
+    "start": [
+      -0.096,
+      0.282
+    ],
+    "meter": -0.849,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-081",
+    "start": [
+      -0.096,
+      0.282
+    ],
+    "meter": 0.849,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-082",
+    "start": [
+      0.174,
+      -0.555
+    ],
+    "meter": -0.846,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-083",
+    "start": [
+      0.174,
+      -0.555
+    ],
+    "meter": 0.846,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-084",
+    "start": [
+      0.12,
+      -0.483
+    ],
+    "meter": -0.919,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-085",
+    "start": [
+      0.12,
+      -0.483
+    ],
+    "meter": 0.919,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-086",
+    "start": [
+      -0.357,
+      0.417
+    ],
+    "meter": -0.867,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-087",
+    "start": [
+      -0.357,
+      0.417
+    ],
+    "meter": 0.867,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-088",
+    "start": [
+      -0.582,
+      0.516
+    ],
+    "meter": -0.961,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-089",
+    "start": [
+      -0.582,
+      0.516
+    ],
+    "meter": 0.961,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-090",
+    "start": [
+      -0.267,
+      -0.258
+    ],
+    "meter": -0.907,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-091",
+    "start": [
+      -0.267,
+      -0.258
+    ],
+    "meter": 0.907,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-092",
+    "start": [
+      -0.456,
+      -0.555
+    ],
+    "meter": -0.918,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-093",
+    "start": [
+      -0.456,
+      -0.555
+    ],
+    "meter": 0.918,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-094",
+    "start": [
+      -0.06,
+      0.561
+    ],
+    "meter": -0.894,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-095",
+    "start": [
+      -0.06,
+      0.561
+    ],
+    "meter": 0.894,
+    "role": "fit"
+  },
+  {
+    "id": "heat-meter-096",
+    "start": [
+      -0.114,
+      0.21
+    ],
+    "meter": -0.886,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-097",
+    "start": [
+      -0.114,
+      0.21
+    ],
+    "meter": 0.886,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-098",
+    "start": [
+      -0.546,
+      -0.096
+    ],
+    "meter": -0.932,
+    "role": "check"
+  },
+  {
+    "id": "heat-meter-099",
+    "start": [
+      -0.546,
+      -0.096
+    ],
+    "meter": 0.932,
+    "role": "check"
+  }
+]

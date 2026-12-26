@@ -1,0 +1,31 @@
+=== RUN   TestReconstructedSensorOnly
+    unca_reconstruction_test.go:81: measurement arm=0 seq=83190 initial=-0.25 supply=0 forecast=-0.125 terminal=-0.125 feedback_us=2780
+    unca_reconstruction_test.go:81: measurement arm=0 seq=83192 initial=0.25 supply=0 forecast=0.125 terminal=-0.125 feedback_us=2421
+    unca_reconstruction_test.go:81: measurement arm=0 seq=83194 initial=-0.25 supply=1 forecast=-0.125 terminal=0.125 feedback_us=2347
+    unca_reconstruction_test.go:81: measurement arm=0 seq=83196 initial=0.25 supply=1 forecast=0.125 terminal=0.125 feedback_us=2197
+    unca_reconstruction_test.go:81: measurement arm=1 seq=83190 initial=-0.25 supply=0 forecast=-0.125 terminal=0.125 feedback_us=2569
+    unca_reconstruction_test.go:81: measurement arm=1 seq=83192 initial=0.25 supply=0 forecast=0.125 terminal=0.125 feedback_us=2457
+    unca_reconstruction_test.go:81: measurement arm=1 seq=83194 initial=-0.25 supply=1 forecast=-0.125 terminal=-0.125 feedback_us=1969
+    unca_reconstruction_test.go:81: measurement arm=1 seq=83196 initial=0.25 supply=1 forecast=0.125 terminal=-0.125 feedback_us=2200
+    unca_reconstruction_test.go:137: sensor-only probes=14 changed=14 bothReleased=14 physicalDirectionBoth=14 changedAfterAblation=0
+--- PASS: TestReconstructedSensorOnly (20.39s)
+=== RUN   TestReconstructedSynapticFlow
+    unca_reconstruction_test.go:178: arm=0 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:233: arm=0 replay canonical equal, events=3 walBytes=1425
+    unca_reconstruction_test.go:253: locked arm=0 ablated=0 detector=0.517620617502 upstream=1.258921840480 ranked=true
+    unca_reconstruction_test.go:253: locked arm=0 ablated=1 detector=0.611534880006 upstream=1.387107298085 ranked=true
+    unca_reconstruction_test.go:178: arm=1 captured 8 actual pulse addresses, ranked size=5
+    unca_reconstruction_test.go:233: arm=1 replay canonical equal, events=3 walBytes=1425
+    unca_reconstruction_test.go:253: locked arm=1 ablated=0 detector=0.423711926060 upstream=1.258921840480 ranked=true
+    unca_reconstruction_test.go:253: locked arm=1 ablated=1 detector=0.611534880006 upstream=1.387107298085 ranked=true
+    unca_reconstruction_test.go:256: downstream activation factual/ablated=[0.5176206175016738 0.6115348800060365] swapped/ablated=[0.4237119260596553 0.6115348800060365]
+--- PASS: TestReconstructedSynapticFlow (22.16s)
+=== RUN   TestReconstructedGroupControls
+    unca_reconstruction_test.go:323: case=single traced=5 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:323: case=joint traced=8 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:323: case=remove-left traced=5 extraReceived=0.0000000000 extraCredited=false
+    unca_reconstruction_test.go:323: case=extra traced=8 extraReceived=0.1625000000 extraCredited=false
+    unca_reconstruction_test.go:323: case=pilot-only traced=0 extraReceived=0.0000000000 extraCredited=false
+--- PASS: TestReconstructedGroupControls (10.24s)
+PASS
+ok  	github.com/project-horizon/horizon-core/services/ai/runtime	52.808s

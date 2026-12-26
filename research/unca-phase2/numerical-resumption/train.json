@@ -1,0 +1,1802 @@
+[
+  {
+    "ID": "unca-train-000",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.20446203,
+      -0.42777663
+    ],
+    "Fluid": {
+      "ID": "unca-train-000-volume",
+      "Start": [
+        -0.38366672,
+        0.434571
+      ],
+      "Stroke": 0.2836502,
+      "Dwell": 0.16026392,
+      "Meter": -0.70705915
+    }
+  },
+  {
+    "ID": "unca-train-001",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.31957885,
+      -0.45014322
+    ],
+    "Fluid": {
+      "ID": "unca-train-001-volume",
+      "Start": [
+        -0.39883696,
+        0.12769839
+      ],
+      "Stroke": 0.00570533,
+      "Dwell": -0.49825106,
+      "Meter": -0.50435148
+    }
+  },
+  {
+    "ID": "unca-train-002",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.2424094,
+      -0.10816824
+    ],
+    "Fluid": {
+      "ID": "unca-train-002-volume",
+      "Start": [
+        0.2291568,
+        0.11622034
+      ],
+      "Stroke": 0.05562799,
+      "Dwell": 0.28216199,
+      "Meter": -0.47575631
+    }
+  },
+  {
+    "ID": "unca-train-003",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.36726505,
+      0.35087821
+    ],
+    "Fluid": {
+      "ID": "unca-train-003-volume",
+      "Start": [
+        0.42151711,
+        0.32853351
+      ],
+      "Stroke": -0.05245764,
+      "Dwell": -0.24321487,
+      "Meter": -0.19516373
+    }
+  },
+  {
+    "ID": "unca-train-004",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.36895163,
+      0.46971547
+    ],
+    "Fluid": {
+      "ID": "unca-train-004-volume",
+      "Start": [
+        -0.4126632,
+        -0.48584905
+      ],
+      "Stroke": 0.11551696,
+      "Dwell": 0.3885736,
+      "Meter": 0.40686161
+    }
+  },
+  {
+    "ID": "unca-train-005",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.56245247,
+      0.14239779
+    ],
+    "Fluid": {
+      "ID": "unca-train-005-volume",
+      "Start": [
+        -0.61318498,
+        -0.25978193
+      ],
+      "Stroke": 0.17347747,
+      "Dwell": -0.60262453,
+      "Meter": 0.19881636
+    }
+  },
+  {
+    "ID": "unca-train-006",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.55397605,
+      -0.33371459
+    ],
+    "Fluid": {
+      "ID": "unca-train-006-volume",
+      "Start": [
+        0.23036836,
+        -0.04812721
+      ],
+      "Stroke": -0.38701863,
+      "Dwell": -0.27801942,
+      "Meter": 0.29983181
+    }
+  },
+  {
+    "ID": "unca-train-007",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.38807808,
+      0.12004979
+    ],
+    "Fluid": {
+      "ID": "unca-train-007-volume",
+      "Start": [
+        0.26021544,
+        0.24219412
+      ],
+      "Stroke": 0.31038367,
+      "Dwell": 0.50941166,
+      "Meter": 0.17776534
+    }
+  },
+  {
+    "ID": "unca-train-008",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.31704826,
+      0.14119982
+    ],
+    "Fluid": {
+      "ID": "unca-train-008-volume",
+      "Start": [
+        -0.58907741,
+        -0.40334467
+      ],
+      "Stroke": 0.01777347,
+      "Dwell": 0.51996742,
+      "Meter": -0.45231875
+    }
+  },
+  {
+    "ID": "unca-train-009",
+    "Group": "large-gradient",
+    "Heat": [
+      0.49522718,
+      -0.55784504
+    ],
+    "Fluid": {
+      "ID": "unca-train-009-volume",
+      "Start": [
+        -0.30511984,
+        -0.46762342
+      ],
+      "Stroke": -0.2271576,
+      "Dwell": -0.17804515,
+      "Meter": -0.65137729
+    }
+  },
+  {
+    "ID": "unca-train-010",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.48562059,
+      0.48391728
+    ],
+    "Fluid": {
+      "ID": "unca-train-010-volume",
+      "Start": [
+        0.59685535,
+        0.11284549
+      ],
+      "Stroke": -0.43900372,
+      "Dwell": -0.40915778,
+      "Meter": -0.68962135
+    }
+  },
+  {
+    "ID": "unca-train-011",
+    "Group": "large-gradient",
+    "Heat": [
+      0.43952121,
+      -0.46534106
+    ],
+    "Fluid": {
+      "ID": "unca-train-011-volume",
+      "Start": [
+        0.45499338,
+        0.48389637
+      ],
+      "Stroke": -0.12444833,
+      "Dwell": -0.25733523,
+      "Meter": -0.08774505
+    }
+  },
+  {
+    "ID": "unca-train-012",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.22403419,
+      0.52219837
+    ],
+    "Fluid": {
+      "ID": "unca-train-012-volume",
+      "Start": [
+        -0.55443372,
+        -0.0089698
+      ],
+      "Stroke": 0.19229732,
+      "Dwell": 0.48142482,
+      "Meter": 0.68066365
+    }
+  },
+  {
+    "ID": "unca-train-013",
+    "Group": "large-gradient",
+    "Heat": [
+      0.5769639,
+      -0.11978765
+    ],
+    "Fluid": {
+      "ID": "unca-train-013-volume",
+      "Start": [
+        -0.35016724,
+        -0.34003959
+      ],
+      "Stroke": 0.54700682,
+      "Dwell": -0.6241286,
+      "Meter": 0.56888008
+    }
+  },
+  {
+    "ID": "unca-train-014",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.33711685,
+      0.18736999
+    ],
+    "Fluid": {
+      "ID": "unca-train-014-volume",
+      "Start": [
+        0.30128359,
+        -0.0209126
+      ],
+      "Stroke": -0.09958134,
+      "Dwell": 0.51276464,
+      "Meter": 0.36174196
+    }
+  },
+  {
+    "ID": "unca-train-015",
+    "Group": "large-gradient",
+    "Heat": [
+      0.59687582,
+      -0.48896278
+    ],
+    "Fluid": {
+      "ID": "unca-train-015-volume",
+      "Start": [
+        0.42555943,
+        0.01070834
+      ],
+      "Stroke": 0.04237879,
+      "Dwell": -0.51091777,
+      "Meter": 0.65993595
+    }
+  },
+  {
+    "ID": "unca-train-016",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.28913153,
+      -0.40983814
+    ],
+    "Fluid": {
+      "ID": "unca-train-016-volume",
+      "Start": [
+        -0.45902272,
+        -0.33694065
+      ],
+      "Stroke": 0.43534835,
+      "Dwell": -0.5204091,
+      "Meter": -0.62179293
+    }
+  },
+  {
+    "ID": "unca-train-017",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.5457633,
+      0.17054274
+    ],
+    "Fluid": {
+      "ID": "unca-train-017-volume",
+      "Start": [
+        -0.23646207,
+        0.47091137
+      ],
+      "Stroke": 0.40230962,
+      "Dwell": -0.49104682,
+      "Meter": -0.25762951
+    }
+  },
+  {
+    "ID": "unca-train-018",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.30360875,
+      -0.31958308
+    ],
+    "Fluid": {
+      "ID": "unca-train-018-volume",
+      "Start": [
+        0.37840924,
+        0.22674385
+      ],
+      "Stroke": 0.2354984,
+      "Dwell": -0.43323748,
+      "Meter": -0.29046136
+    }
+  },
+  {
+    "ID": "unca-train-019",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.53624408,
+      -0.36821398
+    ],
+    "Fluid": {
+      "ID": "unca-train-019-volume",
+      "Start": [
+        0.26862578,
+        -0.09622835
+      ],
+      "Stroke": -0.32582472,
+      "Dwell": 0.65756031,
+      "Meter": -0.14644892
+    }
+  },
+  {
+    "ID": "unca-train-020",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.3119881,
+      -0.42307523
+    ],
+    "Fluid": {
+      "ID": "unca-train-020-volume",
+      "Start": [
+        -0.25680012,
+        0.07541499
+      ],
+      "Stroke": -0.07260593,
+      "Dwell": -0.59277162,
+      "Meter": 0.58300552
+    }
+  },
+  {
+    "ID": "unca-train-021",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.21511484,
+      -0.29851751
+    ],
+    "Fluid": {
+      "ID": "unca-train-021-volume",
+      "Start": [
+        -0.56489551,
+        -0.36731963
+      ],
+      "Stroke": -0.60486971,
+      "Dwell": 0.2194978,
+      "Meter": 0.07051288
+    }
+  },
+  {
+    "ID": "unca-train-022",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.23409754,
+      0.12966858
+    ],
+    "Fluid": {
+      "ID": "unca-train-022-volume",
+      "Start": [
+        0.45172232,
+        0.08420823
+      ],
+      "Stroke": -0.06421618,
+      "Dwell": 0.15341137,
+      "Meter": 0.29659873
+    }
+  },
+  {
+    "ID": "unca-train-023",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.36436607,
+      0.25417718
+    ],
+    "Fluid": {
+      "ID": "unca-train-023-volume",
+      "Start": [
+        0.35224416,
+        -0.31919276
+      ],
+      "Stroke": -0.10359986,
+      "Dwell": -0.28934193,
+      "Meter": 0.62724329
+    }
+  },
+  {
+    "ID": "unca-train-024",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.53010529,
+      0.19602188
+    ],
+    "Fluid": {
+      "ID": "unca-train-024-volume",
+      "Start": [
+        -0.39352694,
+        -0.49616185
+      ],
+      "Stroke": -0.62069073,
+      "Dwell": -0.16793529,
+      "Meter": -0.39667489
+    }
+  },
+  {
+    "ID": "unca-train-025",
+    "Group": "large-gradient",
+    "Heat": [
+      0.27352126,
+      -0.33465309
+    ],
+    "Fluid": {
+      "ID": "unca-train-025-volume",
+      "Start": [
+        -0.25893883,
+        -0.12266837
+      ],
+      "Stroke": -0.06072833,
+      "Dwell": 0.02720168,
+      "Meter": -0.5835271
+    }
+  },
+  {
+    "ID": "unca-train-026",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.35641987,
+      0.40895838
+    ],
+    "Fluid": {
+      "ID": "unca-train-026-volume",
+      "Start": [
+        0.29661857,
+        -0.31829718
+      ],
+      "Stroke": 0.24931304,
+      "Dwell": -0.62216224,
+      "Meter": -0.54111912
+    }
+  },
+  {
+    "ID": "unca-train-027",
+    "Group": "large-gradient",
+    "Heat": [
+      0.46188558,
+      -0.20946926
+    ],
+    "Fluid": {
+      "ID": "unca-train-027-volume",
+      "Start": [
+        0.34890448,
+        0.51718622
+      ],
+      "Stroke": -0.52432555,
+      "Dwell": -0.08095986,
+      "Meter": -0.66634943
+    }
+  },
+  {
+    "ID": "unca-train-028",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.33943325,
+      0.38429812
+    ],
+    "Fluid": {
+      "ID": "unca-train-028-volume",
+      "Start": [
+        -0.23038634,
+        -0.08802294
+      ],
+      "Stroke": -0.21317084,
+      "Dwell": 0.43674406,
+      "Meter": 0.11474829
+    }
+  },
+  {
+    "ID": "unca-train-029",
+    "Group": "large-gradient",
+    "Heat": [
+      0.51253483,
+      -0.55228635
+    ],
+    "Fluid": {
+      "ID": "unca-train-029-volume",
+      "Start": [
+        -0.52769002,
+        0.3046146
+      ],
+      "Stroke": 0.05432898,
+      "Dwell": -0.14876278,
+      "Meter": 0.26594235
+    }
+  },
+  {
+    "ID": "unca-train-030",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.20029383,
+      0.46867245
+    ],
+    "Fluid": {
+      "ID": "unca-train-030-volume",
+      "Start": [
+        0.25583049,
+        0.36234272
+      ],
+      "Stroke": -0.14883962,
+      "Dwell": 0.17844332,
+      "Meter": 0.27040304
+    }
+  },
+  {
+    "ID": "unca-train-031",
+    "Group": "large-gradient",
+    "Heat": [
+      0.39845057,
+      -0.39633251
+    ],
+    "Fluid": {
+      "ID": "unca-train-031-volume",
+      "Start": [
+        0.24754098,
+        0.19551542
+      ],
+      "Stroke": -0.43651913,
+      "Dwell": 0.27091183,
+      "Meter": 0.21441851
+    }
+  },
+  {
+    "ID": "unca-train-032",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.41673895,
+      0.20628361
+    ],
+    "Fluid": {
+      "ID": "unca-train-032-volume",
+      "Start": [
+        -0.4636498,
+        -0.33441322
+      ],
+      "Stroke": 0.6199252,
+      "Dwell": -0.59373528,
+      "Meter": -0.71848241
+    }
+  },
+  {
+    "ID": "unca-train-033",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.21915562,
+      -0.20114031
+    ],
+    "Fluid": {
+      "ID": "unca-train-033-volume",
+      "Start": [
+        -0.49484765,
+        -0.16102971
+      ],
+      "Stroke": -0.13520042,
+      "Dwell": -0.16304291,
+      "Meter": -0.22899754
+    }
+  },
+  {
+    "ID": "unca-train-034",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.42960152,
+      -0.20434545
+    ],
+    "Fluid": {
+      "ID": "unca-train-034-volume",
+      "Start": [
+        0.22616516,
+        -0.17571745
+      ],
+      "Stroke": -0.03868994,
+      "Dwell": -0.5208301,
+      "Meter": -0.44430003
+    }
+  },
+  {
+    "ID": "unca-train-035",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.46963996,
+      0.27786956
+    ],
+    "Fluid": {
+      "ID": "unca-train-035-volume",
+      "Start": [
+        0.50524426,
+        0.19018832
+      ],
+      "Stroke": -0.15424048,
+      "Dwell": -0.12110158,
+      "Meter": -0.31890931
+    }
+  },
+  {
+    "ID": "unca-train-036",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.41336314,
+      -0.10524182
+    ],
+    "Fluid": {
+      "ID": "unca-train-036-volume",
+      "Start": [
+        -0.41621867,
+        0.4874624
+      ],
+      "Stroke": -0.11959178,
+      "Dwell": 0.12036232,
+      "Meter": 0.47256771
+    }
+  },
+  {
+    "ID": "unca-train-037",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.3954169,
+      -0.30090978
+    ],
+    "Fluid": {
+      "ID": "unca-train-037-volume",
+      "Start": [
+        -0.31002535,
+        0.10195657
+      ],
+      "Stroke": 0.56940208,
+      "Dwell": -0.43895915,
+      "Meter": 0.14991185
+    }
+  },
+  {
+    "ID": "unca-train-038",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.26605312,
+      0.28689608
+    ],
+    "Fluid": {
+      "ID": "unca-train-038-volume",
+      "Start": [
+        0.353406,
+        0.41905498
+      ],
+      "Stroke": 0.07132568,
+      "Dwell": 0.0539218,
+      "Meter": 0.45764888
+    }
+  },
+  {
+    "ID": "unca-train-039",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.45816928,
+      -0.15575293
+    ],
+    "Fluid": {
+      "ID": "unca-train-039-volume",
+      "Start": [
+        0.55344027,
+        -0.00560776
+      ],
+      "Stroke": 0.61822992,
+      "Dwell": 0.62540702,
+      "Meter": 0.23747641
+    }
+  },
+  {
+    "ID": "unca-train-040",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.62681338,
+      0.48936683
+    ],
+    "Fluid": {
+      "ID": "unca-train-040-volume",
+      "Start": [
+        -0.42474072,
+        -0.01645589
+      ],
+      "Stroke": -0.59943323,
+      "Dwell": -0.01781555,
+      "Meter": -0.62220218
+    }
+  },
+  {
+    "ID": "unca-train-041",
+    "Group": "large-gradient",
+    "Heat": [
+      0.46310926,
+      -0.60870464
+    ],
+    "Fluid": {
+      "ID": "unca-train-041-volume",
+      "Start": [
+        -0.53161907,
+        0.49950283
+      ],
+      "Stroke": -0.31242922,
+      "Dwell": 0.35046888,
+      "Meter": -0.6303811
+    }
+  },
+  {
+    "ID": "unca-train-042",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.36725451,
+      0.36285419
+    ],
+    "Fluid": {
+      "ID": "unca-train-042-volume",
+      "Start": [
+        0.61339919,
+        0.11685741
+      ],
+      "Stroke": -0.57832471,
+      "Dwell": -0.15370659,
+      "Meter": -0.26411571
+    }
+  },
+  {
+    "ID": "unca-train-043",
+    "Group": "large-gradient",
+    "Heat": [
+      0.54546434,
+      -0.32376162
+    ],
+    "Fluid": {
+      "ID": "unca-train-043-volume",
+      "Start": [
+        0.59371055,
+        -0.22486162
+      ],
+      "Stroke": 0.09164221,
+      "Dwell": -0.47267526,
+      "Meter": -0.25902765
+    }
+  },
+  {
+    "ID": "unca-train-044",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.24095986,
+      0.09220429
+    ],
+    "Fluid": {
+      "ID": "unca-train-044-volume",
+      "Start": [
+        -0.4342173,
+        0.19757266
+      ],
+      "Stroke": 0.19017667,
+      "Dwell": 0.29315533,
+      "Meter": 0.44378047
+    }
+  },
+  {
+    "ID": "unca-train-045",
+    "Group": "large-gradient",
+    "Heat": [
+      0.24812573,
+      -0.31092131
+    ],
+    "Fluid": {
+      "ID": "unca-train-045-volume",
+      "Start": [
+        -0.25461827,
+        -0.06484371
+      ],
+      "Stroke": 0.39154706,
+      "Dwell": 0.27771849,
+      "Meter": 0.513233
+    }
+  },
+  {
+    "ID": "unca-train-046",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.50044291,
+      0.40297577
+    ],
+    "Fluid": {
+      "ID": "unca-train-046-volume",
+      "Start": [
+        0.44132418,
+        -0.14217353
+      ],
+      "Stroke": -0.01392523,
+      "Dwell": 0.2718732,
+      "Meter": 0.54618717
+    }
+  },
+  {
+    "ID": "unca-train-047",
+    "Group": "large-gradient",
+    "Heat": [
+      0.38075125,
+      -0.23243311
+    ],
+    "Fluid": {
+      "ID": "unca-train-047-volume",
+      "Start": [
+        0.40542339,
+        -0.05511268
+      ],
+      "Stroke": 0.63940582,
+      "Dwell": 0.58850408,
+      "Meter": 0.58561323
+    }
+  },
+  {
+    "ID": "unca-train-048",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.46702578,
+      -0.37146761
+    ],
+    "Fluid": {
+      "ID": "unca-train-048-volume",
+      "Start": [
+        -0.31315881,
+        -0.50917953
+      ],
+      "Stroke": -0.36632152,
+      "Dwell": -0.43345267,
+      "Meter": -0.60787368
+    }
+  },
+  {
+    "ID": "unca-train-049",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.60150366,
+      -0.07795911
+    ],
+    "Fluid": {
+      "ID": "unca-train-049-volume",
+      "Start": [
+        -0.4784709,
+        -0.33976129
+      ],
+      "Stroke": -0.53920594,
+      "Dwell": 0.10319276,
+      "Meter": -0.6050256
+    }
+  },
+  {
+    "ID": "unca-train-050",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.42601941,
+      0.3697382
+    ],
+    "Fluid": {
+      "ID": "unca-train-050-volume",
+      "Start": [
+        0.35106068,
+        -0.27353358
+      ],
+      "Stroke": -0.46333954,
+      "Dwell": 0.46717167,
+      "Meter": -0.63292092
+    }
+  },
+  {
+    "ID": "unca-train-051",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.43811219,
+      -0.06555482
+    ],
+    "Fluid": {
+      "ID": "unca-train-051-volume",
+      "Start": [
+        0.42108825,
+        0.30442129
+      ],
+      "Stroke": -0.43210093,
+      "Dwell": -0.32297689,
+      "Meter": -0.39495268
+    }
+  },
+  {
+    "ID": "unca-train-052",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.40419572,
+      0.04202535
+    ],
+    "Fluid": {
+      "ID": "unca-train-052-volume",
+      "Start": [
+        -0.50336672,
+        -0.40051521
+      ],
+      "Stroke": -0.50730704,
+      "Dwell": 0.56075188,
+      "Meter": 0.42283274
+    }
+  },
+  {
+    "ID": "unca-train-053",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.20873256,
+      -0.34558374
+    ],
+    "Fluid": {
+      "ID": "unca-train-053-volume",
+      "Start": [
+        -0.41234452,
+        -0.37406122
+      ],
+      "Stroke": 0.45356582,
+      "Dwell": -0.52503634,
+      "Meter": 0.06928302
+    }
+  },
+  {
+    "ID": "unca-train-054",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.2438202,
+      0.21088256
+    ],
+    "Fluid": {
+      "ID": "unca-train-054-volume",
+      "Start": [
+        0.5303554,
+        0.23254629
+      ],
+      "Stroke": 0.03875684,
+      "Dwell": -0.43327457,
+      "Meter": 0.44922395
+    }
+  },
+  {
+    "ID": "unca-train-055",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.49762664,
+      -0.02416167
+    ],
+    "Fluid": {
+      "ID": "unca-train-055-volume",
+      "Start": [
+        0.51408788,
+        0.44999974
+      ],
+      "Stroke": -0.06824083,
+      "Dwell": -0.1281965,
+      "Meter": 0.60205761
+    }
+  },
+  {
+    "ID": "unca-train-056",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.4763219,
+      0.36422795
+    ],
+    "Fluid": {
+      "ID": "unca-train-056-volume",
+      "Start": [
+        -0.57923828,
+        -0.50178053
+      ],
+      "Stroke": -0.46795156,
+      "Dwell": 0.07696571,
+      "Meter": -0.70619884
+    }
+  },
+  {
+    "ID": "unca-train-057",
+    "Group": "large-gradient",
+    "Heat": [
+      0.43623413,
+      -0.12536509
+    ],
+    "Fluid": {
+      "ID": "unca-train-057-volume",
+      "Start": [
+        -0.50914141,
+        0.29311398
+      ],
+      "Stroke": 0.02857398,
+      "Dwell": 0.38224608,
+      "Meter": -0.48858091
+    }
+  },
+  {
+    "ID": "unca-train-058",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.50542831,
+      0.1920315
+    ],
+    "Fluid": {
+      "ID": "unca-train-058-volume",
+      "Start": [
+        0.28943142,
+        -0.17530677
+      ],
+      "Stroke": -0.21192423,
+      "Dwell": -0.55868864,
+      "Meter": -0.41756797
+    }
+  },
+  {
+    "ID": "unca-train-059",
+    "Group": "large-gradient",
+    "Heat": [
+      0.54058628,
+      -0.1256645
+    ],
+    "Fluid": {
+      "ID": "unca-train-059-volume",
+      "Start": [
+        0.25112503,
+        -0.12433109
+      ],
+      "Stroke": 0.10667758,
+      "Dwell": -0.40765134,
+      "Meter": -0.43740299
+    }
+  },
+  {
+    "ID": "unca-train-060",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.36870809,
+      0.24224364
+    ],
+    "Fluid": {
+      "ID": "unca-train-060-volume",
+      "Start": [
+        -0.38417245,
+        0.09728568
+      ],
+      "Stroke": 0.35808588,
+      "Dwell": -0.18909552,
+      "Meter": 0.36267947
+    }
+  },
+  {
+    "ID": "unca-train-061",
+    "Group": "large-gradient",
+    "Heat": [
+      0.59953201,
+      -0.55968354
+    ],
+    "Fluid": {
+      "ID": "unca-train-061-volume",
+      "Start": [
+        -0.2084047,
+        -0.29191373
+      ],
+      "Stroke": 0.31432309,
+      "Dwell": 0.45300864,
+      "Meter": 0.31606641
+    }
+  },
+  {
+    "ID": "unca-train-062",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.32774332,
+      0.22243806
+    ],
+    "Fluid": {
+      "ID": "unca-train-062-volume",
+      "Start": [
+        0.23401668,
+        -0.04153719
+      ],
+      "Stroke": -0.3712804,
+      "Dwell": -0.41549701,
+      "Meter": 0.48235641
+    }
+  },
+  {
+    "ID": "unca-train-063",
+    "Group": "large-gradient",
+    "Heat": [
+      0.59171923,
+      -0.4433274
+    ],
+    "Fluid": {
+      "ID": "unca-train-063-volume",
+      "Start": [
+        0.52372963,
+        0.46653652
+      ],
+      "Stroke": -0.47298917,
+      "Dwell": -0.4701833,
+      "Meter": 0.65972318
+    }
+  },
+  {
+    "ID": "unca-train-064",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.61561906,
+      0.12832446
+    ],
+    "Fluid": {
+      "ID": "unca-train-064-volume",
+      "Start": [
+        -0.38778845,
+        0.06992847
+      ],
+      "Stroke": 0.15975344,
+      "Dwell": -0.14653055,
+      "Meter": -0.68772736
+    }
+  },
+  {
+    "ID": "unca-train-065",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.60577286,
+      0.07902779
+    ],
+    "Fluid": {
+      "ID": "unca-train-065-volume",
+      "Start": [
+        -0.22833156,
+        -0.4325018
+      ],
+      "Stroke": 0.0790864,
+      "Dwell": -0.19005499,
+      "Meter": -0.18063435
+    }
+  },
+  {
+    "ID": "unca-train-066",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.36862521,
+      -0.31654861
+    ],
+    "Fluid": {
+      "ID": "unca-train-066-volume",
+      "Start": [
+        0.24771583,
+        -0.44041711
+      ],
+      "Stroke": -0.11586332,
+      "Dwell": 0.3456718,
+      "Meter": -0.23326765
+    }
+  },
+  {
+    "ID": "unca-train-067",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.27959672,
+      0.33426552
+    ],
+    "Fluid": {
+      "ID": "unca-train-067-volume",
+      "Start": [
+        0.27514431,
+        0.26380874
+      ],
+      "Stroke": 0.05203881,
+      "Dwell": 0.03686777,
+      "Meter": -0.65078043
+    }
+  },
+  {
+    "ID": "unca-train-068",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.31381456,
+      -0.31604742
+    ],
+    "Fluid": {
+      "ID": "unca-train-068-volume",
+      "Start": [
+        -0.47188592,
+        -0.29021173
+      ],
+      "Stroke": -0.19224783,
+      "Dwell": 0.02855352,
+      "Meter": 0.68849501
+    }
+  },
+  {
+    "ID": "unca-train-069",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.34766237,
+      -0.36898347
+    ],
+    "Fluid": {
+      "ID": "unca-train-069-volume",
+      "Start": [
+        -0.45983106,
+        -0.40213703
+      ],
+      "Stroke": 0.40842971,
+      "Dwell": 0.13046336,
+      "Meter": 0.2413236
+    }
+  },
+  {
+    "ID": "unca-train-070",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.36730929,
+      -0.22175789
+    ],
+    "Fluid": {
+      "ID": "unca-train-070-volume",
+      "Start": [
+        0.48944202,
+        0.38697408
+      ],
+      "Stroke": -0.14177236,
+      "Dwell": 0.39014787,
+      "Meter": 0.1585065
+    }
+  },
+  {
+    "ID": "unca-train-071",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.53965485,
+      0.35253886
+    ],
+    "Fluid": {
+      "ID": "unca-train-071-volume",
+      "Start": [
+        0.25889993,
+        -0.38972235
+      ],
+      "Stroke": -0.18638007,
+      "Dwell": -0.38359051,
+      "Meter": 0.27487681
+    }
+  },
+  {
+    "ID": "unca-train-072",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.49875566,
+      0.54153455
+    ],
+    "Fluid": {
+      "ID": "unca-train-072-volume",
+      "Start": [
+        -0.60935186,
+        0.33874136
+      ],
+      "Stroke": 0.10428755,
+      "Dwell": -0.19891976,
+      "Meter": -0.59219675
+    }
+  },
+  {
+    "ID": "unca-train-073",
+    "Group": "large-gradient",
+    "Heat": [
+      0.35278722,
+      -0.12053768
+    ],
+    "Fluid": {
+      "ID": "unca-train-073-volume",
+      "Start": [
+        -0.53325154,
+        -0.42744388
+      ],
+      "Stroke": 0.33807839,
+      "Dwell": 0.27886527,
+      "Meter": -0.23296927
+    }
+  },
+  {
+    "ID": "unca-train-074",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.5236248,
+      0.50679242
+    ],
+    "Fluid": {
+      "ID": "unca-train-074-volume",
+      "Start": [
+        0.43407365,
+        0.51387919
+      ],
+      "Stroke": -0.31982283,
+      "Dwell": 0.50598822,
+      "Meter": -0.33866289
+    }
+  },
+  {
+    "ID": "unca-train-075",
+    "Group": "large-gradient",
+    "Heat": [
+      0.49252138,
+      -0.24428109
+    ],
+    "Fluid": {
+      "ID": "unca-train-075-volume",
+      "Start": [
+        0.55023369,
+        0.46409868
+      ],
+      "Stroke": -0.46212932,
+      "Dwell": -0.49880494,
+      "Meter": -0.3527408
+    }
+  },
+  {
+    "ID": "unca-train-076",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.50524033,
+      0.49787291
+    ],
+    "Fluid": {
+      "ID": "unca-train-076-volume",
+      "Start": [
+        -0.23689551,
+        0.46809806
+      ],
+      "Stroke": 0.0485613,
+      "Dwell": 0.31815979,
+      "Meter": 0.33614103
+    }
+  },
+  {
+    "ID": "unca-train-077",
+    "Group": "large-gradient",
+    "Heat": [
+      0.33467209,
+      -0.55152539
+    ],
+    "Fluid": {
+      "ID": "unca-train-077-volume",
+      "Start": [
+        -0.21239005,
+        -0.25107982
+      ],
+      "Stroke": 0.59188011,
+      "Dwell": -0.05042797,
+      "Meter": 0.54685748
+    }
+  },
+  {
+    "ID": "unca-train-078",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.43481819,
+      0.57620265
+    ],
+    "Fluid": {
+      "ID": "unca-train-078-volume",
+      "Start": [
+        0.52811561,
+        -0.04998795
+      ],
+      "Stroke": -0.54720634,
+      "Dwell": -0.59691708,
+      "Meter": 0.43677402
+    }
+  },
+  {
+    "ID": "unca-train-079",
+    "Group": "large-gradient",
+    "Heat": [
+      0.21059421,
+      -0.1001101
+    ],
+    "Fluid": {
+      "ID": "unca-train-079-volume",
+      "Start": [
+        0.54927098,
+        0.26090562
+      ],
+      "Stroke": 0.27598263,
+      "Dwell": 0.35542785,
+      "Meter": 0.45258818
+    }
+  },
+  {
+    "ID": "unca-train-080",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.21227035,
+      0.1151326
+    ],
+    "Fluid": {
+      "ID": "unca-train-080-volume",
+      "Start": [
+        -0.32695658,
+        -0.29667508
+      ],
+      "Stroke": -0.12219573,
+      "Dwell": -0.22862051,
+      "Meter": -0.26016821
+    }
+  },
+  {
+    "ID": "unca-train-081",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.29355228,
+      0.11115808
+    ],
+    "Fluid": {
+      "ID": "unca-train-081-volume",
+      "Start": [
+        -0.42872889,
+        0.37759703
+      ],
+      "Stroke": -0.63920408,
+      "Dwell": -0.40362039,
+      "Meter": -0.20624146
+    }
+  },
+  {
+    "ID": "unca-train-082",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.522741,
+      -0.22603794
+    ],
+    "Fluid": {
+      "ID": "unca-train-082-volume",
+      "Start": [
+        0.44375488,
+        0.12448744
+      ],
+      "Stroke": -0.04556624,
+      "Dwell": 0.4724244,
+      "Meter": -0.64558283
+    }
+  },
+  {
+    "ID": "unca-train-083",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.48554603,
+      -0.12666552
+    ],
+    "Fluid": {
+      "ID": "unca-train-083-volume",
+      "Start": [
+        0.54474817,
+        0.39497039
+      ],
+      "Stroke": -0.18441875,
+      "Dwell": 0.11588425,
+      "Meter": -0.52763751
+    }
+  },
+  {
+    "ID": "unca-train-084",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.45224469,
+      -0.12519923
+    ],
+    "Fluid": {
+      "ID": "unca-train-084-volume",
+      "Start": [
+        -0.28737352,
+        0.42504812
+      ],
+      "Stroke": 0.2823276,
+      "Dwell": 0.05611713,
+      "Meter": 0.388768
+    }
+  },
+  {
+    "ID": "unca-train-085",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.6108454,
+      0.30335169
+    ],
+    "Fluid": {
+      "ID": "unca-train-085-volume",
+      "Start": [
+        -0.55000264,
+        -0.51490062
+      ],
+      "Stroke": -0.48369352,
+      "Dwell": 0.65520777,
+      "Meter": 0.40675253
+    }
+  },
+  {
+    "ID": "unca-train-086",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.60238988,
+      -0.46873596
+    ],
+    "Fluid": {
+      "ID": "unca-train-086-volume",
+      "Start": [
+        0.55314452,
+        -0.41708453
+      ],
+      "Stroke": -0.51121326,
+      "Dwell": 0.26511363,
+      "Meter": 0.61763271
+    }
+  },
+  {
+    "ID": "unca-train-087",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.282938,
+      -0.18870964
+    ],
+    "Fluid": {
+      "ID": "unca-train-087-volume",
+      "Start": [
+        0.20664243,
+        -0.27983683
+      ],
+      "Stroke": -0.44295024,
+      "Dwell": 0.1527854,
+      "Meter": 0.35682087
+    }
+  },
+  {
+    "ID": "unca-train-088",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.49318901,
+      0.08697922
+    ],
+    "Fluid": {
+      "ID": "unca-train-088-volume",
+      "Start": [
+        -0.26929892,
+        0.389378
+      ],
+      "Stroke": 0.52603325,
+      "Dwell": 0.62088713,
+      "Meter": -0.46583891
+    }
+  },
+  {
+    "ID": "unca-train-089",
+    "Group": "large-gradient",
+    "Heat": [
+      0.47822317,
+      -0.3616466
+    ],
+    "Fluid": {
+      "ID": "unca-train-089-volume",
+      "Start": [
+        -0.35671259,
+        0.39829833
+      ],
+      "Stroke": -0.38806194,
+      "Dwell": -0.11055133,
+      "Meter": -0.44040779
+    }
+  },
+  {
+    "ID": "unca-train-090",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.58770937,
+      0.3169208
+    ],
+    "Fluid": {
+      "ID": "unca-train-090-volume",
+      "Start": [
+        0.46694139,
+        0.2569839
+      ],
+      "Stroke": 0.08076238,
+      "Dwell": 0.13326058,
+      "Meter": -0.46185805
+    }
+  },
+  {
+    "ID": "unca-train-091",
+    "Group": "large-gradient",
+    "Heat": [
+      0.46043773,
+      -0.41676732
+    ],
+    "Fluid": {
+      "ID": "unca-train-091-volume",
+      "Start": [
+        0.24664005,
+        0.18741681
+      ],
+      "Stroke": 0.15879287,
+      "Dwell": 0.54112425,
+      "Meter": -0.50298305
+    }
+  },
+  {
+    "ID": "unca-train-092",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.42051351,
+      0.13926375
+    ],
+    "Fluid": {
+      "ID": "unca-train-092-volume",
+      "Start": [
+        -0.3749801,
+        0.00093614
+      ],
+      "Stroke": 0.48355977,
+      "Dwell": 0.27345504,
+      "Meter": 0.51207933
+    }
+  },
+  {
+    "ID": "unca-train-093",
+    "Group": "large-gradient",
+    "Heat": [
+      0.36911458,
+      -0.1449421
+    ],
+    "Fluid": {
+      "ID": "unca-train-093-volume",
+      "Start": [
+        -0.42446074,
+        -0.334188
+      ],
+      "Stroke": 0.3589018,
+      "Dwell": 0.65960911,
+      "Meter": 0.12349463
+    }
+  },
+  {
+    "ID": "unca-train-094",
+    "Group": "large-gradient",
+    "Heat": [
+      -0.35088583,
+      0.51582539
+    ],
+    "Fluid": {
+      "ID": "unca-train-094-volume",
+      "Start": [
+        0.53367763,
+        0.43323616
+      ],
+      "Stroke": -0.47869205,
+      "Dwell": 0.6474259,
+      "Meter": 0.25611416
+    }
+  },
+  {
+    "ID": "unca-train-095",
+    "Group": "large-gradient",
+    "Heat": [
+      0.37081436,
+      -0.13576426
+    ],
+    "Fluid": {
+      "ID": "unca-train-095-volume",
+      "Start": [
+        0.39930432,
+        -0.29809655
+      ],
+      "Stroke": -0.35551663,
+      "Dwell": -0.44213034,
+      "Meter": 0.24072426
+    }
+  },
+  {
+    "ID": "unca-train-096",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.50915199,
+      0.26034493
+    ],
+    "Fluid": {
+      "ID": "unca-train-096-volume",
+      "Start": [
+        -0.55383016,
+        -0.26107604
+      ],
+      "Stroke": -0.08454313,
+      "Dwell": 0.22685972,
+      "Meter": -0.17701808
+    }
+  },
+  {
+    "ID": "unca-train-097",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.28234957,
+      0.08987053
+    ],
+    "Fluid": {
+      "ID": "unca-train-097-volume",
+      "Start": [
+        -0.38890552,
+        0.36269487
+      ],
+      "Stroke": 0.5253527,
+      "Dwell": 0.55966636,
+      "Meter": -0.18060778
+    }
+  },
+  {
+    "ID": "unca-train-098",
+    "Group": "moderate-gradient",
+    "Heat": [
+      -0.36982737,
+      0.24790113
+    ],
+    "Fluid": {
+      "ID": "unca-train-098-volume",
+      "Start": [
+        0.56364802,
+        -0.12124472
+      ],
+      "Stroke": 0.05322868,
+      "Dwell": 0.09241063,
+      "Meter": -0.65884613
+    }
+  },
+  {
+    "ID": "unca-train-099",
+    "Group": "moderate-gradient",
+    "Heat": [
+      0.27797159,
+      0.0117016
+    ],
+    "Fluid": {
+      "ID": "unca-train-099-volume",
+      "Start": [
+        0.5287049,
+        0.10535349
+      ],
+      "Stroke": -0.59316788,
+      "Dwell": -0.12868415,
+      "Meter": -0.14647853
+    }
+  }
+]

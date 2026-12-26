@@ -1,0 +1,266 @@
+[
+  {
+    "id": "development-000",
+    "group": "development",
+    "start": [
+      -0.515,
+      0.385
+    ],
+    "stroke": 0.003,
+    "dwell": 0.059,
+    "meter": -0.176
+  },
+  {
+    "id": "development-001",
+    "group": "development",
+    "start": [
+      -0.375,
+      0.425
+    ],
+    "stroke": 0.409,
+    "dwell": 0.493,
+    "meter": -0.302
+  },
+  {
+    "id": "development-002",
+    "group": "development",
+    "start": [
+      -0.175,
+      0.105
+    ],
+    "stroke": -0.055,
+    "dwell": 0.679,
+    "meter": 0.49
+  },
+  {
+    "id": "development-003",
+    "group": "development",
+    "start": [
+      -0.415,
+      0.065
+    ],
+    "stroke": 0.641,
+    "dwell": -0.468,
+    "meter": -0.032
+  },
+  {
+    "id": "development-004",
+    "group": "development",
+    "start": [
+      -0.395,
+      0.365
+    ],
+    "stroke": -0.084,
+    "dwell": -0.375,
+    "meter": 0.048
+  },
+  {
+    "id": "development-005",
+    "group": "development",
+    "start": [
+      -0.555,
+      -0.275
+    ],
+    "stroke": -0.055,
+    "dwell": -0.561,
+    "meter": 0.057
+  },
+  {
+    "id": "development-006",
+    "group": "development",
+    "start": [
+      -0.275,
+      0.125
+    ],
+    "stroke": 0.525,
+    "dwell": -0.53,
+    "meter": -0.081
+  },
+  {
+    "id": "development-007",
+    "group": "development",
+    "start": [
+      -0.075,
+      0.545
+    ],
+    "stroke": -0.026,
+    "dwell": 0.462,
+    "meter": -0.172
+  },
+  {
+    "id": "development-008",
+    "group": "development",
+    "start": [
+      -0.395,
+      -0.555
+    ],
+    "stroke": -0.287,
+    "dwell": -0.375,
+    "meter": 0.326
+  },
+  {
+    "id": "development-009",
+    "group": "development",
+    "start": [
+      0.325,
+      -0.215
+    ],
+    "stroke": -0.432,
+    "dwell": -0.189,
+    "meter": 0.302
+  },
+  {
+    "id": "development-010",
+    "group": "development",
+    "start": [
+      0.505,
+      -0.095
+    ],
+    "stroke": 0.641,
+    "dwell": 0.431,
+    "meter": -0.199
+  },
+  {
+    "id": "development-011",
+    "group": "development",
+    "start": [
+      0.265,
+      -0.475
+    ],
+    "stroke": -0.519,
+    "dwell": -0.623,
+    "meter": 0.0
+  },
+  {
+    "id": "development-012",
+    "group": "development",
+    "start": [
+      -0.375,
+      -0.295
+    ],
+    "stroke": -0.316,
+    "dwell": 0.431,
+    "meter": -0.49
+  },
+  {
+    "id": "development-013",
+    "group": "development",
+    "start": [
+      0.065,
+      -0.335
+    ],
+    "stroke": 0.409,
+    "dwell": -0.375,
+    "meter": 0.268
+  },
+  {
+    "id": "development-014",
+    "group": "development",
+    "start": [
+      -0.055,
+      0.085
+    ],
+    "stroke": -0.49,
+    "dwell": -0.592,
+    "meter": -0.569
+  },
+  {
+    "id": "development-015",
+    "group": "development",
+    "start": [
+      -0.095,
+      0.425
+    ],
+    "stroke": -0.142,
+    "dwell": -0.623,
+    "meter": 0.25
+  },
+  {
+    "id": "development-016",
+    "group": "development",
+    "start": [
+      -0.535,
+      -0.515
+    ],
+    "stroke": 0.583,
+    "dwell": -0.468,
+    "meter": 0.06
+  },
+  {
+    "id": "development-017",
+    "group": "development",
+    "start": [
+      0.085,
+      -0.175
+    ],
+    "stroke": -0.635,
+    "dwell": 0.276,
+    "meter": 0.462
+  },
+  {
+    "id": "development-018",
+    "group": "development",
+    "start": [
+      -0.535,
+      -0.215
+    ],
+    "stroke": -0.171,
+    "dwell": 0.028,
+    "meter": 0.053
+  },
+  {
+    "id": "development-019",
+    "group": "development",
+    "start": [
+      -0.015,
+      0.145
+    ],
+    "stroke": 0.612,
+    "dwell": 0.679,
+    "meter": -0.644
+  },
+  {
+    "id": "development-020",
+    "group": "development",
+    "start": [
+      0.385,
+      -0.355
+    ],
+    "stroke": 0.496,
+    "dwell": 0.679,
+    "meter": -0.526
+  },
+  {
+    "id": "development-021",
+    "group": "development",
+    "start": [
+      -0.135,
+      0.465
+    ],
+    "stroke": -0.635,
+    "dwell": 0.586,
+    "meter": 0.423
+  },
+  {
+    "id": "development-022",
+    "group": "development",
+    "start": [
+      -0.055,
+      -0.295
+    ],
+    "stroke": -0.461,
+    "dwell": 0.586,
+    "meter": 0.588
+  },
+  {
+    "id": "development-023",
+    "group": "development",
+    "start": [
+      -0.255,
+      -0.295
+    ],
+    "stroke": -0.345,
+    "dwell": -0.158,
+    "meter": 0.561
+  }
+]

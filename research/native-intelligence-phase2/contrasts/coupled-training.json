@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "contrast-train-000",
+    "group": "train",
+    "heat": [
+      -0.1329,
+      -0.189
+    ],
+    "fluid": {
+      "id": "contrast-train-000-flow",
+      "start": [
+        -0.5533,
+        0.1708
+      ],
+      "stroke": -0.4487,
+      "dwell": 0.0046,
+      "meter": 0.031,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-001",
+    "group": "train",
+    "heat": [
+      0.5269,
+      0.3865
+    ],
+    "fluid": {
+      "id": "contrast-train-001-flow",
+      "start": [
+        0.5482,
+        0.1297
+      ],
+      "stroke": 0.1942,
+      "dwell": 0.191,
+      "meter": 0.364,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-002",
+    "group": "train",
+    "heat": [
+      0.5846,
+      0.4017
+    ],
+    "fluid": {
+      "id": "contrast-train-002-flow",
+      "start": [
+        -0.2416,
+        0.0797
+      ],
+      "stroke": 0.3192,
+      "dwell": 0.3661,
+      "meter": -0.554,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-003",
+    "group": "train",
+    "heat": [
+      -0.4296,
+      -0.529
+    ],
+    "fluid": {
+      "id": "contrast-train-003-flow",
+      "start": [
+        0.4236,
+        -0.3185
+      ],
+      "stroke": -0.5417,
+      "dwell": -0.2588,
+      "meter": 0.059,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-004",
+    "group": "train",
+    "heat": [
+      -0.0977,
+      -0.3139
+    ],
+    "fluid": {
+      "id": "contrast-train-004-flow",
+      "start": [
+        -0.4026,
+        0.2812
+      ],
+      "stroke": -0.5404,
+      "dwell": -0.6337,
+      "meter": 0.201,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-005",
+    "group": "train",
+    "heat": [
+      0.5134,
+      0.4757
+    ],
+    "fluid": {
+      "id": "contrast-train-005-flow",
+      "start": [
+        0.5109,
+        -0.3999
+      ],
+      "stroke": 0.2942,
+      "dwell": 0.2603,
+      "meter": -0.138,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-006",
+    "group": "train",
+    "heat": [
+      0.6053,
+      0.4383
+    ],
+    "fluid": {
+      "id": "contrast-train-006-flow",
+      "start": [
+        -0.2458,
+        0.1075
+      ],
+      "stroke": -0.0521,
+      "dwell": 0.323,
+      "meter": -0.446,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-007",
+    "group": "train",
+    "heat": [
+      -0.1104,
+      -0.2085
+    ],
+    "fluid": {
+      "id": "contrast-train-007-flow",
+      "start": [
+        0.189,
+        0.2305
+      ],
+      "stroke": -0.4257,
+      "dwell": 0.4463,
+      "meter": 0.424,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-008",
+    "group": "train",
+    "heat": [
+      -0.3853,
+      -0.5992
+    ],
+    "fluid": {
+      "id": "contrast-train-008-flow",
+      "start": [
+        -0.3449,
+        0.1643
+      ],
+      "stroke": -0.3223,
+      "dwell": 0.2285,
+      "meter": 0.188,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-009",
+    "group": "train",
+    "heat": [
+      0.361,
+      0.2942
+    ],
+    "fluid": {
+      "id": "contrast-train-009-flow",
+      "start": [
+        0.4545,
+        0.1715
+      ],
+      "stroke": 0.3366,
+      "dwell": -0.5174,
+      "meter": -0.719,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-010",
+    "group": "train",
+    "heat": [
+      0.4503,
+      0.5964
+    ],
+    "fluid": {
+      "id": "contrast-train-010-flow",
+      "start": [
+        -0.1919,
+        0.4728
+      ],
+      "stroke": -0.5839,
+      "dwell": 0.4,
+      "meter": -0.529,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-011",
+    "group": "train",
+    "heat": [
+      -0.3482,
+      -0.2272
+    ],
+    "fluid": {
+      "id": "contrast-train-011-flow",
+      "start": [
+        0.5305,
+        -0.4648
+      ],
+      "stroke": -0.3272,
+      "dwell": 0.5302,
+      "meter": 0.432,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-012",
+    "group": "train",
+    "heat": [
+      -0.3754,
+      -0.3264
+    ],
+    "fluid": {
+      "id": "contrast-train-012-flow",
+      "start": [
+        -0.1839,
+        -0.1282
+      ],
+      "stroke": -0.3258,
+      "dwell": -0.5631,
+      "meter": 0.576,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-013",
+    "group": "train",
+    "heat": [
+      0.2763,
+      0.1509
+    ],
+    "fluid": {
+      "id": "contrast-train-013-flow",
+      "start": [
+        0.4153,
+        -0.0846
+      ],
+      "stroke": -0.5807,
+      "dwell": -0.0735,
+      "meter": 0.747,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-014",
+    "group": "train",
+    "heat": [
+      -0.2164,
+      -0.1595
+    ],
+    "fluid": {
+      "id": "contrast-train-014-flow",
+      "start": [
+        -0.3827,
+        0.1221
+      ],
+      "stroke": -0.524,
+      "dwell": -0.4796,
+      "meter": 0.843,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-015",
+    "group": "train",
+    "heat": [
+      0.2187,
+      0.4007
+    ],
+    "fluid": {
+      "id": "contrast-train-015-flow",
+      "start": [
+        0.5248,
+        -0.3197
+      ],
+      "stroke": -0.0241,
+      "dwell": -0.206,
+      "meter": -0.29,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-016",
+    "group": "train",
+    "heat": [
+      0.2927,
+      0.1325
+    ],
+    "fluid": {
+      "id": "contrast-train-016-flow",
+      "start": [
+        -0.2346,
+        0.245
+      ],
+      "stroke": 0.5343,
+      "dwell": -0.6066,
+      "meter": 0.289,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-017",
+    "group": "train",
+    "heat": [
+      -0.3421,
+      -0.3469
+    ],
+    "fluid": {
+      "id": "contrast-train-017-flow",
+      "start": [
+        0.4397,
+        -0.2484
+      ],
+      "stroke": 0.2528,
+      "dwell": -0.4759,
+      "meter": -0.13,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-018",
+    "group": "train",
+    "heat": [
+      -0.5176,
+      -0.5167
+    ],
+    "fluid": {
+      "id": "contrast-train-018-flow",
+      "start": [
+        -0.4449,
+        -0.4459
+      ],
+      "stroke": 0.5898,
+      "dwell": -0.6026,
+      "meter": -0.523,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-019",
+    "group": "train",
+    "heat": [
+      0.4651,
+      0.4244
+    ],
+    "fluid": {
+      "id": "contrast-train-019-flow",
+      "start": [
+        0.3913,
+        0.0214
+      ],
+      "stroke": 0.4363,
+      "dwell": -0.632,
+      "meter": 0.141,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-020",
+    "group": "train",
+    "heat": [
+      0.2102,
+      0.2196
+    ],
+    "fluid": {
+      "id": "contrast-train-020-flow",
+      "start": [
+        -0.4407,
+        0.4812
+      ],
+      "stroke": 0.342,
+      "dwell": 0.5622,
+      "meter": 0.277,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-021",
+    "group": "train",
+    "heat": [
+      -0.2807,
+      -0.4912
+    ],
+    "fluid": {
+      "id": "contrast-train-021-flow",
+      "start": [
+        0.2915,
+        0.3093
+      ],
+      "stroke": -0.5959,
+      "dwell": -0.1639,
+      "meter": 0.566,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-022",
+    "group": "train",
+    "heat": [
+      0.416,
+      0.3773
+    ],
+    "fluid": {
+      "id": "contrast-train-022-flow",
+      "start": [
+        -0.3262,
+        0.1202
+      ],
+      "stroke": 0.1503,
+      "dwell": 0.4488,
+      "meter": -0.137,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-023",
+    "group": "train",
+    "heat": [
+      -0.3262,
+      -0.2372
+    ],
+    "fluid": {
+      "id": "contrast-train-023-flow",
+      "start": [
+        0.4547,
+        -0.467
+      ],
+      "stroke": -0.4413,
+      "dwell": 0.4932,
+      "meter": -0.041,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-024",
+    "group": "train",
+    "heat": [
+      -0.5417,
+      -0.471
+    ],
+    "fluid": {
+      "id": "contrast-train-024-flow",
+      "start": [
+        -0.1439,
+        -0.4221
+      ],
+      "stroke": 0.5258,
+      "dwell": -0.4484,
+      "meter": 0.358,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-025",
+    "group": "train",
+    "heat": [
+      -0.4143,
+      -0.4276
+    ],
+    "fluid": {
+      "id": "contrast-train-025-flow",
+      "start": [
+        -0.2805,
+        -0.1468
+      ],
+      "stroke": 0.4645,
+      "dwell": -0.4455,
+      "meter": 0.436,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-026",
+    "group": "train",
+    "heat": [
+      0.2425,
+      0.3425
+    ],
+    "fluid": {
+      "id": "contrast-train-026-flow",
+      "start": [
+        0.1733,
+        -0.2728
+      ],
+      "stroke": 0.5817,
+      "dwell": 0.292,
+      "meter": 0.509,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-027",
+    "group": "train",
+    "heat": [
+      0.422,
+      0.544
+    ],
+    "fluid": {
+      "id": "contrast-train-027-flow",
+      "start": [
+        -0.3326,
+        0.5092
+      ],
+      "stroke": 0.4254,
+      "dwell": 0.4886,
+      "meter": -0.281,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-028",
+    "group": "train",
+    "heat": [
+      -0.4257,
+      -0.56
+    ],
+    "fluid": {
+      "id": "contrast-train-028-flow",
+      "start": [
+        0.5228,
+        -0.2022
+      ],
+      "stroke": 0.2444,
+      "dwell": -0.5097,
+      "meter": 0.691,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-029",
+    "group": "train",
+    "heat": [
+      -0.5055,
+      -0.403
+    ],
+    "fluid": {
+      "id": "contrast-train-029-flow",
+      "start": [
+        -0.5265,
+        0.1762
+      ],
+      "stroke": 0.1711,
+      "dwell": -0.2451,
+      "meter": 0.725,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-030",
+    "group": "train",
+    "heat": [
+      0.3721,
+      0.2905
+    ],
+    "fluid": {
+      "id": "contrast-train-030-flow",
+      "start": [
+        0.5183,
+        -0.0155
+      ],
+      "stroke": -0.5297,
+      "dwell": 0.1534,
+      "meter": -0.782,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-031",
+    "group": "train",
+    "heat": [
+      0.3006,
+      0.1195
+    ],
+    "fluid": {
+      "id": "contrast-train-031-flow",
+      "start": [
+        -0.5523,
+        -0.3091
+      ],
+      "stroke": -0.6533,
+      "dwell": 0.0249,
+      "meter": -0.812,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-032",
+    "group": "train",
+    "heat": [
+      -0.3484,
+      -0.1807
+    ],
+    "fluid": {
+      "id": "contrast-train-032-flow",
+      "start": [
+        0.3709,
+        0.5275
+      ],
+      "stroke": 0.4625,
+      "dwell": 0.2629,
+      "meter": -0.059,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-033",
+    "group": "train",
+    "heat": [
+      -0.2663,
+      -0.407
+    ],
+    "fluid": {
+      "id": "contrast-train-033-flow",
+      "start": [
+        -0.4891,
+        0.4735
+      ],
+      "stroke": 0.0311,
+      "dwell": -0.6532,
+      "meter": 0.57,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-034",
+    "group": "train",
+    "heat": [
+      0.4268,
+      0.4424
+    ],
+    "fluid": {
+      "id": "contrast-train-034-flow",
+      "start": [
+        0.2057,
+        -0.2304
+      ],
+      "stroke": 0.4838,
+      "dwell": 0.6009,
+      "meter": -0.545,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-035",
+    "group": "train",
+    "heat": [
+      0.2779,
+      0.2956
+    ],
+    "fluid": {
+      "id": "contrast-train-035-flow",
+      "start": [
+        -0.2571,
+        0.1944
+      ],
+      "stroke": 0.3464,
+      "dwell": -0.5454,
+      "meter": 0.092,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-036",
+    "group": "train",
+    "heat": [
+      -0.4683,
+      -0.3514
+    ],
+    "fluid": {
+      "id": "contrast-train-036-flow",
+      "start": [
+        0.4643,
+        0.2698
+      ],
+      "stroke": 0.3905,
+      "dwell": 0.4463,
+      "meter": 0.166,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-037",
+    "group": "train",
+    "heat": [
+      -0.5188,
+      -0.3227
+    ],
+    "fluid": {
+      "id": "contrast-train-037-flow",
+      "start": [
+        -0.3848,
+        -0.0466
+      ],
+      "stroke": -0.1677,
+      "dwell": -0.0369,
+      "meter": 0.388,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-038",
+    "group": "train",
+    "heat": [
+      0.4291,
+      0.4327
+    ],
+    "fluid": {
+      "id": "contrast-train-038-flow",
+      "start": [
+        0.2182,
+        -0.4596
+      ],
+      "stroke": -0.497,
+      "dwell": 0.6416,
+      "meter": -0.786,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-039",
+    "group": "train",
+    "heat": [
+      0.4963,
+      0.4412
+    ],
+    "fluid": {
+      "id": "contrast-train-039-flow",
+      "start": [
+        -0.1693,
+        -0.1898
+      ],
+      "stroke": -0.2397,
+      "dwell": -0.6216,
+      "meter": 0.119,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-040",
+    "group": "train",
+    "heat": [
+      -0.2764,
+      -0.1967
+    ],
+    "fluid": {
+      "id": "contrast-train-040-flow",
+      "start": [
+        0.1867,
+        0.2839
+      ],
+      "stroke": -0.404,
+      "dwell": 0.161,
+      "meter": 0.59,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-041",
+    "group": "train",
+    "heat": [
+      -0.3809,
+      -0.4519
+    ],
+    "fluid": {
+      "id": "contrast-train-041-flow",
+      "start": [
+        -0.2653,
+        -0.1018
+      ],
+      "stroke": 0.0555,
+      "dwell": 0.3939,
+      "meter": -0.633,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-042",
+    "group": "train",
+    "heat": [
+      0.2409,
+      0.1347
+    ],
+    "fluid": {
+      "id": "contrast-train-042-flow",
+      "start": [
+        0.3909,
+        -0.2504
+      ],
+      "stroke": -0.6333,
+      "dwell": -0.0619,
+      "meter": -0.391,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-043",
+    "group": "train",
+    "heat": [
+      0.1012,
+      0.1741
+    ],
+    "fluid": {
+      "id": "contrast-train-043-flow",
+      "start": [
+        0.4148,
+        0.4161
+      ],
+      "stroke": 0.6737,
+      "dwell": 0.2764,
+      "meter": -0.739,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-044",
+    "group": "train",
+    "heat": [
+      0.1678,
+      0.2547
+    ],
+    "fluid": {
+      "id": "contrast-train-044-flow",
+      "start": [
+        -0.3785,
+        0.2528
+      ],
+      "stroke": 0.1895,
+      "dwell": 0.5322,
+      "meter": 0.013,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-045",
+    "group": "train",
+    "heat": [
+      -0.337,
+      -0.5535
+    ],
+    "fluid": {
+      "id": "contrast-train-045-flow",
+      "start": [
+        0.4629,
+        -0.3197
+      ],
+      "stroke": 0.5821,
+      "dwell": 0.4515,
+      "meter": 0.401,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-046",
+    "group": "train",
+    "heat": [
+      -0.1937,
+      -0.1269
+    ],
+    "fluid": {
+      "id": "contrast-train-046-flow",
+      "start": [
+        -0.4326,
+        -0.2881
+      ],
+      "stroke": 0.4698,
+      "dwell": 0.319,
+      "meter": 0.852,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-047",
+    "group": "train",
+    "heat": [
+      0.3293,
+      0.3761
+    ],
+    "fluid": {
+      "id": "contrast-train-047-flow",
+      "start": [
+        0.4315,
+        -0.222
+      ],
+      "stroke": -0.6042,
+      "dwell": -0.5698,
+      "meter": -0.039,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-048",
+    "group": "train",
+    "heat": [
+      0.313,
+      0.3419
+    ],
+    "fluid": {
+      "id": "contrast-train-048-flow",
+      "start": [
+        -0.1264,
+        -0.4643
+      ],
+      "stroke": 0.1703,
+      "dwell": -0.0283,
+      "meter": 0.765,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-049",
+    "group": "train",
+    "heat": [
+      -0.3325,
+      -0.2484
+    ],
+    "fluid": {
+      "id": "contrast-train-049-flow",
+      "start": [
+        0.2492,
+        0.33
+      ],
+      "stroke": 0.3106,
+      "dwell": 0.4265,
+      "meter": -0.738,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-050",
+    "group": "train",
+    "heat": [
+      0.2267,
+      0.4395
+    ],
+    "fluid": {
+      "id": "contrast-train-050-flow",
+      "start": [
+        -0.19,
+        0.3215
+      ],
+      "stroke": -0.553,
+      "dwell": -0.3788,
+      "meter": 0.093,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-051",
+    "group": "train",
+    "heat": [
+      -0.4377,
+      -0.4523
+    ],
+    "fluid": {
+      "id": "contrast-train-051-flow",
+      "start": [
+        0.3174,
+        0.2025
+      ],
+      "stroke": -0.6124,
+      "dwell": -0.1915,
+      "meter": 0.598,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-052",
+    "group": "train",
+    "heat": [
+      -0.2663,
+      -0.2393
+    ],
+    "fluid": {
+      "id": "contrast-train-052-flow",
+      "start": [
+        -0.4939,
+        -0.083
+      ],
+      "stroke": -0.4509,
+      "dwell": -0.435,
+      "meter": 0.579,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-053",
+    "group": "train",
+    "heat": [
+      0.0729,
+      0.2673
+    ],
+    "fluid": {
+      "id": "contrast-train-053-flow",
+      "start": [
+        0.2233,
+        -0.3241
+      ],
+      "stroke": 0.5802,
+      "dwell": 0.593,
+      "meter": 0.784,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-054",
+    "group": "train",
+    "heat": [
+      0.4162,
+      0.4756
+    ],
+    "fluid": {
+      "id": "contrast-train-054-flow",
+      "start": [
+        -0.474,
+        0.4509
+      ],
+      "stroke": 0.4282,
+      "dwell": -0.5671,
+      "meter": 0.728,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-055",
+    "group": "train",
+    "heat": [
+      -0.5814,
+      -0.4212
+    ],
+    "fluid": {
+      "id": "contrast-train-055-flow",
+      "start": [
+        0.5045,
+        0.1168
+      ],
+      "stroke": 0.2073,
+      "dwell": -0.4594,
+      "meter": 0.376,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-056",
+    "group": "train",
+    "heat": [
+      -0.3023,
+      -0.3497
+    ],
+    "fluid": {
+      "id": "contrast-train-056-flow",
+      "start": [
+        -0.5244,
+        0.1374
+      ],
+      "stroke": -0.6485,
+      "dwell": 0.2353,
+      "meter": -0.629,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-057",
+    "group": "train",
+    "heat": [
+      0.4368,
+      0.4601
+    ],
+    "fluid": {
+      "id": "contrast-train-057-flow",
+      "start": [
+        0.1714,
+        -0.1549
+      ],
+      "stroke": -0.2948,
+      "dwell": 0.2264,
+      "meter": 0.757,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-058",
+    "group": "train",
+    "heat": [
+      0.1297,
+      0.1726
+    ],
+    "fluid": {
+      "id": "contrast-train-058-flow",
+      "start": [
+        -0.4204,
+        0.0456
+      ],
+      "stroke": -0.1122,
+      "dwell": 0.4087,
+      "meter": -0.516,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-059",
+    "group": "train",
+    "heat": [
+      -0.2092,
+      -0.0523
+    ],
+    "fluid": {
+      "id": "contrast-train-059-flow",
+      "start": [
+        0.3119,
+        0.2538
+      ],
+      "stroke": 0.4007,
+      "dwell": 0.0235,
+      "meter": 0.7,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-060",
+    "group": "train",
+    "heat": [
+      -0.1144,
+      -0.1537
+    ],
+    "fluid": {
+      "id": "contrast-train-060-flow",
+      "start": [
+        -0.425,
+        -0.3939
+      ],
+      "stroke": -0.1549,
+      "dwell": 0.5125,
+      "meter": 0.024,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-061",
+    "group": "train",
+    "heat": [
+      0.4201,
+      0.5215
+    ],
+    "fluid": {
+      "id": "contrast-train-061-flow",
+      "start": [
+        0.2507,
+        -0.3972
+      ],
+      "stroke": -0.1653,
+      "dwell": -0.2263,
+      "meter": -0.691,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-062",
+    "group": "train",
+    "heat": [
+      0.3208,
+      0.4658
+    ],
+    "fluid": {
+      "id": "contrast-train-062-flow",
+      "start": [
+        -0.489,
+        -0.3673
+      ],
+      "stroke": 0.5665,
+      "dwell": 0.5667,
+      "meter": -0.356,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-063",
+    "group": "train",
+    "heat": [
+      -0.4706,
+      -0.5282
+    ],
+    "fluid": {
+      "id": "contrast-train-063-flow",
+      "start": [
+        0.5422,
+        0.2832
+      ],
+      "stroke": -0.4211,
+      "dwell": -0.3191,
+      "meter": -0.777,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-064",
+    "group": "train",
+    "heat": [
+      -0.2332,
+      -0.2418
+    ],
+    "fluid": {
+      "id": "contrast-train-064-flow",
+      "start": [
+        -0.4073,
+        -0.1185
+      ],
+      "stroke": 0.174,
+      "dwell": -0.636,
+      "meter": -0.49,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-065",
+    "group": "train",
+    "heat": [
+      0.1247,
+      0.2734
+    ],
+    "fluid": {
+      "id": "contrast-train-065-flow",
+      "start": [
+        0.5592,
+        0.0632
+      ],
+      "stroke": 0.4732,
+      "dwell": -0.3176,
+      "meter": 0.169,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-066",
+    "group": "train",
+    "heat": [
+      0.0583,
+      0.2476
+    ],
+    "fluid": {
+      "id": "contrast-train-066-flow",
+      "start": [
+        -0.4917,
+        -0.0432
+      ],
+      "stroke": 0.0479,
+      "dwell": -0.4671,
+      "meter": 0.204,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-067",
+    "group": "train",
+    "heat": [
+      -0.0793,
+      -0.2452
+    ],
+    "fluid": {
+      "id": "contrast-train-067-flow",
+      "start": [
+        0.4475,
+        0.479
+      ],
+      "stroke": 0.1052,
+      "dwell": -0.1344,
+      "meter": 0.002,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-068",
+    "group": "train",
+    "heat": [
+      -0.386,
+      -0.2584
+    ],
+    "fluid": {
+      "id": "contrast-train-068-flow",
+      "start": [
+        -0.5014,
+        0.2822
+      ],
+      "stroke": 0.5451,
+      "dwell": -0.1969,
+      "meter": 0.84,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-069",
+    "group": "train",
+    "heat": [
+      0.1691,
+      0.2535
+    ],
+    "fluid": {
+      "id": "contrast-train-069-flow",
+      "start": [
+        0.218,
+        -0.3215
+      ],
+      "stroke": -0.1813,
+      "dwell": 0.2323,
+      "meter": 0.117,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-070",
+    "group": "train",
+    "heat": [
+      0.2379,
+      0.0553
+    ],
+    "fluid": {
+      "id": "contrast-train-070-flow",
+      "start": [
+        -0.3842,
+        -0.4297
+      ],
+      "stroke": 0.3047,
+      "dwell": 0.447,
+      "meter": -0.838,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-071",
+    "group": "train",
+    "heat": [
+      -0.5178,
+      -0.5121
+    ],
+    "fluid": {
+      "id": "contrast-train-071-flow",
+      "start": [
+        0.3914,
+        -0.2638
+      ],
+      "stroke": -0.1164,
+      "dwell": 0.6476,
+      "meter": -0.056,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-072",
+    "group": "train",
+    "heat": [
+      -0.5042,
+      -0.3789
+    ],
+    "fluid": {
+      "id": "contrast-train-072-flow",
+      "start": [
+        -0.2878,
+        0.3406
+      ],
+      "stroke": -0.5711,
+      "dwell": 0.2542,
+      "meter": 0.557,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-073",
+    "group": "train",
+    "heat": [
+      0.2857,
+      0.4604
+    ],
+    "fluid": {
+      "id": "contrast-train-073-flow",
+      "start": [
+        0.2164,
+        -0.4081
+      ],
+      "stroke": 0.4075,
+      "dwell": -0.6615,
+      "meter": 0.232,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-074",
+    "group": "train",
+    "heat": [
+      0.4982,
+      0.3078
+    ],
+    "fluid": {
+      "id": "contrast-train-074-flow",
+      "start": [
+        -0.4096,
+        -0.3963
+      ],
+      "stroke": -0.2126,
+      "dwell": -0.6208,
+      "meter": -0.02,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-075",
+    "group": "train",
+    "heat": [
+      -0.389,
+      -0.2355
+    ],
+    "fluid": {
+      "id": "contrast-train-075-flow",
+      "start": [
+        0.4345,
+        0.2625
+      ],
+      "stroke": 0.2159,
+      "dwell": 0.5991,
+      "meter": -0.055,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-076",
+    "group": "train",
+    "heat": [
+      -0.1619,
+      -0.2708
+    ],
+    "fluid": {
+      "id": "contrast-train-076-flow",
+      "start": [
+        -0.3153,
+        0.472
+      ],
+      "stroke": -0.0616,
+      "dwell": -0.3421,
+      "meter": 0.474,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-077",
+    "group": "train",
+    "heat": [
+      0.2293,
+      0.186
+    ],
+    "fluid": {
+      "id": "contrast-train-077-flow",
+      "start": [
+        0.2435,
+        0.4529
+      ],
+      "stroke": 0.2283,
+      "dwell": 0.2111,
+      "meter": 0.729,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-078",
+    "group": "train",
+    "heat": [
+      0.3551,
+      0.1894
+    ],
+    "fluid": {
+      "id": "contrast-train-078-flow",
+      "start": [
+        -0.4503,
+        -0.172
+      ],
+      "stroke": 0.4451,
+      "dwell": -0.4894,
+      "meter": -0.426,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-079",
+    "group": "train",
+    "heat": [
+      -0.3508,
+      -0.4167
+    ],
+    "fluid": {
+      "id": "contrast-train-079-flow",
+      "start": [
+        0.3818,
+        -0.1792
+      ],
+      "stroke": -0.3558,
+      "dwell": 0.3808,
+      "meter": -0.722,
+      "group": "train",
+      "role": "fit"
+    }
+  },
+  {
+    "id": "contrast-train-080",
+    "group": "train",
+    "heat": [
+      -0.1321,
+      -0.1979
+    ],
+    "fluid": {
+      "id": "contrast-train-080-flow",
+      "start": [
+        -0.3102,
+        0.4364
+      ],
+      "stroke": 0.6297,
+      "dwell": 0.0895,
+      "meter": -0.004,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-081",
+    "group": "train",
+    "heat": [
+      0.1969,
+      0.1372
+    ],
+    "fluid": {
+      "id": "contrast-train-081-flow",
+      "start": [
+        0.296,
+        0.4812
+      ],
+      "stroke": 0.0261,
+      "dwell": 0.4935,
+      "meter": -0.54,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-082",
+    "group": "train",
+    "heat": [
+      0.0725,
+      0.1894
+    ],
+    "fluid": {
+      "id": "contrast-train-082-flow",
+      "start": [
+        -0.2274,
+        0.2384
+      ],
+      "stroke": -0.643,
+      "dwell": 0.1923,
+      "meter": 0.25,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-083",
+    "group": "train",
+    "heat": [
+      -0.2009,
+      -0.205
+    ],
+    "fluid": {
+      "id": "contrast-train-083-flow",
+      "start": [
+        0.3306,
+        0.2922
+      ],
+      "stroke": 0.3799,
+      "dwell": -0.6083,
+      "meter": 0.837,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-084",
+    "group": "train",
+    "heat": [
+      -0.3326,
+      -0.1732
+    ],
+    "fluid": {
+      "id": "contrast-train-084-flow",
+      "start": [
+        -0.2504,
+        0.3635
+      ],
+      "stroke": 0.3109,
+      "dwell": 0.133,
+      "meter": -0.328,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-085",
+    "group": "train",
+    "heat": [
+      0.2292,
+      0.1988
+    ],
+    "fluid": {
+      "id": "contrast-train-085-flow",
+      "start": [
+        0.1812,
+        -0.3192
+      ],
+      "stroke": -0.3696,
+      "dwell": -0.3863,
+      "meter": 0.634,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-086",
+    "group": "train",
+    "heat": [
+      0.2196,
+      0.3452
+    ],
+    "fluid": {
+      "id": "contrast-train-086-flow",
+      "start": [
+        -0.5561,
+        0.181
+      ],
+      "stroke": -0.5236,
+      "dwell": 0.5845,
+      "meter": -0.861,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-087",
+    "group": "train",
+    "heat": [
+      -0.2617,
+      -0.1338
+    ],
+    "fluid": {
+      "id": "contrast-train-087-flow",
+      "start": [
+        0.2978,
+        0.1731
+      ],
+      "stroke": 0.475,
+      "dwell": 0.281,
+      "meter": 0.286,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-088",
+    "group": "train",
+    "heat": [
+      -0.5364,
+      -0.3515
+    ],
+    "fluid": {
+      "id": "contrast-train-088-flow",
+      "start": [
+        -0.4767,
+        0.2257
+      ],
+      "stroke": 0.5123,
+      "dwell": 0.1533,
+      "meter": 0.503,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-089",
+    "group": "train",
+    "heat": [
+      0.296,
+      0.2783
+    ],
+    "fluid": {
+      "id": "contrast-train-089-flow",
+      "start": [
+        0.242,
+        -0.0622
+      ],
+      "stroke": 0.3002,
+      "dwell": 0.3803,
+      "meter": 0.796,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-090",
+    "group": "train",
+    "heat": [
+      0.0549,
+      0.2085
+    ],
+    "fluid": {
+      "id": "contrast-train-090-flow",
+      "start": [
+        -0.5635,
+        -0.2243
+      ],
+      "stroke": -0.3152,
+      "dwell": 0.6014,
+      "meter": -0.238,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-091",
+    "group": "train",
+    "heat": [
+      -0.2985,
+      -0.1846
+    ],
+    "fluid": {
+      "id": "contrast-train-091-flow",
+      "start": [
+        0.5608,
+        0.15
+      ],
+      "stroke": 0.3476,
+      "dwell": -0.3702,
+      "meter": -0.554,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-092",
+    "group": "train",
+    "heat": [
+      -0.5597,
+      -0.4386
+    ],
+    "fluid": {
+      "id": "contrast-train-092-flow",
+      "start": [
+        -0.4321,
+        0.0241
+      ],
+      "stroke": -0.3779,
+      "dwell": 0.5376,
+      "meter": -0.571,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-093",
+    "group": "train",
+    "heat": [
+      0.4203,
+      0.5146
+    ],
+    "fluid": {
+      "id": "contrast-train-093-flow",
+      "start": [
+        0.2669,
+        -0.3129
+      ],
+      "stroke": -0.4742,
+      "dwell": -0.6177,
+      "meter": -0.072,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-094",
+    "group": "train",
+    "heat": [
+      0.2266,
+      0.096
+    ],
+    "fluid": {
+      "id": "contrast-train-094-flow",
+      "start": [
+        -0.2495,
+        0.0304
+      ],
+      "stroke": -0.2666,
+      "dwell": 0.2533,
+      "meter": -0.012,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-095",
+    "group": "train",
+    "heat": [
+      -0.1939,
+      -0.2166
+    ],
+    "fluid": {
+      "id": "contrast-train-095-flow",
+      "start": [
+        0.4293,
+        0.0972
+      ],
+      "stroke": 0.3234,
+      "dwell": -0.5472,
+      "meter": 0.056,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-096",
+    "group": "train",
+    "heat": [
+      -0.1499,
+      -0.1214
+    ],
+    "fluid": {
+      "id": "contrast-train-096-flow",
+      "start": [
+        -0.4642,
+        0.0671
+      ],
+      "stroke": -0.6692,
+      "dwell": -0.6109,
+      "meter": 0.425,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-097",
+    "group": "train",
+    "heat": [
+      0.51,
+      0.3432
+    ],
+    "fluid": {
+      "id": "contrast-train-097-flow",
+      "start": [
+        0.3125,
+        0.3942
+      ],
+      "stroke": 0.3736,
+      "dwell": 0.5847,
+      "meter": -0.656,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-098",
+    "group": "train",
+    "heat": [
+      0.4704,
+      0.5618
+    ],
+    "fluid": {
+      "id": "contrast-train-098-flow",
+      "start": [
+        -0.5678,
+        0.4621
+      ],
+      "stroke": -0.4329,
+      "dwell": -0.3073,
+      "meter": 0.635,
+      "group": "train",
+      "role": "check"
+    }
+  },
+  {
+    "id": "contrast-train-099",
+    "group": "train",
+    "heat": [
+      -0.3189,
+      -0.1373
+    ],
+    "fluid": {
+      "id": "contrast-train-099-flow",
+      "start": [
+        0.2584,
+        0.3799
+      ],
+      "stroke": -0.3049,
+      "dwell": -0.143,
+      "meter": 0.408,
+      "group": "train",
+      "role": "check"
+    }
+  }
+]

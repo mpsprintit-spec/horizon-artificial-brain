@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "coupled-train-000",
+    "group": "train",
+    "heat": [
+      0.084,
+      -0.267
+    ],
+    "fluid": {
+      "id": "education-000",
+      "group": "education",
+      "start": [
+        -0.46,
+        -0.56
+      ],
+      "stroke": 0.49,
+      "dwell": -0.175,
+      "meter": -0.783,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-001",
+    "group": "train",
+    "heat": [
+      0.432,
+      -0.085
+    ],
+    "fluid": {
+      "id": "education-001",
+      "group": "education",
+      "start": [
+        -0.46,
+        -0.56
+      ],
+      "stroke": 0.49,
+      "dwell": -0.175,
+      "meter": 0.783,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-002",
+    "group": "train",
+    "heat": [
+      -0.516,
+      -0.072
+    ],
+    "fluid": {
+      "id": "education-002",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.3
+      ],
+      "stroke": 0.63,
+      "dwell": 0.42,
+      "meter": -0.707,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-003",
+    "group": "train",
+    "heat": [
+      -0.204,
+      0.11
+    ],
+    "fluid": {
+      "id": "education-003",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.3
+      ],
+      "stroke": 0.63,
+      "dwell": 0.42,
+      "meter": 0.707,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-004",
+    "group": "train",
+    "heat": [
+      -0.324,
+      0.513
+    ],
+    "fluid": {
+      "id": "education-004",
+      "group": "education",
+      "start": [
+        -0.54,
+        0.48
+      ],
+      "stroke": -0.175,
+      "dwell": -0.21,
+      "meter": -0.67,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-005",
+    "group": "train",
+    "heat": [
+      0.036,
+      -0.163
+    ],
+    "fluid": {
+      "id": "education-005",
+      "group": "education",
+      "start": [
+        -0.54,
+        0.48
+      ],
+      "stroke": -0.175,
+      "dwell": -0.21,
+      "meter": 0.67,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-006",
+    "group": "train",
+    "heat": [
+      -0.408,
+      -0.189
+    ],
+    "fluid": {
+      "id": "education-006",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.02
+      ],
+      "stroke": -0.28,
+      "dwell": -0.49,
+      "meter": -0.558,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-007",
+    "group": "train",
+    "heat": [
+      0.084,
+      0.006
+    ],
+    "fluid": {
+      "id": "education-007",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.02
+      ],
+      "stroke": -0.28,
+      "dwell": -0.49,
+      "meter": 0.558,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-008",
+    "group": "train",
+    "heat": [
+      -0.096,
+      -0.189
+    ],
+    "fluid": {
+      "id": "education-008",
+      "group": "education",
+      "start": [
+        -0.18,
+        -0.56
+      ],
+      "stroke": -0.665,
+      "dwell": -0.7,
+      "meter": -0.774,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-009",
+    "group": "train",
+    "heat": [
+      -0.504,
+      0.136
+    ],
+    "fluid": {
+      "id": "education-009",
+      "group": "education",
+      "start": [
+        -0.18,
+        -0.56
+      ],
+      "stroke": -0.665,
+      "dwell": -0.7,
+      "meter": 0.774,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-010",
+    "group": "train",
+    "heat": [
+      -0.06,
+      0.318
+    ],
+    "fluid": {
+      "id": "education-010",
+      "group": "education",
+      "start": [
+        -0.18,
+        0.06
+      ],
+      "stroke": 0.49,
+      "dwell": -0.245,
+      "meter": -0.603,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-011",
+    "group": "train",
+    "heat": [
+      0.444,
+      0.032
+    ],
+    "fluid": {
+      "id": "education-011",
+      "group": "education",
+      "start": [
+        -0.18,
+        0.06
+      ],
+      "stroke": 0.49,
+      "dwell": -0.245,
+      "meter": 0.603,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-012",
+    "group": "train",
+    "heat": [
+      -0.54,
+      -0.163
+    ],
+    "fluid": {
+      "id": "education-012",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.56
+      ],
+      "stroke": -0.28,
+      "dwell": 0.0,
+      "meter": -0.814,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-013",
+    "group": "train",
+    "heat": [
+      -0.42,
+      -0.371
+    ],
+    "fluid": {
+      "id": "education-013",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.56
+      ],
+      "stroke": -0.28,
+      "dwell": 0.0,
+      "meter": 0.814,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-014",
+    "group": "train",
+    "heat": [
+      -0.396,
+      -0.15
+    ],
+    "fluid": {
+      "id": "education-014",
+      "group": "education",
+      "start": [
+        -0.42,
+        0.52
+      ],
+      "stroke": 0.595,
+      "dwell": -0.455,
+      "meter": -0.803,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-015",
+    "group": "train",
+    "heat": [
+      -0.468,
+      0.5
+    ],
+    "fluid": {
+      "id": "education-015",
+      "group": "education",
+      "start": [
+        -0.42,
+        0.52
+      ],
+      "stroke": 0.595,
+      "dwell": -0.455,
+      "meter": 0.803,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-016",
+    "group": "train",
+    "heat": [
+      -0.492,
+      0.396
+    ],
+    "fluid": {
+      "id": "education-016",
+      "group": "education",
+      "start": [
+        0.34,
+        -0.4
+      ],
+      "stroke": 0.0,
+      "dwell": 0.49,
+      "meter": -0.696,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-017",
+    "group": "train",
+    "heat": [
+      -0.228,
+      0.266
+    ],
+    "fluid": {
+      "id": "education-017",
+      "group": "education",
+      "start": [
+        0.34,
+        -0.4
+      ],
+      "stroke": 0.0,
+      "dwell": 0.49,
+      "meter": 0.696,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-018",
+    "group": "train",
+    "heat": [
+      -0.24,
+      0.11
+    ],
+    "fluid": {
+      "id": "education-018",
+      "group": "education",
+      "start": [
+        -0.34,
+        -0.38
+      ],
+      "stroke": 0.07,
+      "dwell": -0.63,
+      "meter": -0.82,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-019",
+    "group": "train",
+    "heat": [
+      0.216,
+      0.201
+    ],
+    "fluid": {
+      "id": "education-019",
+      "group": "education",
+      "start": [
+        -0.34,
+        -0.38
+      ],
+      "stroke": 0.07,
+      "dwell": -0.63,
+      "meter": 0.82,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-020",
+    "group": "train",
+    "heat": [
+      -0.3,
+      -0.007
+    ],
+    "fluid": {
+      "id": "education-020",
+      "group": "education",
+      "start": [
+        -0.36,
+        0.24
+      ],
+      "stroke": -0.105,
+      "dwell": 0.21,
+      "meter": -0.582,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-021",
+    "group": "train",
+    "heat": [
+      -0.012,
+      0.227
+    ],
+    "fluid": {
+      "id": "education-021",
+      "group": "education",
+      "start": [
+        -0.36,
+        0.24
+      ],
+      "stroke": -0.105,
+      "dwell": 0.21,
+      "meter": 0.582,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-022",
+    "group": "train",
+    "heat": [
+      0.0,
+      0.227
+    ],
+    "fluid": {
+      "id": "education-022",
+      "group": "education",
+      "start": [
+        0.0,
+        -0.52
+      ],
+      "stroke": 0.63,
+      "dwell": -0.49,
+      "meter": -0.62,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-023",
+    "group": "train",
+    "heat": [
+      0.06,
+      -0.514
+    ],
+    "fluid": {
+      "id": "education-023",
+      "group": "education",
+      "start": [
+        0.0,
+        -0.52
+      ],
+      "stroke": 0.63,
+      "dwell": -0.49,
+      "meter": 0.62,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-024",
+    "group": "train",
+    "heat": [
+      0.36,
+      -0.384
+    ],
+    "fluid": {
+      "id": "education-024",
+      "group": "education",
+      "start": [
+        -0.2,
+        -0.16
+      ],
+      "stroke": -0.385,
+      "dwell": -0.63,
+      "meter": -0.616,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-025",
+    "group": "train",
+    "heat": [
+      -0.42,
+      -0.189
+    ],
+    "fluid": {
+      "id": "education-025",
+      "group": "education",
+      "start": [
+        0.2,
+        -0.14
+      ],
+      "stroke": -0.245,
+      "dwell": -0.035,
+      "meter": -0.749,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-026",
+    "group": "train",
+    "heat": [
+      -0.084,
+      -0.371
+    ],
+    "fluid": {
+      "id": "education-026",
+      "group": "education",
+      "start": [
+        0.2,
+        -0.14
+      ],
+      "stroke": -0.245,
+      "dwell": -0.035,
+      "meter": 0.749,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-027",
+    "group": "train",
+    "heat": [
+      -0.48,
+      0.123
+    ],
+    "fluid": {
+      "id": "education-027",
+      "group": "education",
+      "start": [
+        0.34,
+        -0.12
+      ],
+      "stroke": 0.105,
+      "dwell": -0.7,
+      "meter": -0.517,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-028",
+    "group": "train",
+    "heat": [
+      -0.252,
+      0.032
+    ],
+    "fluid": {
+      "id": "education-028",
+      "group": "education",
+      "start": [
+        0.34,
+        -0.12
+      ],
+      "stroke": 0.105,
+      "dwell": -0.7,
+      "meter": 0.517,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-029",
+    "group": "train",
+    "heat": [
+      -0.396,
+      -0.267
+    ],
+    "fluid": {
+      "id": "education-029",
+      "group": "education",
+      "start": [
+        -0.5,
+        0.18
+      ],
+      "stroke": -0.35,
+      "dwell": 0.315,
+      "meter": -0.603,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-030",
+    "group": "train",
+    "heat": [
+      0.048,
+      0.136
+    ],
+    "fluid": {
+      "id": "education-030",
+      "group": "education",
+      "start": [
+        -0.5,
+        0.18
+      ],
+      "stroke": -0.35,
+      "dwell": 0.315,
+      "meter": 0.603,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-031",
+    "group": "train",
+    "heat": [
+      0.216,
+      -0.124
+    ],
+    "fluid": {
+      "id": "education-031",
+      "group": "education",
+      "start": [
+        -0.18,
+        0.38
+      ],
+      "stroke": 0.035,
+      "dwell": -0.665,
+      "meter": -0.558,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-032",
+    "group": "train",
+    "heat": [
+      -0.048,
+      0.513
+    ],
+    "fluid": {
+      "id": "education-032",
+      "group": "education",
+      "start": [
+        -0.18,
+        0.38
+      ],
+      "stroke": 0.035,
+      "dwell": -0.665,
+      "meter": 0.558,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-033",
+    "group": "train",
+    "heat": [
+      -0.276,
+      0.331
+    ],
+    "fluid": {
+      "id": "education-033",
+      "group": "education",
+      "start": [
+        -0.24,
+        -0.44
+      ],
+      "stroke": -0.525,
+      "dwell": -0.28,
+      "meter": -0.808,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-034",
+    "group": "train",
+    "heat": [
+      -0.036,
+      -0.007
+    ],
+    "fluid": {
+      "id": "education-034",
+      "group": "education",
+      "start": [
+        -0.24,
+        -0.44
+      ],
+      "stroke": -0.525,
+      "dwell": -0.28,
+      "meter": 0.808,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-035",
+    "group": "train",
+    "heat": [
+      -0.456,
+      -0.228
+    ],
+    "fluid": {
+      "id": "education-035",
+      "group": "education",
+      "start": [
+        0.22,
+        -0.48
+      ],
+      "stroke": -0.7,
+      "dwell": 0.49,
+      "meter": -0.511,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-036",
+    "group": "train",
+    "heat": [
+      -0.288,
+      0.11
+    ],
+    "fluid": {
+      "id": "education-036",
+      "group": "education",
+      "start": [
+        0.22,
+        -0.48
+      ],
+      "stroke": -0.7,
+      "dwell": 0.49,
+      "meter": 0.511,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-037",
+    "group": "train",
+    "heat": [
+      -0.168,
+      -0.449
+    ],
+    "fluid": {
+      "id": "education-037",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.34
+      ],
+      "stroke": 0.385,
+      "dwell": -0.28,
+      "meter": -0.755,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-038",
+    "group": "train",
+    "heat": [
+      -0.132,
+      0.162
+    ],
+    "fluid": {
+      "id": "education-038",
+      "group": "education",
+      "start": [
+        0.06,
+        -0.34
+      ],
+      "stroke": 0.385,
+      "dwell": -0.28,
+      "meter": 0.755,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-039",
+    "group": "train",
+    "heat": [
+      0.024,
+      0.344
+    ],
+    "fluid": {
+      "id": "education-039",
+      "group": "education",
+      "start": [
+        -0.54,
+        -0.12
+      ],
+      "stroke": -0.525,
+      "dwell": -0.7,
+      "meter": -0.659,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-040",
+    "group": "train",
+    "heat": [
+      0.348,
+      -0.384
+    ],
+    "fluid": {
+      "id": "education-040",
+      "group": "education",
+      "start": [
+        -0.54,
+        -0.12
+      ],
+      "stroke": -0.525,
+      "dwell": -0.7,
+      "meter": 0.659,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-041",
+    "group": "train",
+    "heat": [
+      -0.336,
+      0.305
+    ],
+    "fluid": {
+      "id": "education-041",
+      "group": "education",
+      "start": [
+        0.24,
+        -0.38
+      ],
+      "stroke": 0.455,
+      "dwell": -0.63,
+      "meter": -0.803,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-042",
+    "group": "train",
+    "heat": [
+      -0.348,
+      -0.462
+    ],
+    "fluid": {
+      "id": "education-042",
+      "group": "education",
+      "start": [
+        0.24,
+        -0.38
+      ],
+      "stroke": 0.455,
+      "dwell": -0.63,
+      "meter": 0.803,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-043",
+    "group": "train",
+    "heat": [
+      -0.3,
+      0.123
+    ],
+    "fluid": {
+      "id": "education-043",
+      "group": "education",
+      "start": [
+        -0.2,
+        -0.16
+      ],
+      "stroke": -0.385,
+      "dwell": -0.63,
+      "meter": 0.616,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-044",
+    "group": "train",
+    "heat": [
+      -0.48,
+      -0.033
+    ],
+    "fluid": {
+      "id": "education-044",
+      "group": "education",
+      "start": [
+        -0.4,
+        -0.54
+      ],
+      "stroke": 0.21,
+      "dwell": 0.56,
+      "meter": -0.553,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-045",
+    "group": "train",
+    "heat": [
+      -0.048,
+      -0.371
+    ],
+    "fluid": {
+      "id": "education-045",
+      "group": "education",
+      "start": [
+        -0.4,
+        -0.54
+      ],
+      "stroke": 0.21,
+      "dwell": 0.56,
+      "meter": 0.553,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-046",
+    "group": "train",
+    "heat": [
+      -0.492,
+      -0.033
+    ],
+    "fluid": {
+      "id": "education-046",
+      "group": "education",
+      "start": [
+        0.24,
+        -0.06
+      ],
+      "stroke": -0.7,
+      "dwell": 0.56,
+      "meter": -0.709,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-047",
+    "group": "train",
+    "heat": [
+      -0.42,
+      0.292
+    ],
+    "fluid": {
+      "id": "education-047",
+      "group": "education",
+      "start": [
+        0.24,
+        -0.06
+      ],
+      "stroke": -0.7,
+      "dwell": 0.56,
+      "meter": 0.709,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-048",
+    "group": "train",
+    "heat": [
+      -0.192,
+      -0.02
+    ],
+    "fluid": {
+      "id": "education-048",
+      "group": "education",
+      "start": [
+        0.48,
+        -0.16
+      ],
+      "stroke": 0.49,
+      "dwell": -0.105,
+      "meter": -0.737,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-049",
+    "group": "train",
+    "heat": [
+      0.0,
+      0.318
+    ],
+    "fluid": {
+      "id": "education-049",
+      "group": "education",
+      "start": [
+        0.48,
+        -0.16
+      ],
+      "stroke": 0.49,
+      "dwell": -0.105,
+      "meter": 0.737,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-050",
+    "group": "train",
+    "heat": [
+      -0.06,
+      -0.28
+    ],
+    "fluid": {
+      "id": "education-050",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.48
+      ],
+      "stroke": 0.595,
+      "dwell": 0.525,
+      "meter": -0.762,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-051",
+    "group": "train",
+    "heat": [
+      0.384,
+      0.383
+    ],
+    "fluid": {
+      "id": "education-051",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.48
+      ],
+      "stroke": 0.595,
+      "dwell": 0.525,
+      "meter": 0.762,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-052",
+    "group": "train",
+    "heat": [
+      -0.396,
+      0.37
+    ],
+    "fluid": {
+      "id": "education-052",
+      "group": "education",
+      "start": [
+        0.18,
+        -0.36
+      ],
+      "stroke": 0.455,
+      "dwell": -0.315,
+      "meter": -0.829,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-053",
+    "group": "train",
+    "heat": [
+      -0.54,
+      -0.176
+    ],
+    "fluid": {
+      "id": "education-053",
+      "group": "education",
+      "start": [
+        0.18,
+        -0.36
+      ],
+      "stroke": 0.455,
+      "dwell": -0.315,
+      "meter": 0.829,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-054",
+    "group": "train",
+    "heat": [
+      -0.204,
+      -0.267
+    ],
+    "fluid": {
+      "id": "education-054",
+      "group": "education",
+      "start": [
+        0.46,
+        0.0
+      ],
+      "stroke": -0.35,
+      "dwell": 0.245,
+      "meter": -0.724,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-055",
+    "group": "train",
+    "heat": [
+      -0.492,
+      0.058
+    ],
+    "fluid": {
+      "id": "education-055",
+      "group": "education",
+      "start": [
+        0.46,
+        0.0
+      ],
+      "stroke": -0.35,
+      "dwell": 0.245,
+      "meter": 0.724,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-056",
+    "group": "train",
+    "heat": [
+      0.264,
+      -0.267
+    ],
+    "fluid": {
+      "id": "education-056",
+      "group": "education",
+      "start": [
+        -0.52,
+        -0.56
+      ],
+      "stroke": -0.49,
+      "dwell": 0.665,
+      "meter": -0.781,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-057",
+    "group": "train",
+    "heat": [
+      -0.504,
+      0.045
+    ],
+    "fluid": {
+      "id": "education-057",
+      "group": "education",
+      "start": [
+        -0.52,
+        -0.56
+      ],
+      "stroke": -0.49,
+      "dwell": 0.665,
+      "meter": 0.781,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-058",
+    "group": "train",
+    "heat": [
+      0.42,
+      -0.215
+    ],
+    "fluid": {
+      "id": "education-058",
+      "group": "education",
+      "start": [
+        -0.14,
+        0.52
+      ],
+      "stroke": 0.385,
+      "dwell": -0.42,
+      "meter": -0.578,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-059",
+    "group": "train",
+    "heat": [
+      0.084,
+      0.136
+    ],
+    "fluid": {
+      "id": "education-059",
+      "group": "education",
+      "start": [
+        -0.14,
+        0.52
+      ],
+      "stroke": 0.385,
+      "dwell": -0.42,
+      "meter": 0.578,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-060",
+    "group": "train",
+    "heat": [
+      -0.096,
+      -0.111
+    ],
+    "fluid": {
+      "id": "education-060",
+      "group": "education",
+      "start": [
+        -0.42,
+        0.5
+      ],
+      "stroke": -0.245,
+      "dwell": -0.455,
+      "meter": -0.74,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-061",
+    "group": "train",
+    "heat": [
+      -0.012,
+      0.539
+    ],
+    "fluid": {
+      "id": "education-061",
+      "group": "education",
+      "start": [
+        -0.42,
+        0.5
+      ],
+      "stroke": -0.245,
+      "dwell": -0.455,
+      "meter": 0.74,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-062",
+    "group": "train",
+    "heat": [
+      -0.384,
+      0.422
+    ],
+    "fluid": {
+      "id": "education-062",
+      "group": "education",
+      "start": [
+        -0.3,
+        -0.1
+      ],
+      "stroke": -0.63,
+      "dwell": 0.35,
+      "meter": -0.68,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-063",
+    "group": "train",
+    "heat": [
+      0.048,
+      -0.163
+    ],
+    "fluid": {
+      "id": "education-063",
+      "group": "education",
+      "start": [
+        -0.3,
+        -0.1
+      ],
+      "stroke": -0.63,
+      "dwell": 0.35,
+      "meter": 0.68,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-064",
+    "group": "train",
+    "heat": [
+      -0.408,
+      0.253
+    ],
+    "fluid": {
+      "id": "education-064",
+      "group": "education",
+      "start": [
+        0.2,
+        -0.38
+      ],
+      "stroke": -0.7,
+      "dwell": 0.42,
+      "meter": -0.759,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-065",
+    "group": "train",
+    "heat": [
+      -0.384,
+      0.344
+    ],
+    "fluid": {
+      "id": "education-065",
+      "group": "education",
+      "start": [
+        0.2,
+        -0.38
+      ],
+      "stroke": -0.7,
+      "dwell": 0.42,
+      "meter": 0.759,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-066",
+    "group": "train",
+    "heat": [
+      0.096,
+      0.409
+    ],
+    "fluid": {
+      "id": "education-066",
+      "group": "education",
+      "start": [
+        0.0,
+        0.5
+      ],
+      "stroke": 0.21,
+      "dwell": 0.21,
+      "meter": -0.647,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-067",
+    "group": "train",
+    "heat": [
+      -0.024,
+      0.162
+    ],
+    "fluid": {
+      "id": "education-067",
+      "group": "education",
+      "start": [
+        0.0,
+        0.5
+      ],
+      "stroke": 0.21,
+      "dwell": 0.21,
+      "meter": 0.647,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-068",
+    "group": "train",
+    "heat": [
+      0.54,
+      -0.059
+    ],
+    "fluid": {
+      "id": "education-068",
+      "group": "education",
+      "start": [
+        -0.56,
+        0.16
+      ],
+      "stroke": -0.035,
+      "dwell": 0.63,
+      "meter": -0.753,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-069",
+    "group": "train",
+    "heat": [
+      -0.516,
+      -0.046
+    ],
+    "fluid": {
+      "id": "education-069",
+      "group": "education",
+      "start": [
+        -0.56,
+        0.16
+      ],
+      "stroke": -0.035,
+      "dwell": 0.63,
+      "meter": 0.753,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-070",
+    "group": "train",
+    "heat": [
+      -0.288,
+      0.5
+    ],
+    "fluid": {
+      "id": "education-070",
+      "group": "education",
+      "start": [
+        -0.36,
+        0.44
+      ],
+      "stroke": -0.07,
+      "dwell": 0.315,
+      "meter": -0.64,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-071",
+    "group": "train",
+    "heat": [
+      -0.42,
+      0.136
+    ],
+    "fluid": {
+      "id": "education-071",
+      "group": "education",
+      "start": [
+        -0.36,
+        0.44
+      ],
+      "stroke": -0.07,
+      "dwell": 0.315,
+      "meter": 0.64,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-072",
+    "group": "train",
+    "heat": [
+      0.42,
+      0.097
+    ],
+    "fluid": {
+      "id": "education-072",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.28
+      ],
+      "stroke": 0.49,
+      "dwell": 0.035,
+      "meter": -0.628,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-073",
+    "group": "train",
+    "heat": [
+      0.516,
+      -0.072
+    ],
+    "fluid": {
+      "id": "education-073",
+      "group": "education",
+      "start": [
+        -0.14,
+        -0.28
+      ],
+      "stroke": 0.49,
+      "dwell": 0.035,
+      "meter": 0.628,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-074",
+    "group": "train",
+    "heat": [
+      -0.516,
+      0.084
+    ],
+    "fluid": {
+      "id": "education-074",
+      "group": "education",
+      "start": [
+        0.22,
+        -0.06
+      ],
+      "stroke": 0.525,
+      "dwell": 0.385,
+      "meter": -0.517,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-075",
+    "group": "train",
+    "heat": [
+      -0.3,
+      -0.163
+    ],
+    "fluid": {
+      "id": "education-075",
+      "group": "education",
+      "start": [
+        0.22,
+        -0.06
+      ],
+      "stroke": 0.525,
+      "dwell": 0.385,
+      "meter": 0.517,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-076",
+    "group": "train",
+    "heat": [
+      -0.432,
+      -0.54
+    ],
+    "fluid": {
+      "id": "education-076",
+      "group": "education",
+      "start": [
+        0.48,
+        -0.54
+      ],
+      "stroke": -0.385,
+      "dwell": -0.21,
+      "meter": -0.732,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-077",
+    "group": "train",
+    "heat": [
+      -0.012,
+      -0.176
+    ],
+    "fluid": {
+      "id": "education-077",
+      "group": "education",
+      "start": [
+        0.48,
+        -0.54
+      ],
+      "stroke": -0.385,
+      "dwell": -0.21,
+      "meter": 0.732,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-078",
+    "group": "train",
+    "heat": [
+      -0.096,
+      0.331
+    ],
+    "fluid": {
+      "id": "education-078",
+      "group": "education",
+      "start": [
+        -0.36,
+        -0.02
+      ],
+      "stroke": -0.28,
+      "dwell": -0.175,
+      "meter": -0.521,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-079",
+    "group": "train",
+    "heat": [
+      0.324,
+      -0.033
+    ],
+    "fluid": {
+      "id": "education-079",
+      "group": "education",
+      "start": [
+        -0.36,
+        -0.02
+      ],
+      "stroke": -0.28,
+      "dwell": -0.175,
+      "meter": 0.521,
+      "role": "fit"
+    }
+  },
+  {
+    "id": "coupled-train-080",
+    "group": "train",
+    "heat": [
+      -0.204,
+      -0.254
+    ],
+    "fluid": {
+      "id": "education-080",
+      "group": "education",
+      "start": [
+        0.28,
+        -0.3
+      ],
+      "stroke": 0.455,
+      "dwell": 0.0,
+      "meter": -0.617,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-081",
+    "group": "train",
+    "heat": [
+      -0.492,
+      -0.189
+    ],
+    "fluid": {
+      "id": "education-081",
+      "group": "education",
+      "start": [
+        0.28,
+        -0.3
+      ],
+      "stroke": 0.455,
+      "dwell": 0.0,
+      "meter": 0.617,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-082",
+    "group": "train",
+    "heat": [
+      -0.108,
+      0.188
+    ],
+    "fluid": {
+      "id": "education-082",
+      "group": "education",
+      "start": [
+        0.52,
+        -0.4
+      ],
+      "stroke": 0.105,
+      "dwell": -0.28,
+      "meter": -0.627,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-083",
+    "group": "train",
+    "heat": [
+      -0.012,
+      -0.176
+    ],
+    "fluid": {
+      "id": "education-083",
+      "group": "education",
+      "start": [
+        0.52,
+        -0.4
+      ],
+      "stroke": 0.105,
+      "dwell": -0.28,
+      "meter": 0.627,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-084",
+    "group": "train",
+    "heat": [
+      -0.396,
+      -0.176
+    ],
+    "fluid": {
+      "id": "education-084",
+      "group": "education",
+      "start": [
+        -0.1,
+        -0.3
+      ],
+      "stroke": -0.105,
+      "dwell": -0.56,
+      "meter": -0.689,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-085",
+    "group": "train",
+    "heat": [
+      0.204,
+      -0.397
+    ],
+    "fluid": {
+      "id": "education-085",
+      "group": "education",
+      "start": [
+        -0.1,
+        -0.3
+      ],
+      "stroke": -0.105,
+      "dwell": -0.56,
+      "meter": 0.689,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-086",
+    "group": "train",
+    "heat": [
+      -0.108,
+      0.227
+    ],
+    "fluid": {
+      "id": "education-086",
+      "group": "education",
+      "start": [
+        0.12,
+        -0.42
+      ],
+      "stroke": -0.245,
+      "dwell": -0.105,
+      "meter": -0.59,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-087",
+    "group": "train",
+    "heat": [
+      -0.54,
+      -0.267
+    ],
+    "fluid": {
+      "id": "education-087",
+      "group": "education",
+      "start": [
+        0.12,
+        -0.42
+      ],
+      "stroke": -0.245,
+      "dwell": -0.105,
+      "meter": 0.59,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-088",
+    "group": "train",
+    "heat": [
+      0.216,
+      0.227
+    ],
+    "fluid": {
+      "id": "education-088",
+      "group": "education",
+      "start": [
+        -0.34,
+        0.36
+      ],
+      "stroke": -0.455,
+      "dwell": 0.455,
+      "meter": -0.73,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-089",
+    "group": "train",
+    "heat": [
+      0.288,
+      0.214
+    ],
+    "fluid": {
+      "id": "education-089",
+      "group": "education",
+      "start": [
+        -0.34,
+        0.36
+      ],
+      "stroke": -0.455,
+      "dwell": 0.455,
+      "meter": 0.73,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-090",
+    "group": "train",
+    "heat": [
+      0.492,
+      -0.254
+    ],
+    "fluid": {
+      "id": "education-090",
+      "group": "education",
+      "start": [
+        -0.24,
+        -0.22
+      ],
+      "stroke": 0.7,
+      "dwell": 0.63,
+      "meter": -0.736,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-091",
+    "group": "train",
+    "heat": [
+      0.48,
+      0.487
+    ],
+    "fluid": {
+      "id": "education-091",
+      "group": "education",
+      "start": [
+        -0.24,
+        -0.22
+      ],
+      "stroke": 0.7,
+      "dwell": 0.63,
+      "meter": 0.736,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-092",
+    "group": "train",
+    "heat": [
+      -0.348,
+      -0.345
+    ],
+    "fluid": {
+      "id": "education-092",
+      "group": "education",
+      "start": [
+        -0.34,
+        -0.48
+      ],
+      "stroke": -0.42,
+      "dwell": 0.385,
+      "meter": -0.512,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-093",
+    "group": "train",
+    "heat": [
+      0.444,
+      -0.215
+    ],
+    "fluid": {
+      "id": "education-093",
+      "group": "education",
+      "start": [
+        -0.34,
+        -0.48
+      ],
+      "stroke": -0.42,
+      "dwell": 0.385,
+      "meter": 0.512,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-094",
+    "group": "train",
+    "heat": [
+      -0.156,
+      0.448
+    ],
+    "fluid": {
+      "id": "education-094",
+      "group": "education",
+      "start": [
+        0.54,
+        -0.3
+      ],
+      "stroke": 0.7,
+      "dwell": 0.35,
+      "meter": -0.811,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-095",
+    "group": "train",
+    "heat": [
+      -0.252,
+      -0.176
+    ],
+    "fluid": {
+      "id": "education-095",
+      "group": "education",
+      "start": [
+        0.54,
+        -0.3
+      ],
+      "stroke": 0.7,
+      "dwell": 0.35,
+      "meter": 0.811,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-096",
+    "group": "train",
+    "heat": [
+      0.408,
+      -0.072
+    ],
+    "fluid": {
+      "id": "education-096",
+      "group": "education",
+      "start": [
+        -0.32,
+        -0.38
+      ],
+      "stroke": 0.105,
+      "dwell": 0.63,
+      "meter": -0.59,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-097",
+    "group": "train",
+    "heat": [
+      -0.516,
+      -0.345
+    ],
+    "fluid": {
+      "id": "education-097",
+      "group": "education",
+      "start": [
+        -0.32,
+        -0.38
+      ],
+      "stroke": 0.105,
+      "dwell": 0.63,
+      "meter": 0.59,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-098",
+    "group": "train",
+    "heat": [
+      0.468,
+      0.175
+    ],
+    "fluid": {
+      "id": "education-098",
+      "group": "education",
+      "start": [
+        -0.56,
+        -0.1
+      ],
+      "stroke": -0.14,
+      "dwell": -0.63,
+      "meter": -0.795,
+      "role": "check"
+    }
+  },
+  {
+    "id": "coupled-train-099",
+    "group": "train",
+    "heat": [
+      -0.132,
+      0.058
+    ],
+    "fluid": {
+      "id": "education-099",
+      "group": "education",
+      "start": [
+        -0.56,
+        -0.1
+      ],
+      "stroke": -0.14,
+      "dwell": -0.63,
+      "meter": 0.795,
+      "role": "check"
+    }
+  }
+]

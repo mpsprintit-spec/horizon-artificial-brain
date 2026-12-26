@@ -1,0 +1,11 @@
+{
+  "scope": "local interventional follow-up after passing held context/composition/rejection",
+  "controls": ["no-education", "exposure", "swapped", "factual", "old-ablated", "new-ablated", "context-ablated", "irrelevant-ablated"],
+  "antecedent_observations_per_pair": 4,
+  "first_outcome_observations": 4,
+  "correcting_observations": 8,
+  "same_checkpoints": "Each arm restores the same educated checkpoint within raw or edge",
+  "causal_criterion": "Each answer equals the supported full population under its specified intervention. The factual arm must show both changed consequence and retained unrelated conditional consequence.",
+  "ablation_unit": "One population of four ordered patterns for each targeted intervention",
+  "observation_medium": "Simulated typed sensor measurements followed by explicit LearnExperience with those observed populations"
+}
