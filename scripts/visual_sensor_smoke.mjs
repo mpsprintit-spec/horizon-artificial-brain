@@ -47,7 +47,25 @@ const saved = savedFile.brain ?? savedFile;
 const journalView = await get("/v1/brain/events?after=0");
 for (const sensor of sent) {
   const event = journalView.events.find(event=>event.event?.sensor_observation?.sample_id===sensor.sample_id);
-  assert.deepEqual(event.event.sensor_observation.fields,sensor.fields);
+  assert.ok(event,"committed visual sensor observation missing from journal");
+  // The Brain canonicalizes delivery order by physical field properties;
+  // transport order is not physical order. Compare the complete payload
+  // after independently reproducing the documented canonical ordering.
+  const cmp = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+  const cmpArray = (a=[],b=[]) => {
+    for (let i=0;i<Math.min(a.length,b.length);i++) {
+      const d=cmp(a[i],b[i]); if (d) return d;
+    }
+    return cmp(a.length,b.length);
+  };
+  const canonical = [...sensor.fields].sort((a,b) =>
+    cmp(a.kind,b.kind) ||
+    cmp(a.temporal_offset_ns??0,b.temporal_offset_ns??0) ||
+    cmp(a.temporal_scale_ns??0,b.temporal_scale_ns??0) ||
+    cmpArray(a.coordinates,b.coordinates) ||
+    cmpArray(a.values,b.values) ||
+    cmp(a.field_id,b.field_id));
+  assert.deepEqual(event.event.sensor_observation.fields,canonical);
   for (const state of [snapshot,saved]) {
     const trace = state.sensory_traces.find(trace=>trace.sample_id===sensor.sample_id);
     assert.ok(trace,"committed sensor trace missing after persistence/monitor inspection");

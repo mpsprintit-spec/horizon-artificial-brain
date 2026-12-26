@@ -18,7 +18,7 @@ Status: **candidate, not promoted**. Source reference: `f61d963aaa5c172b5ea58c88
 2. Repeat the latest causal and retention evidence against the cleaned source on each final lineage, without archived diagnostic mechanisms; compare outcomes and neural states.
 3. Establish the intended canonical Brain identity and migrate a single authenticated lineage without mixing checkpoints or journals. Promote only after the new canonical state satisfies the release gates.
 
-No research benchmark or fixture dumps are imported into main by this candidate. The archived source remains sufficient to reproduce the discarded experiments; the release candidate remains incomplete until all gates above pass.
+No bulk research benchmark or fixture dumps are imported by this candidate. The single authenticated trained continuation checkpoint is now included in services/ai/checkpoints; it is not yet the automatically installed production state. The archived source remains sufficient to reproduce the discarded experiments; the release candidate remains incomplete until all gates above pass.
 
 ## Verified against external research fixtures
 
@@ -29,3 +29,5 @@ The optional `TestReleaseArchivedReplay` and `TestReleaseArchivedNumericalReads`
 Historical compatibility: preserve the original schema-12 fixture hashes and values; its one-step thought now includes a hypothetical assessment identical to the recorded prediction (apart from scope), and an explicit step count. Visual trace tests identify a measurement by FieldID rather than its index after native sensor ordering. Empty ErrorStatus remains omitted from older serialized output.
 
 `TestReleaseArchivedCausalControls` additionally reproduced all 48 archived intervention assessments exactly (24 per Brain). Restoring the outdated pattern made 8/8 cases choose the old outcome on each Brain; removing the corrected pattern prevented all eight corrected choices; zeroing the corresponding X→B and X→T edges left 8/8 correct. This preserves the original causal distinction: learned pattern support determines the tested result; those particular edges are not necessary for the final decision in this panel. These tests only modify detached diagnostic copies.
+
+The selected raw continuation checkpoint (sequence 89,689) is packaged losslessly in services/ai/checkpoints/ with a manifest. TestPackagedIntegratedBrain is an unconditional standard-build test of exact restoration and corrected recall. It does not claim a production WAL migration or a full cumulative panel rerun. The older embedded bootstrap bundle remains unchanged until the recovery contract can support this detached lineage without fabricated events.
