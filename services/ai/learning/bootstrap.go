@@ -16,7 +16,10 @@ var foundationalExperienceCorpus []byte
 //go:embed data/foundational_vector_experiences.json
 var foundationalVectorExperienceCorpus []byte
 
+const CurrentExperienceVersion = 4
+
 type Experience struct {
+	LearningVersion   int                  `json:"learning_version,omitempty"`
 	ContextSequence   []string             `json:"context_sequence,omitempty"`
 	DataSequence      []string             `json:"data_sequence,omitempty"`
 	NeuralSequence    [][]knowledge.NodeID `json:"neural_sequence,omitempty"`

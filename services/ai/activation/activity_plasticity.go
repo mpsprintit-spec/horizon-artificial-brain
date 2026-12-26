@@ -34,7 +34,7 @@ func decayEligibility(eligibility float64, lastUpdate, now time.Time) float64 {
 // for old journals and trusted legacy callers. Serving supplies its recorded
 // dynamics explicitly through ApplyActivityPlasticityWithDynamics.
 func (e *Engine) ApplyActivityPlasticity(preState, postState map[knowledge.NodeID]float64, now time.Time) {
-	e.applyActivityPlasticity(preState, postState, now, false)
+	e.applyActivityPlasticity(preState, postState, now, false, false)
 }
 
 // ApplyActivityPlasticityWithDynamics separates passive retention from actual
@@ -42,10 +42,10 @@ func (e *Engine) ApplyActivityPlasticity(preState, postState map[knowledge.NodeI
 // inactive connection. Prediction error and consequences still adapt eligible
 // paths in either direction; this does not freeze previously learned weights.
 func (e *Engine) ApplyActivityPlasticityWithDynamics(preState, postState map[knowledge.NodeID]float64, now time.Time, dynamics knowledge.DynamicsEncoding) {
-	e.applyActivityPlasticity(preState, postState, now, dynamics.HasLocalActivity())
+	e.applyActivityPlasticity(preState, postState, now, dynamics.HasLocalActivity(), dynamics.HasMonotoneWeightUpdates())
 }
 
-func (e *Engine) applyActivityPlasticity(preState, postState map[knowledge.NodeID]float64, now time.Time, local bool) {
+func (e *Engine) applyActivityPlasticity(preState, postState map[knowledge.NodeID]float64, now time.Time, local, monotone bool) {
 	if e == nil || e.Memory == nil {
 		return
 	}
@@ -90,7 +90,7 @@ func (e *Engine) applyActivityPlasticity(preState, postState map[knowledge.NodeI
 				if synapse.Inhibitory {
 					if coactivity >= activityPlasticityMinActive {
 						delta := activityPlasticityLearningRate * coactivity * eligibility
-						synapse.Dynamic.Weight = clamp(synapse.Dynamic.Weight+delta, activityPlasticityMinWeight, activityPlasticityMaxWeight)
+						synapse.Dynamic.Weight = weightAfterPlasticity(synapse.Dynamic.Weight, delta, activityPlasticityMinWeight, activityPlasticityMaxWeight, monotone)
 						synapse.Dynamic.LastModification = now
 					}
 					synapse.Weight = synapse.Dynamic.Weight
@@ -99,14 +99,14 @@ func (e *Engine) applyActivityPlasticity(preState, postState map[knowledge.NodeI
 
 				if coactivity >= activityPlasticityMinActive {
 					delta := activityPlasticityLearningRate * coactivity * eligibility
-					synapse.Dynamic.Weight = clamp(synapse.Dynamic.Weight+delta, activityPlasticityMinWeight, activityPlasticityMaxWeight)
+					synapse.Dynamic.Weight = weightAfterPlasticity(synapse.Dynamic.Weight, delta, activityPlasticityMinWeight, activityPlasticityMaxWeight, monotone)
 					synapse.Dynamic.Confidence = clamp01(synapse.Dynamic.Confidence + delta*0.5)
 					synapse.Dynamic.Frequency++
 					synapse.Dynamic.LastActivation = now
 					synapse.Dynamic.LastModification = now
 				} else if !local {
 					decay := activityPlasticityDecayRate * (1 - eligibility)
-					synapse.Dynamic.Weight = clamp(synapse.Dynamic.Weight-decay, activityPlasticityMinWeight, activityPlasticityMaxWeight)
+					synapse.Dynamic.Weight = weightAfterPlasticity(synapse.Dynamic.Weight, -decay, activityPlasticityMinWeight, activityPlasticityMaxWeight, monotone)
 					synapse.Dynamic.Confidence = clamp01(synapse.Dynamic.Confidence - decay*0.25)
 				}
 

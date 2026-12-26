@@ -6,6 +6,7 @@ import "time"
 // distributed neural substrate. It intentionally contains no semantic
 // ontology such as cause, has, is-a, or can-do.
 type DynamicState struct {
+ Conductance *ConductanceHistory `json:"conductance,omitempty"`
 	Weight                 float64   `json:"weight"`
 	Activation             float64   `json:"activation"`
 	Eligibility            float64   `json:"eligibility"`

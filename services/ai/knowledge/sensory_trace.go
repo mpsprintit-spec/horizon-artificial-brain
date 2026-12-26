@@ -18,6 +18,7 @@ type SensoryFieldBinding struct {
 // SensoryExperienceTrace is bounded causal memory within the same Brain.
 // It stores measurements and neural references, never JPEG/WAV/media files.
 type SensoryExperienceTrace struct {
+	ErrorStatus     string                `json:"error_status,omitempty"`
 	SampleID        string                `json:"sample_id"`
 	Source          string                `json:"source"`
 	Modality        string                `json:"modality"`

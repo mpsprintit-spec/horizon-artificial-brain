@@ -68,7 +68,11 @@ func validateNResolutionState(data []byte, enabled bool, version string) error {
 	if err := validateMetricDiagnosis(s.Last, metric); err != nil {
 		return err
 	}
-	if !enabled || len(s.Sources) != nDimensions || len(s.Features) > maxNFeatures || len(s.Witnesses) > maxNWitnesses {
+	featureLimit := maxNFeatures
+	if metric {
+		featureLimit = nCurriculumResearchFeatureCeiling // isolated research reader; growth requires explicit lesson strategy
+	}
+	if !enabled || len(s.Sources) != nDimensions || len(s.Features) > featureLimit || len(s.Witnesses) > maxNWitnesses {
 		return errors.New("invalid N contract or resource limits")
 	}
 	type edge struct {
@@ -211,6 +215,9 @@ func validateNResolutionState(data []byte, enabled bool, version string) error {
 		}
 	}
 	for _, w := range s.Witnesses {
+		if w.Role != "" && w.Role != "evaluation" {
+			return errors.New("invalid witness evidence role")
+		}
 		if !nFinite(w.OutcomeError) || w.OutcomeError < 0 || w.OutcomeError > 2 || (!metric && w.OutcomeError != 0) {
 			return errors.New("invalid witness outcome uncertainty")
 		}

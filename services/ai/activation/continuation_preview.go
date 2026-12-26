@@ -12,6 +12,18 @@ import (
 // The prefix is never observed: no plasticity, context update, extra evidence,
 // clock advance, or replacement of the real-observation forecast occurs.
 func (e *Engine) PreviewLearnedPopulation(prefix *knowledge.ObservationTrace, at time.Time) *knowledge.PredictionAssessment {
+	return e.previewLearnedPopulation(prefix, at, nil)
+}
+
+// PreviewCreditWitness captures native statistical supporters of the emitted
+// population. This is not physical consumption and is not itself evidence.
+func (e *Engine) PreviewCreditWitness(prefix *knowledge.ObservationTrace, at time.Time) (*knowledge.PredictionAssessment, []knowledge.PatternID) {
+	var ids []knowledge.PatternID
+	out := e.previewLearnedPopulation(prefix, at, &ids)
+	return out, ids
+}
+
+func (e *Engine) previewLearnedPopulation(prefix *knowledge.ObservationTrace, at time.Time, witness *[]knowledge.PatternID) *knowledge.PredictionAssessment {
 	if e == nil || e.Memory == nil || prefix == nil || len(prefix.Stimulus) == 0 || at.IsZero() {
 		return knowledge.UnknownPredictionAssessment()
 	}
@@ -21,11 +33,12 @@ func (e *Engine) PreviewLearnedPopulation(prefix *knowledge.ObservationTrace, at
 	history := e.contextState.Clone().before(at, false)
 	e.mu.RUnlock()
 
+	flow := newFlow(e.Memory.Patterns, prefix, false)
 	step := 0
 	for _, stream := range [][][]knowledge.NodeID{prefix.Context, prefix.Data, prefix.Stimulus} {
 		for _, frame := range stream {
 			if step > 0 {
-				state, confidence = e.advanceHypotheticalWithSynapseOrder(state, confidence, at, 1, true)
+				state, confidence = e.previewAdvance(state, confidence, at, 1, true, flow)
 			}
 			for _, id := range frame {
 				if node := e.Memory.Registry.GetByID(id); node != nil {
@@ -37,9 +50,14 @@ func (e *Engine) PreviewLearnedPopulation(prefix *knowledge.ObservationTrace, at
 		}
 	}
 	state = normalize(state)
-	state, confidence = e.advanceHypotheticalWithSynapseOrder(state, confidence, at, 1, true)
-	predicted, predictedConfidence := e.advanceHypotheticalWithSynapseOrder(state, confidence, at, 1, true)
+	state, confidence = e.previewAdvance(state, confidence, at, 1, true, flow)
+	predicted, predictedConfidence := e.previewAdvance(state, confidence, at, 1, true, flow)
 	channels := e.Memory.Patterns.PredictRecurrent(prefix, history, at)
-	predicted, _ = e.applyPatternChannels(predicted, predictedConfidence, channels)
-	return e.Memory.AssessObservedPrediction(prefix.Stimulus[len(prefix.Stimulus)-1], channels.Credit, predicted)
+	e.Memory.Patterns.ModulatePatterns(&channels, prefix)
+	predicted, predictedConfidence = e.applyPatternChannels(predicted, predictedConfidence, channels)
+	out := e.Memory.AssessObservedPrediction(prefix.Stimulus[len(prefix.Stimulus)-1], channels.Credit, predicted)
+	if witness != nil {
+		*witness = e.Memory.Patterns.CreditWitness(channels.Credit, out.NodeIDs)
+	}
+	return out
 }

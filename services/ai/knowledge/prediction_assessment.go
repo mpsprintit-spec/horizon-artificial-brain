@@ -44,11 +44,21 @@ func (a *PredictionAssessment) Clone() *PredictionAssessment {
 	return &out
 }
 
-// AssessObservedPrediction uses only the best cue/context channels already
+// AssessObservedPrediction on PatternIndex is the legacy ungated diagnostic. It uses only the best cue/context channels already
 // credited by PredictRecurrent. Population members are averaged, not counted as
 // independent evidence or competing outcomes. Duplicate paths use their maximum
 // support. One unit of unknown mass prevents a lone observation implying certainty.
 func (p *PatternIndex) AssessObservedPrediction(credit map[PatternID]float64, predicted map[NodeID]float64) *PredictionAssessment {
+	return p.assessOrderedPrediction(credit, predicted, false)
+}
+
+// AssessThoughtPrediction applies the native continuation gate before selection.
+// All competing evidence, including ineligible outcomes, remains in the denominator.
+func (p *PatternIndex) AssessThoughtPrediction(credit map[PatternID]float64, predicted map[NodeID]float64) *PredictionAssessment {
+	return p.assessOrderedPrediction(credit, predicted, true)
+}
+
+func (p *PatternIndex) assessOrderedPrediction(credit map[PatternID]float64, predicted map[NodeID]float64, requireConfidence bool) *PredictionAssessment {
 	out := UnknownPredictionAssessment()
 	if p == nil || len(credit) == 0 {
 		return out
@@ -101,8 +111,11 @@ func (p *PatternIndex) AssessObservedPrediction(credit map[PatternID]float64, pr
 		mass /= float64(len(g.population))
 		evidence = append(evidence, populationEvidence{g.population, mass, quality})
 	}
-	return assessPopulationEvidence(evidence, predicted)
+	return assessPopulationEvidence(evidence, predicted, requireConfidence)
 }
+
+// PopulationContinuationConfidence is the existing conservative readout gate.
+const PopulationContinuationConfidence = .5
 
 type populationEvidence struct {
 	population    []NodeID
@@ -120,7 +133,8 @@ func (k *KnowledgeBase) AssessObservedPrediction(source []NodeID, credit map[Pat
 	k.mu.RLock()
 	defer k.mu.RUnlock()
 	if len(credit) > 0 {
-		return k.Patterns.AssessObservedPrediction(credit, predicted)
+		// The source was observed. Its next population is still hypothetical.
+		return k.Patterns.AssessThoughtPrediction(credit, predicted)
 	}
 	source = slices.Clone(source)
 	slices.Sort(source)
@@ -175,29 +189,22 @@ func (k *KnowledgeBase) AssessObservedPrediction(source []NodeID, credit map[Pat
 		conductance /= float64(len(source) * len(g.population))
 		evidence = append(evidence, populationEvidence{g.population, g.count * conductance, 1})
 	}
-	return assessPopulationEvidence(evidence, predicted)
+	return assessPopulationEvidence(evidence, predicted, true)
 }
 
-func assessPopulationEvidence(evidence []populationEvidence, predicted map[NodeID]float64) *PredictionAssessment {
+func assessPopulationEvidence(evidence []populationEvidence, predicted map[NodeID]float64, requireConfidence bool) *PredictionAssessment {
 	out := UnknownPredictionAssessment()
 	sort.Slice(evidence, func(i, j int) bool { return slices.Compare(evidence[i].population, evidence[j].population) < 0 })
-	var masses, qualities []float64
-	bestScore := 0.0
-	selected := -1
+	var masses, qualities, scores []float64
 	for _, g := range evidence {
 		if g.mass <= 0 || g.quality <= 0 {
 			continue
 		}
-		score := 0.0
-		for _, id := range g.population {
-			score += finiteUnit(predicted[id])
-		}
-		score /= float64(len(g.population))
+		scores = append(scores, PredictionPopulationScore(g.population, func(id NodeID) float64 {
+			return predicted[id]
+		}))
 		out.EvidenceMass += g.mass
 		out.ContextSupport = max(out.ContextSupport, g.quality)
-		if score > bestScore {
-			bestScore, selected = score, len(masses)
-		}
 		masses = append(masses, g.mass)
 		qualities = append(qualities, g.quality)
 		out.Alternatives = append(out.Alternatives, PopulationAlternative{NodeIDs: slices.Clone(g.population)})
@@ -217,12 +224,53 @@ func assessPopulationEvidence(evidence []populationEvidence, predicted map[NodeI
 		out.Ambiguity = finiteUnit(out.Ambiguity / math.Log(float64(len(masses))))
 	}
 	out.UnknownProbability = finiteUnit(1 - totalKnown)
+	selected, _ := out.SelectPopulation(func(i int) float64 { return scores[i] }, requireConfidence)
 	if selected >= 0 {
 		out.NodeIDs = slices.Clone(out.Alternatives[selected].NodeIDs)
 		out.Confidence = out.Alternatives[selected].Probability
 		out.ContextSupport = qualities[selected]
 	}
 	return out
+}
+
+// SelectPopulation ranks the assessment's alternatives by activity. With the
+// continuation gate enabled, their probabilities sum to less than one, so at
+// most one can exceed .5 and canonical ID order cannot break a winning tie.
+func (a *PredictionAssessment) SelectPopulation(score func(int) float64, requireConfidence bool) (int, float64) {
+	return SelectPredictionPopulation(len(a.Alternatives), func(i int) float64 {
+		if requireConfidence && a.Alternatives[i].Probability <= PopulationContinuationConfidence {
+			return 0
+		}
+		return score(i)
+	})
+}
+
+// PredictionPopulationScore is the activation operand of the native
+// assessment. Evidence mass and categorical eligibility are computed separately.
+func PredictionPopulationScore(population []NodeID, value func(NodeID) float64) float64 {
+	if len(population) == 0 {
+		return 0
+	}
+	score := 0.0
+	for _, id := range population {
+		x := value(id)
+		if !math.IsInf(x, 0) && !math.IsNaN(x) {
+			score += max(0, min(2, x))
+		}
+	}
+	return score / float64(len(population))
+}
+
+// SelectPredictionPopulation preserves the first maximum in the canonical
+// population order. A zero score leaves the assessment unknown.
+func SelectPredictionPopulation(count int, score func(int) float64) (int, float64) {
+	best, selected := 0.0, -1
+	for i := 0; i < count; i++ {
+		if value := score(i); value > best {
+			best, selected = value, i
+		}
+	}
+	return selected, best
 }
 
 func finiteUnit(value float64) float64 {

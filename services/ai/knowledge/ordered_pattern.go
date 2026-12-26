@@ -16,6 +16,30 @@ func (p *PatternIndex) LearnOrderedTraceWithEvidence(trace *ObservationTrace, re
 	if !slices.Contains(trace.Stimulus[len(trace.Stimulus)-1], result) {
 		return nil
 	}
+	return p.learnOrderedTrace(trace, result, weight, confidence, evidence, false)
+}
+
+// LearnOrderedPopulationWithEvidence represents every result of one ordered
+// observation. Its members share the same empirical event and provenance.
+func (p *PatternIndex) LearnOrderedPopulationWithEvidence(trace *ObservationTrace, weight, confidence float64, evidence ExperienceEvidence) []*PatternSynapse {
+	return p.LearnOrderedAssociation(trace, weight, confidence, evidence, false)
+}
+
+// Protect positive associations from dilution. Scoped correction remains separate.
+func (p *PatternIndex) LearnOrderedAssociation(trace *ObservationTrace, weight, confidence float64, evidence ExperienceEvidence, protect bool) []*PatternSynapse {
+	trace = trace.Canonical()
+	if p == nil || trace == nil || len(trace.Stimulus) == 0 || trace.Validate(nil) != nil {
+		return nil
+	}
+	results := trace.Stimulus[len(trace.Stimulus)-1]
+	patterns := make([]*PatternSynapse, 0, len(results))
+	for _, result := range results {
+		patterns = append(patterns, p.learnOrderedTrace(trace, result, weight, confidence, evidence, protect))
+	}
+	return patterns
+}
+
+func (p *PatternIndex) learnOrderedTrace(trace *ObservationTrace, result NodeID, weight, confidence float64, evidence ExperienceEvidence, protect bool) *PatternSynapse {
 	sequence := TraceSteps(trace.Stimulus)
 	sequence[len(sequence)-1].NodeID = result
 	key := observationTraceKey(trace)
@@ -31,7 +55,9 @@ func (p *PatternIndex) LearnOrderedTraceWithEvidence(trace *ObservationTrace, re
 	}
 	if existing != nil {
 		frequency := max(int64(0), existing.Frequency)
-		existing.Weight = clamp01((existing.Weight*float64(frequency) + weight) / float64(frequency+1))
+		if !protect || weight >= existing.Weight {
+			existing.Weight = clamp01((existing.Weight*float64(frequency) + weight) / float64(frequency+1))
+		}
 		existing.Confidence = clamp01(1 - (1-existing.Confidence)*(1-confidence))
 		existing.Sequence = mergeSequence(existing.Sequence, sequence, frequency)
 		existing.Evidence = appendEvidence(existing.Evidence, evidence)
@@ -42,17 +68,18 @@ func (p *PatternIndex) LearnOrderedTraceWithEvidence(trace *ObservationTrace, re
 	for i, step := range sequence {
 		members[i] = step.NodeID
 	}
-	pattern := &PatternSynapse{ID: p.nextID, Dynamics: OrderedDynamics, Members: members, Sequence: sequence, Observation: trace, Result: result, Weight: clamp01(weight), Confidence: clamp01(confidence), Frequency: 1, Evidence: appendEvidence(nil, evidence)}
+	pattern := &PatternSynapse{ID: p.nextID, Dynamics: OrderedDynamics, Members: members, Sequence: sequence, Observation: trace.Clone(), Result: result, Weight: clamp01(weight), Confidence: clamp01(confidence), Frequency: 1, Evidence: appendEvidence(nil, evidence)}
 	p.patterns[p.nextID] = pattern
 	p.nextID++
 	return pattern
 }
 
 type OrderedPatternPrediction struct {
-	Support     map[NodeID]float64
-	Strength    map[NodeID]float64
-	Competitors []NodeID
-	Credit map[PatternID]float64
+	Transmission map[NodeID]float64
+	Support      map[NodeID]float64
+	Strength     map[NodeID]float64
+	Competitors  []NodeID
+	Credit       map[PatternID]float64
 }
 
 func observationTraceKey(trace *ObservationTrace) string {

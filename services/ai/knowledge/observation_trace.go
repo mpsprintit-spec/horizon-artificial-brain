@@ -18,11 +18,14 @@ const (
 	EvidenceUncertaintyDynamics DynamicsEncoding = "evidence-uncertainty-v1"
 	StableProjectionDynamics    DynamicsEncoding = "stable-sensory-projection-v1"
 	EvidenceProvenanceDynamics  DynamicsEncoding = "evidence-provenance-v1"
-	CurrentDynamics                              = EvidenceProvenanceDynamics
+	MonotoneLearningDynamics    DynamicsEncoding = "monotone-learning-v1"
+	CompleteOutcomeDynamics     DynamicsEncoding = "complete-outcome-v1"
+	ScopedConsequenceDynamics   DynamicsEncoding = "scoped-consequence-v1"
+	CurrentDynamics                              = ScopedConsequenceDynamics
 )
 
 func (d DynamicsEncoding) Validate() error {
-	if d != LegacyDynamics && d != OrderedDynamics && d != RecurrentDynamics && d != PhysicalMemoryDynamics && d != LocalActivityDynamics && d != ObservedFeedbackDynamics && d != EvidenceUncertaintyDynamics && d != StableProjectionDynamics && d != EvidenceProvenanceDynamics {
+	if d != LegacyDynamics && d != OrderedDynamics && d != RecurrentDynamics && d != PhysicalMemoryDynamics && d != LocalActivityDynamics && d != ObservedFeedbackDynamics && d != EvidenceUncertaintyDynamics && d != StableProjectionDynamics && d != EvidenceProvenanceDynamics && d != MonotoneLearningDynamics && d != CompleteOutcomeDynamics && d != ScopedConsequenceDynamics {
 		return fmt.Errorf("unsupported neural dynamics %q", d)
 	}
 	return nil
@@ -128,4 +131,16 @@ func (d DynamicsEncoding) HasStableProjection() bool {
 	return d == StableProjectionDynamics || d.HasEvidenceProvenance()
 }
 
-func (d DynamicsEncoding) HasEvidenceProvenance() bool { return d == EvidenceProvenanceDynamics }
+func (d DynamicsEncoding) HasEvidenceProvenance() bool {
+	return d == EvidenceProvenanceDynamics || d.HasMonotoneWeightUpdates()
+}
+
+func (d DynamicsEncoding) HasMonotoneWeightUpdates() bool {
+	return d == MonotoneLearningDynamics || d.HasCompleteOutcome()
+}
+
+func (d DynamicsEncoding) HasCompleteOutcome() bool {
+	return d == CompleteOutcomeDynamics || d.HasScopedConsequence()
+}
+
+func (d DynamicsEncoding) HasScopedConsequence() bool { return d == ScopedConsequenceDynamics }

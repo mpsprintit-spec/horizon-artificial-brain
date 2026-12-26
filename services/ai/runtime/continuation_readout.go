@@ -14,7 +14,7 @@ const (
 	MaxContinuationInputFrames = 32
 	MaxContinuationMembers     = 64 // Per simultaneous population, including predictions.
 	MaxContinuationScalars     = 512
-	ContinuationConfidenceGate = .5 // A conservative I/O gate, not calibrated accuracy.
+	ContinuationConfidenceGate = knowledge.PopulationContinuationConfidence // A conservative I/O gate, not calibrated accuracy.
 )
 
 type ContinuationStatus string
@@ -116,8 +116,14 @@ func (r *BrainRuntime) ReadLearnedContinuation(seed *knowledge.ObservationTrace,
 	if err := r.ensureWritableLocked(); err != nil {
 		return out, err
 	}
-	out.Sequence = r.seq
-	if r.dynamicsEncoding != knowledge.CurrentDynamics {
+	return r.readLearnedContinuationLocked(seed, maxSteps, at)
+}
+
+// Caller owns the runtime lock and has validated the seed budget.
+func (r *BrainRuntime) readLearnedContinuationLocked(seed *knowledge.ObservationTrace, maxSteps int, at time.Time) (ContinuationReadout, error) {
+	out := ContinuationReadout{BrainIdentity: BrainIdentity, Encoding: ContinuationEncodingV1,
+		Hypothetical: true, Status: ContinuationUnknown, Sequence: r.seq}
+	if !r.dynamicsEncoding.HasEvidenceProvenance() {
 		return out, errors.New("learned continuation requires the current explicit neural dynamics")
 	}
 	if err := seed.Validate(func(id knowledge.NodeID) bool { return r.brain.Registry.GetByID(id) != nil }); err != nil {
@@ -133,6 +139,9 @@ func (r *BrainRuntime) ReadLearnedContinuation(seed *knowledge.ObservationTrace,
 		assessment := r.activation.PreviewLearnedPopulation(seed, at)
 		out.Steps = append(out.Steps, ContinuationStep{Forecast: summarizeContinuationForecast(assessment)})
 		if len(assessment.NodeIDs) == 0 {
+			if len(assessment.Alternatives) > 0 && assessment.EvidenceMass > 0 {
+				out.Status = ContinuationUncertain
+			}
 			return out, nil
 		}
 		if i == 0 || assessment.Confidence < out.MinConfidence {

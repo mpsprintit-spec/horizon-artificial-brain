@@ -10,6 +10,9 @@ import (
 )
 
 func validateExperienceStructure(experience learning.Experience) error {
+	if experience.LearningVersion < 0 || experience.LearningVersion > learning.CurrentExperienceVersion {
+		return errors.New("unsupported experience learning version")
+	}
 	for _, pair := range []struct {
 		words  []string
 		frames [][]knowledge.NodeID
@@ -33,11 +36,21 @@ func (r *BrainRuntime) validateExperienceLocked(experience learning.Experience) 
 	if err := validateExperienceStructure(experience); err != nil {
 		return err
 	}
+	if experience.LearningVersion != 0 && (!r.dynamicsEncoding.HasObservedFeedback() || len(experience.NeuralSequence) == 0) {
+		return errors.New("versioned learning requires observed-feedback neural frames")
+	}
 	if r.dynamicsEncoding == knowledge.LegacyDynamics && experience.HasOrderedFields() {
 		return errors.New("ordered experience requires ordered neural dynamics")
 	}
 	trace := &knowledge.ObservationTrace{Stimulus: experience.NeuralSequence, Context: experience.NeuralContext, Data: experience.NeuralData}
 	return trace.Validate(func(id knowledge.NodeID) bool { return r.brain.Registry.GetByID(id) != nil })
+}
+
+// Historical records lack a version and replay the original learning law.
+func (r *BrainRuntime) stampExperienceLocked(experience *learning.Experience) {
+	if !r.replaying && r.dynamicsEncoding.HasObservedFeedback() && len(experience.NeuralSequence) > 0 {
+		experience.LearningVersion = learning.CurrentExperienceVersion
+	}
 }
 
 func freezeExperience(experience learning.Experience) (learning.Experience, error) {

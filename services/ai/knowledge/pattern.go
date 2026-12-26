@@ -14,11 +14,13 @@ type PatternStep struct { NodeID NodeID `json:"node_id"`; Position int `json:"po
 type ContextFrame struct { NodeID NodeID `json:"node_id"`; Activation float64 `json:"activation"`; Weight float64 `json:"weight"` }
 type PatternTrace struct { Sequence []PatternStep; Context []ContextFrame }
 type PatternSynapse struct {
+ Conductance *ConductanceHistory `json:"conductance,omitempty"`
+ Bindings []ObservationBinding `json:"observation_bindings,omitempty"`
 	Dynamics DynamicsEncoding `json:"dynamics_encoding,omitempty"`
 	Observation *ObservationTrace `json:"ordered_observation,omitempty"`
 	ID PatternID `json:"id"`; Members []NodeID `json:"members"`; Sequence []PatternStep `json:"sequence,omitempty"`; Context []ContextFrame `json:"context,omitempty"`; Result NodeID `json:"result"`; Weight float64 `json:"weight"`; Confidence float64 `json:"confidence"`; Frequency int64 `json:"frequency"`; Evidence []ExperienceEvidence `json:"evidence,omitempty"`
 }
-type PatternIndex struct { mu sync.RWMutex; nextID PatternID; patterns map[PatternID]*PatternSynapse }
+type PatternIndex struct { hasCredit bool;  mu sync.RWMutex; nextID PatternID; patterns map[PatternID]*PatternSynapse }
 func NewPatternIndex() *PatternIndex { return &PatternIndex{nextID:1, patterns:map[PatternID]*PatternSynapse{}} }
 func memberKey(members []NodeID) string { sorted:=append([]NodeID{},members...); sort.Slice(sorted,func(i,j int)bool{return sorted[i]<sorted[j]}); parts:=make([]string,len(sorted)); for i,id:=range sorted {parts[i]=strconv.FormatInt(int64(id),10)}; return strings.Join(parts,",") }
 func sequenceKey(sequence []PatternStep) string { parts:=make([]string,0,len(sequence)); for _,step:=range sequence {parts=append(parts,strconv.FormatInt(int64(step.NodeID),10)+":"+strconv.Itoa(step.Position)+":"+strconv.FormatInt(int64(step.Delta),10))}; return strings.Join(parts,",") }

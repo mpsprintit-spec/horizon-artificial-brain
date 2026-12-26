@@ -66,7 +66,7 @@ func (e *Engine) LearnFromExperience(exp Experience) {
 			}
 
 			delta := experienceConnectionRate * coactivation
-			synapse.Dynamic.Weight = clamp(synapse.Dynamic.Weight+delta, 0, experienceMaxWeight)
+			synapse.Dynamic.Weight = weightAfterPlasticity(synapse.Dynamic.Weight, delta, 0, experienceMaxWeight, true)
 			synapse.Dynamic.Confidence = clamp01(synapse.Dynamic.Confidence + delta*0.5)
 			synapse.Dynamic.Eligibility = coactivation
 			synapse.Dynamic.Frequency++

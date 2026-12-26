@@ -50,6 +50,7 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 	}
 	e.mu.RLock()
 	previousPrediction := cloneState(e.lastPrediction)
+	thought := e.thoughtContinuation.clone()
 	previousTrace := e.lastTrace.Clone()
 	context := e.contextState.Clone()
 	previousObservation := e.observationPrediction.Clone()
@@ -93,6 +94,7 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 			e.contextState = context
 			if !observedFeedback || resetContext {
 				e.lastTrace = nil
+				e.thoughtContinuation = nil
 			}
 			if resetContext {
 				e.lastPrediction = nil
@@ -111,18 +113,46 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 		state[id] += boost
 		confidence[id] = max(confidence[id], boost)
 	}
+	if req.Responses != nil && !resetContext && previousObservation != nil && thought != nil && !thought.Stopped && len(thought.Populations) > 0 {
+		age := req.Now.Sub(previousObservation.At)
+		if age >= 0 && age < knowledge.ContextMaxAge {
+			carry := 1 - float64(age)/float64(knowledge.ContextMaxAge)
+			e.Memory.RLock()
+			for _, id := range thought.Populations[len(thought.Populations)-1] {
+				n := e.Memory.Registry.GetByID(id)
+				if n == nil {
+					continue
+				}
+				for _, syn := range n.OutboundAll() {
+					if syn != nil && syn.Weight*syn.Confidence > 0 && req.Responses[syn.TargetID] > 0 {
+						state[id] = max(state[id], carry)
+						break
+					}
+				}
+			}
+			e.Memory.RUnlock()
+		}
+	}
+	flow := newFlow(e.Memory.Patterns, trace, req.ContributionKind == "activation")
 	step := 0
 	// Context/data are supplied evidence streams; the current stimulus follows
 	// them. These are recurrent microsteps inside one event, not invented
 	// physical timestamps or additional externally visible revisions.
-	for _, stream := range [][][]knowledge.NodeID{trace.Context, trace.Data, trace.Stimulus} {
+	for channel, stream := range [][][]knowledge.NodeID{trace.Context, trace.Data, trace.Stimulus} {
 		for _, frame := range stream {
-			if step > 0 {
-				state, confidence = e.advance(state, confidence, req.Now, 1)
+			if step > 0 && !(channel == 1 && req.Responses != nil) {
+				state, confidence = e.advanceFlow(state, confidence, req.Now, 1, flow)
 			}
 			for _, id := range frame {
 				if node := e.Memory.Registry.GetByID(id); node != nil {
-					state[id] = max(state[id], 1)
+					drive := 1.
+					if v, ok := req.Responses[id]; ok {
+						drive = v
+					}
+					if flow != nil && len(flow.steps) > 0 && state[id] <= drive {
+						flow.steps[len(flow.steps)-1].overridden[id] = true
+					}
+					state[id] = max(state[id], drive)
 					prior := .5 * clamp01(node.Importance)
 					if lexical {
 						prior = 1
@@ -135,8 +165,16 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 	}
 	state = normalize(state)
 	pre := cloneState(state)
-	state, confidence = e.advance(state, confidence, req.Now, req.Cycles)
+	state, confidence = e.advanceFlow(state, confidence, req.Now, req.Cycles, flow)
 	result := e.converge(state, confidence, req.Now)
+	if req.ContributionKind == "activation" && len(result.RankedNodes) > 0 {
+		out := make([]knowledge.NodeID, 0, len(result.RankedNodes))
+		for _, node := range result.RankedNodes {
+			out = append(out, node.ID)
+		}
+		result.EmittedPopulation = out
+		e.remember(req.ContributionID, PendingContribution{At: req.Now, Cue: trace.Clone(), Output: out, Group: knowledge.ContributionGroup{Edges: flow.capture(out)}})
+	}
 	actualEvidence := observedPopulation(trace)
 	result.ObservedInput = observedFeedback && len(actualEvidence) > 0
 	if observedFeedback {
@@ -146,12 +184,27 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 	}
 	predictionError := 0.0
 	if observedFeedback {
-		predictionError = e.applyObservedFeedback(previousObservation, previousPrediction, actualEvidence, req.Now)
-		if req.PredictionOverride != nil {
-			predictionError = stateDifference(previousPrediction, actualEvidence)
-		}
-		if predictionError > 0 {
-			e.Memory.ApplyPredictionErrorRepresentationPlasticityWithDynamics(previousPrediction, actualEvidence, predictionError, .20, req.Now, *req.DynamicsEncoding)
+		if req.ObservedMeasurements != nil {
+			var verified bool
+			lower := predictionMinWeight
+			if req.MeasuredCorrection && !resetContext && sameStream(req, previousObservation) {
+				lower = 0
+			}
+			predictionError, verified = e.applyMeasurementFeedback(previousObservation, req.ObservedMeasurements, req.Now, *req.DynamicsEncoding, lower)
+			if req.Responses != nil {
+				result.ErrorStatus = "unverified"
+				if verified {
+					result.ErrorStatus = "verified"
+				}
+			}
+		} else {
+			predictionError = e.applyObservedFeedback(previousObservation, previousPrediction, actualEvidence, req.Now, *req.DynamicsEncoding)
+			if req.PredictionOverride != nil {
+				predictionError = stateDifference(previousPrediction, actualEvidence)
+			}
+			if predictionError > 0 {
+				e.Memory.ApplyPredictionErrorRepresentationPlasticityWithDynamics(previousPrediction, actualEvidence, predictionError, .20, req.Now, *req.DynamicsEncoding)
+			}
 		}
 	} else if len(previousPrediction) > 0 {
 		predictionError = stateDifference(previousPrediction, result.Activations)
@@ -159,7 +212,9 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 		e.Memory.ApplyPredictionErrorRepresentationPlasticity(previousPrediction, result.Activations, predictionError, .20, req.Now)
 	}
 	if observedFeedback {
-		e.Memory.UpdateInformationDynamics(previousPrediction, actualEvidence, predictionError, req.Now)
+		if result.ErrorStatus != "unverified" {
+			e.Memory.UpdateInformationDynamics(previousPrediction, actualEvidence, predictionError, req.Now)
+		}
 	} else {
 		e.Memory.UpdateInformationDynamics(previousPrediction, result.Activations, predictionError, req.Now)
 	}
@@ -167,8 +222,22 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 	next, nextConfidence = e.applyPatternPrediction(next, nextConfidence, result.Activations)
 	var patternCredit map[knowledge.PatternID]float64
 	if observedFeedback {
-		channels := e.Memory.Patterns.PredictRecurrent(trace, context.before(req.Now, false), req.Now)
+		channels := e.Memory.Patterns.PrepareFields(trace, context.before(req.Now, false), req.Now, req.Fields).Resolve(trace.Data, nil)
+		e.Memory.Patterns.ModulatePatterns(&channels, trace)
 		next, nextConfidence = e.applyPatternChannels(next, nextConfidence, channels)
+		var forecast *knowledge.PredictionAssessment
+		if req.ContributionKind == "forecast" {
+			forecast = e.Memory.AssessObservedPrediction(trace.Stimulus[len(trace.Stimulus)-1], channels.Credit, next)
+		}
+		if req.ContributionKind == "forecast" && forecast.Confidence > knowledge.PopulationContinuationConfidence {
+			result.EmittedPopulation = forecast.NodeIDs
+			group := e.Memory.Patterns.CreditWitness(channels.Credit, forecast.NodeIDs)
+			pending := PendingContribution{At: req.Now, Cue: trace.Clone(), Output: forecast.NodeIDs, Group: knowledge.ContributionGroup{Patterns: group}}
+			if req.LearnVerifiedConsequence {
+				pending.VerifiedEpisode = req.EpisodeID
+			}
+			e.remember(req.ContributionID, pending)
+		}
 		patternCredit = channels.Credit
 		context.observe(trace, req.Now)
 	} else if recurrent {
@@ -181,13 +250,14 @@ func (e *Engine) activateOrderedWith(req Request) Result {
 	e.internalState, e.internalConfidence = cloneState(result.Activations), cloneState(result.Confidence)
 	e.lastPrediction, e.lastPredictionConf = cloneState(next), cloneState(nextConfidence)
 	e.lastTrace = trace.Clone()
+	e.thoughtContinuation = nil
 	if recurrent {
 		e.contextState = context
 	}
 	if observedFeedback {
 		e.observationPrediction = nil
 		if len(actualEvidence) > 0 {
-			e.observationPrediction = &ObservationPrediction{EpisodeID: req.EpisodeID, At: req.Now, Source: cloneState(actualEvidence), Prediction: cloneState(next), Patterns: patternCredit}
+			e.observationPrediction = &ObservationPrediction{Stream: req.Stream, Sample: req.Sample, Prior: observedSupport(req, previousObservation, previousTrace, thought, resetContext), EpisodeID: req.EpisodeID, At: req.Now, Source: cloneState(actualEvidence), Prediction: cloneState(next), Patterns: patternCredit}
 		}
 	}
 	e.mu.Unlock()
@@ -216,5 +286,20 @@ func (e *Engine) applyPatternChannels(prediction, confidence map[knowledge.NodeI
 		out[id] = out[id]*support + channels.Strength[id]
 		outConfidence[id] = max(outConfidence[id]*support, channels.Strength[id])
 	}
-	return normalize(out), normalize(outConfidence)
+	out, outConfidence = normalize(out), normalize(outConfidence)
+	for id, g := range channels.Transmission {
+		out[id] = clamp01(out[id]) * g
+		outConfidence[id] = clamp01(outConfidence[id]) * g
+	}
+	return out, outConfidence
+}
+
+func sameStream(req Request, p *ObservationPrediction) bool {
+	return p != nil && req.Stream != "" && req.Stream == p.Stream && req.EpisodeID != "" && req.EpisodeID == p.EpisodeID && req.Sample != "" && p.Sample != "" && req.Sample != p.Sample && req.Now.After(p.At) && req.Now.Sub(p.At) < knowledge.ContextMaxAge
+}
+func observedSupport(req Request, p *ObservationPrediction, cue *knowledge.ObservationTrace, c *ThoughtContinuation, reset bool) *ObservedSupport {
+	if reset || !sameStream(req, p) || cue == nil || c == nil || len(c.Support) == 0 || len(c.Populations) == 0 {
+		return nil
+	}
+	return &ObservedSupport{p.At, cue.Clone(), cloneState(c.Support)}
 }

@@ -81,6 +81,8 @@ type CompositionExposure struct {
 	SequenceFocus       []float64          `json:"sequence_focus,omitempty"`
 	SequenceFocusWeight float64            `json:"sequence_focus_weight,omitempty"`
 	Resolution          *NResolutionLesson `json:"resolution,omitempty"`
+	// TrainingOnly journals the lesson without publishing its measurements as a live scene.
+	TrainingOnly bool `json:"training_only,omitempty"`
 }
 
 func compositionNumbers(v []float64, n int) bool {
@@ -432,10 +434,16 @@ func (k *KnowledgeBase) ValidateCompositionExposure(c CompositionConfig, e Compo
 	if err := e.Validate(); err != nil {
 		return err
 	}
+	if e.TrainingOnly && (c.Version != NeuralCompositionMetricV6 || e.Resolution == nil) {
+		return errors.New("training-only exposure requires a V6 numerical lesson")
+	}
 	if c.Version != NeuralCompositionMetricV6 && (e.Input.RequiredPrecision != nil || len(e.Input.MeasurementError) > 0) {
 		return errors.New("metric precision requires v6")
 	}
 	if e.Resolution != nil {
+		if e.Resolution.Proposal != nil && c.Version != NeuralCompositionMetricV6 {
+			return errors.New("bounded proposals require v6")
+		}
 		for _, set := range [][]NObservation{e.Resolution.Fit, e.Resolution.Check} {
 			for _, o := range set {
 				if c.Version != NeuralCompositionMetricV6 && o.OutcomeError != 0 {
@@ -504,7 +512,7 @@ func (k *KnowledgeBase) ValidateCompositionExposure(c CompositionConfig, e Compo
 			count++
 		}
 	}
-	if IsNumericalCompositionVersion(c.Version) && count > 32 {
+	if IsNumericalCompositionVersion(c.Version) && count > nDiagnosisQueryLimit {
 		return errors.New("N diagnosis query budget exceeded")
 	}
 	if count > c.MaxLearnedWords {

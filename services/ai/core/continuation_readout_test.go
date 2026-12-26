@@ -149,7 +149,7 @@ func TestManagedContinuationPreviewKeepsWeakNativeForecastUncertain(t *testing.T
 	defer owner.Close()
 	h := &HorizonEngine{supervisor: owner, Perception: fixedPerception{signal: perception.PerceptionSignal{Source: "test", Modality: "text", Tokens: []string{"naku", "melo"}, ObservedAt: at.Add(time.Second)}}}
 	result, out, err := h.PulseWithContinuationPreview("naku melo", 8)
-	if err != nil || result.Answer.Status != runtime.AnswerNeuralForecast || result.Answer.Confidence > runtime.ContinuationConfidenceGate || out.Status != runtime.ContinuationUncertain || len(out.Steps) != 0 || out.Text != "" {
+	if err != nil || result.Answer.Status != runtime.AnswerUninterpreted || len(result.Answer.NodeIDs) != 0 || result.Answer.PredictionAssessment == nil || result.Answer.PredictionAssessment.EvidenceMass <= 0 || out.Status != runtime.ContinuationUncertain || len(out.Steps) != 0 || out.Text != "" {
 		t.Fatalf("weak native selection became fluent output: %+v %+v %v", result.Answer, out, err)
 	}
 }
