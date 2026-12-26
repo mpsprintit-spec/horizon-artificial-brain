@@ -18,7 +18,7 @@ const creditWindow = 2 * time.Minute
 
 type PendingContribution struct {
 	VerifiedEpisode string              `json:"verified_episode,omitempty"`
-	Witness         json.RawMessage          `json:"dcct_witness,omitempty"`
+	Witness         json.RawMessage     `json:"dcct_witness,omitempty"`
 	At              time.Time           `json:"at"`
 	Cue             *k.ObservationTrace `json:"cue"`
 	Output          []k.NodeID          `json:"output"`

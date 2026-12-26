@@ -24,34 +24,34 @@ func supportedEventLogSchema(version int) bool {
 }
 
 type LoggedEvent struct {
-	ThoughtContinuationVersion int `json:"thought_continuation_version,omitempty"`
-	SensorFeedbackVersion     int                            `json:"sensor_feedback_version,omitempty"`
-	NativeControl             *NativeControlCommand          `json:"native_control,omitempty"`
-	RetiredCognition          json.RawMessage                `json:"cognitive_model,omitempty"`
-	CompositionPerception     *CompositionPerception         `json:"composition_perception,omitempty"`
-	CompositionEncoding       string                         `json:"composition_encoding,omitempty"`
-	CompositionMigration      *CompositionMigration          `json:"composition_migration,omitempty"`
-	CompositionExposure       *knowledge.CompositionExposure `json:"composition_exposure,omitempty"`
-	SpellingExposure          *knowledge.SpellingExposure    `json:"spelling_exposure,omitempty"`
-	WrittenGroundingMigration *WrittenGroundingMigration     `json:"written_grounding_migration,omitempty"`
-	DynamicsEncoding          knowledge.DynamicsEncoding     `json:"dynamics_encoding,omitempty"`
-	SurfaceRebinding          *WrittenSurfaceRebinding       `json:"surface_rebinding,omitempty"`
-	SurfaceEncoding           knowledge.SurfaceEncoding      `json:"surface_encoding,omitempty"`
-	InquiryOutcome            *InquiryOutcomeCommand         `json:"inquiry_outcome,omitempty"`
-	ObservationCommand        *ObservationCommand            `json:"observation_command,omitempty"`
-	ActionBinding             *ActionBinding                 `json:"action_binding,omitempty"`
-	SchemaVersion             int                            `json:"schema_version"`
-	BrainIdentity             string                         `json:"brain_identity"`
-	Sequence                  uint64                         `json:"sequence"`
-	Type                      string                         `json:"type"`
-	Timestamp                 time.Time                      `json:"timestamp"`
-	Event                     *Event                         `json:"event,omitempty"`
-	Experience                *learning.Experience           `json:"experience,omitempty"`
-	KnowledgeDocument         *knowledge.KnowledgeDocument   `json:"knowledge_document,omitempty"`
-	Vector                    *knowledge.NeuralVector        `json:"vector,omitempty"`
-	Outcome                   *OutcomeEvent                  `json:"outcome,omitempty"`
-	Consequence               *InquiryConsequenceEvent       `json:"consequence,omitempty"`
-	IntentHash                string                         `json:"intent_hash,omitempty"`
+	ThoughtContinuationVersion int                            `json:"thought_continuation_version,omitempty"`
+	SensorFeedbackVersion      int                            `json:"sensor_feedback_version,omitempty"`
+	NativeControl              *NativeControlCommand          `json:"native_control,omitempty"`
+	RetiredCognition           json.RawMessage                `json:"cognitive_model,omitempty"`
+	CompositionPerception      *CompositionPerception         `json:"composition_perception,omitempty"`
+	CompositionEncoding        string                         `json:"composition_encoding,omitempty"`
+	CompositionMigration       *CompositionMigration          `json:"composition_migration,omitempty"`
+	CompositionExposure        *knowledge.CompositionExposure `json:"composition_exposure,omitempty"`
+	SpellingExposure           *knowledge.SpellingExposure    `json:"spelling_exposure,omitempty"`
+	WrittenGroundingMigration  *WrittenGroundingMigration     `json:"written_grounding_migration,omitempty"`
+	DynamicsEncoding           knowledge.DynamicsEncoding     `json:"dynamics_encoding,omitempty"`
+	SurfaceRebinding           *WrittenSurfaceRebinding       `json:"surface_rebinding,omitempty"`
+	SurfaceEncoding            knowledge.SurfaceEncoding      `json:"surface_encoding,omitempty"`
+	InquiryOutcome             *InquiryOutcomeCommand         `json:"inquiry_outcome,omitempty"`
+	ObservationCommand         *ObservationCommand            `json:"observation_command,omitempty"`
+	ActionBinding              *ActionBinding                 `json:"action_binding,omitempty"`
+	SchemaVersion              int                            `json:"schema_version"`
+	BrainIdentity              string                         `json:"brain_identity"`
+	Sequence                   uint64                         `json:"sequence"`
+	Type                       string                         `json:"type"`
+	Timestamp                  time.Time                      `json:"timestamp"`
+	Event                      *Event                         `json:"event,omitempty"`
+	Experience                 *learning.Experience           `json:"experience,omitempty"`
+	KnowledgeDocument          *knowledge.KnowledgeDocument   `json:"knowledge_document,omitempty"`
+	Vector                     *knowledge.NeuralVector        `json:"vector,omitempty"`
+	Outcome                    *OutcomeEvent                  `json:"outcome,omitempty"`
+	Consequence                *InquiryConsequenceEvent       `json:"consequence,omitempty"`
+	IntentHash                 string                         `json:"intent_hash,omitempty"`
 }
 
 const (

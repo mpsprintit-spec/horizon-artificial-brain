@@ -700,7 +700,7 @@ type CognitiveOutput struct {
 	Activations          map[knowledge.NodeID]float64
 	Confidence           map[knowledge.NodeID]float64
 	Resonance            float64
-	ErrorStatus          string
+	ErrorStatus          string `json:",omitempty"`
 	PredictionError      float64
 	Prediction           activation.Prediction
 	StateDelta           CognitiveStateDelta

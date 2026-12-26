@@ -3,8 +3,8 @@ package knowledge
 import (
 	"encoding/json"
 	"fmt"
-	"path/filepath"
 	"os"
+	"path/filepath"
 	"testing"
 	"time"
 )

@@ -86,7 +86,13 @@ func TestVisualEvidenceReplayRetainsChangingMotionAndUnknownCorrespondence(t *te
 			t.Fatal("motion/uncertainty evidence diverged during replay or checkpoint recovery")
 		}
 		trace, found := candidate.brain.LastSensoryTrace("visual-evidence-camera", "vision")
-		if !found || len(trace.Fields) != 2 || trace.Fields[1].Values[5] != 0 || trace.ParentSampleIDs[0] != "flow-2" {
+		var quality []float64
+		for _, field := range trace.Fields {
+			if field.FieldID == "patch-0:light.flow.quality.r6px.120x120-v1" {
+				quality = field.Values
+			}
+		}
+		if !found || len(trace.Fields) != 2 || len(quality) != 7 || quality[5] != 0 || len(trace.ParentSampleIDs) != 1 || trace.ParentSampleIDs[0] != "flow-2" {
 			t.Fatal("recovery lost unknown correspondence or its causal parent")
 		}
 	}

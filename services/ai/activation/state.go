@@ -11,9 +11,9 @@ import (
 // state, not a second memory substrate, and is persisted only so a checkpoint
 // can resume the same ongoing neural process.
 type StateSnapshot struct {
-	Expired               json.RawMessage                     `json:"dcct_expired,omitempty"`
-	CreditReceipts        json.RawMessage                    `json:"dcct_receipts,omitempty"`
-	CaptureStatus         json.RawMessage                      `json:"dcct_status,omitempty"`
+	Expired               json.RawMessage                `json:"dcct_expired,omitempty"`
+	CreditReceipts        json.RawMessage                `json:"dcct_receipts,omitempty"`
+	CaptureStatus         json.RawMessage                `json:"dcct_status,omitempty"`
 	Pending               map[string]PendingContribution `json:"pending_contributions,omitempty"`
 	ObservationPrediction *ObservationPrediction         `json:"observation_prediction,omitempty"`
 	ThoughtContinuation   *ThoughtContinuation           `json:"thought_continuation,omitempty"`

@@ -19,12 +19,11 @@ const (
 
 // NumericalChoiceRequest names a grounded affordance cue and a pre-action
 // measurement. Option identities and estimator addresses are learned L1
-// populations. Sample is an explicit experimental exploration variate.
+// populations. Production selection uses only learned consequence estimates.
 type NumericalChoiceRequest struct {
 	Cue         []k.NodeID
 	SampleID    string
 	Measurement k.CompositionInput
-	Sample      *float64
 	UseEstimate bool
 }
 
@@ -50,9 +49,8 @@ func (c *NumericalChoiceRequest) validate(at time.Time) error {
 		return nil
 	}
 	if c.SampleID == "" || len(c.SampleID) > 256 || len(c.Measurement.Words) != 0 ||
-		!c.Measurement.Scene.ObservedAt.Equal(at) || c.Measurement.RequiredPrecision == nil ||
-		c.Sample != nil && (c.UseEstimate || math.IsNaN(*c.Sample) || *c.Sample < 0 || *c.Sample >= 1) {
-		return errors.New("invalid numerical choice measurement or sampling")
+		!c.Measurement.Scene.ObservedAt.Equal(at) || c.Measurement.RequiredPrecision == nil {
+		return errors.New("invalid numerical choice measurement")
 	}
 	if err := validateContinuationSeed(&k.ObservationTrace{Stimulus: [][]k.NodeID{c.Cue}}, 1); err != nil {
 		return err
@@ -66,7 +64,7 @@ func (c *NumericalChoiceRequest) validate(at time.Time) error {
 // internal reads is a second CognitiveProcess or an observed outcome.
 func (r *BrainRuntime) chooseNumericalLocked(req NumericalExecutionRequest, prior *k.PredictionAssessment, out *NumericalExecution) ([]k.NodeID, bool, error) {
 	c := req.Choice
-	if c == nil || (c.Sample == nil && !c.UseEstimate) {
+	if c == nil || !c.UseEstimate {
 		return nil, false, nil
 	}
 	var forecast []k.NodeID
@@ -93,11 +91,6 @@ func (r *BrainRuntime) chooseNumericalLocked(req NumericalExecutionRequest, prio
 			}
 		}
 		choice.Options = append(choice.Options, NumericalChoiceOption{Population: slices.Clone(a.NodeIDs), Operation: link})
-	}
-	if c.Sample != nil {
-		choice.Selected = int(*c.Sample * float64(len(choice.Options)))
-		choice.Status = "exploratory"
-		return choice.Options[choice.Selected].Operation.Output, true, nil
 	}
 	choice.Status = "unavailable-estimate"
 	best := 0
