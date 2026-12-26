@@ -488,7 +488,18 @@ func TestH18Schema12FixtureRetainsExactHashAndNextThought(t *testing.T) {
 	}
 	r.SetClock(NewFixedClock(time.Date(2026, 10, 21, 2, 0, 1, 0, time.UTC)))
 	next, err := r.CognitiveThink(1)
-	if err != nil || !reflect.DeepEqual(next, reference.Next) {
+	// The native continuation now reports its evidence explicitly. On this
+	// frozen one-step fixture the evidence must be identical to the original
+	// prediction, apart from its hypothetical scope. Keep all original fields
+	// and both independent state hashes under exact comparison.
+	expected := reference.Next
+	expected.ThoughtAssessment = reference.Next.PredictionAssessment.Clone()
+	if expected.ThoughtAssessment == nil {
+		t.Fatal("missing historical prediction evidence")
+	}
+	expected.ThoughtAssessment.Scope = "hypothetical-next-population"
+	expected.ThoughtSteps = 1
+	if err != nil || !reflect.DeepEqual(next, expected) {
 		t.Fatal("H18 next-thought reference changed", err)
 	}
 	hash, err = r.brain.CanonicalHash()

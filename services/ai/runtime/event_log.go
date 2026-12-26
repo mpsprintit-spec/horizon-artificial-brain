@@ -24,32 +24,34 @@ func supportedEventLogSchema(version int) bool {
 }
 
 type LoggedEvent struct {
-	NativeControl             *NativeControlCommand          `json:"native_control,omitempty"`
-	RetiredCognition          json.RawMessage                `json:"cognitive_model,omitempty"`
-	CompositionPerception     *CompositionPerception         `json:"composition_perception,omitempty"`
-	CompositionEncoding       string                         `json:"composition_encoding,omitempty"`
-	CompositionMigration      *CompositionMigration          `json:"composition_migration,omitempty"`
-	CompositionExposure       *knowledge.CompositionExposure `json:"composition_exposure,omitempty"`
-	SpellingExposure          *knowledge.SpellingExposure    `json:"spelling_exposure,omitempty"`
-	WrittenGroundingMigration *WrittenGroundingMigration     `json:"written_grounding_migration,omitempty"`
-	DynamicsEncoding          knowledge.DynamicsEncoding     `json:"dynamics_encoding,omitempty"`
-	SurfaceRebinding          *WrittenSurfaceRebinding       `json:"surface_rebinding,omitempty"`
-	SurfaceEncoding           knowledge.SurfaceEncoding      `json:"surface_encoding,omitempty"`
-	InquiryOutcome            *InquiryOutcomeCommand         `json:"inquiry_outcome,omitempty"`
-	ObservationCommand        *ObservationCommand            `json:"observation_command,omitempty"`
-	ActionBinding             *ActionBinding                 `json:"action_binding,omitempty"`
-	SchemaVersion             int                            `json:"schema_version"`
-	BrainIdentity             string                         `json:"brain_identity"`
-	Sequence                  uint64                         `json:"sequence"`
-	Type                      string                         `json:"type"`
-	Timestamp                 time.Time                      `json:"timestamp"`
-	Event                     *Event                         `json:"event,omitempty"`
-	Experience                *learning.Experience           `json:"experience,omitempty"`
-	KnowledgeDocument         *knowledge.KnowledgeDocument   `json:"knowledge_document,omitempty"`
-	Vector                    *knowledge.NeuralVector        `json:"vector,omitempty"`
-	Outcome                   *OutcomeEvent                  `json:"outcome,omitempty"`
-	Consequence               *InquiryConsequenceEvent       `json:"consequence,omitempty"`
-	IntentHash                string                         `json:"intent_hash,omitempty"`
+	ThoughtContinuationVersion int                            `json:"thought_continuation_version,omitempty"`
+	SensorFeedbackVersion      int                            `json:"sensor_feedback_version,omitempty"`
+	NativeControl              *NativeControlCommand          `json:"native_control,omitempty"`
+	RetiredCognition           json.RawMessage                `json:"cognitive_model,omitempty"`
+	CompositionPerception      *CompositionPerception         `json:"composition_perception,omitempty"`
+	CompositionEncoding        string                         `json:"composition_encoding,omitempty"`
+	CompositionMigration       *CompositionMigration          `json:"composition_migration,omitempty"`
+	CompositionExposure        *knowledge.CompositionExposure `json:"composition_exposure,omitempty"`
+	SpellingExposure           *knowledge.SpellingExposure    `json:"spelling_exposure,omitempty"`
+	WrittenGroundingMigration  *WrittenGroundingMigration     `json:"written_grounding_migration,omitempty"`
+	DynamicsEncoding           knowledge.DynamicsEncoding     `json:"dynamics_encoding,omitempty"`
+	SurfaceRebinding           *WrittenSurfaceRebinding       `json:"surface_rebinding,omitempty"`
+	SurfaceEncoding            knowledge.SurfaceEncoding      `json:"surface_encoding,omitempty"`
+	InquiryOutcome             *InquiryOutcomeCommand         `json:"inquiry_outcome,omitempty"`
+	ObservationCommand         *ObservationCommand            `json:"observation_command,omitempty"`
+	ActionBinding              *ActionBinding                 `json:"action_binding,omitempty"`
+	SchemaVersion              int                            `json:"schema_version"`
+	BrainIdentity              string                         `json:"brain_identity"`
+	Sequence                   uint64                         `json:"sequence"`
+	Type                       string                         `json:"type"`
+	Timestamp                  time.Time                      `json:"timestamp"`
+	Event                      *Event                         `json:"event,omitempty"`
+	Experience                 *learning.Experience           `json:"experience,omitempty"`
+	KnowledgeDocument          *knowledge.KnowledgeDocument   `json:"knowledge_document,omitempty"`
+	Vector                     *knowledge.NeuralVector        `json:"vector,omitempty"`
+	Outcome                    *OutcomeEvent                  `json:"outcome,omitempty"`
+	Consequence                *InquiryConsequenceEvent       `json:"consequence,omitempty"`
+	IntentHash                 string                         `json:"intent_hash,omitempty"`
 }
 
 const (
@@ -417,6 +419,9 @@ func sensorIntentHash(intent LoggedEvent) (string, error) {
 // An orphan, interrupted, or mismatched pair is an error, not a successful
 // observation. A caller must recover from a known-good checkpoint/log.
 func ReadEventLog(path string) ([]LoggedEvent, error) {
+	return readEventSegment(path, 1)
+}
+func readEventSegment(path string, expected uint64) ([]LoggedEvent, error) {
 	file, err := os.Open(path)
 	if err != nil {
 		return nil, err
@@ -424,7 +429,6 @@ func ReadEventLog(path string) ([]LoggedEvent, error) {
 	defer file.Close()
 
 	var events []LoggedEvent
-	var expected uint64 = 1
 	type eventKey struct {
 		sequence  uint64
 		eventType string
@@ -785,7 +789,7 @@ func replayEventLogFromSequence(brainRuntime *BrainRuntime, events []LoggedEvent
 				return errors.New("cognitive think has no event")
 			}
 			brainRuntime.mu.Lock()
-			_, err := brainRuntime.cognitiveThinkAtLocked(logged.Event.Cycles, logged.Timestamp, true)
+			_, err := brainRuntime.cognitiveThinkVersionAtLocked(logged.Event.Cycles, logged.Timestamp, true, logged.ThoughtContinuationVersion)
 			brainRuntime.mu.Unlock()
 			if err != nil {
 				return err
@@ -799,7 +803,7 @@ func replayEventLogFromSequence(brainRuntime *BrainRuntime, events []LoggedEvent
 				// substrate before cognitive processing. Re-run the complete boundary,
 				// not only the downstream event with previously assigned node IDs.
 				orchestrator := NewCognitiveOrchestrator(brainRuntime)
-				if _, err := orchestrator.ProcessSensorObservation(*logged.Event.SensorObservation); err != nil {
+				if _, err := orchestrator.processSensorObservation(*logged.Event.SensorObservation, logged.SensorFeedbackVersion); err != nil {
 					return fmt.Errorf("replay sensor observation %q: %w", logged.Event.SensorObservation.SampleID, err)
 				}
 			} else {

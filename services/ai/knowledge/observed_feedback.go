@@ -1,6 +1,7 @@
 package knowledge
 
 import (
+	"slices"
 	"sort"
 	"time"
 )
@@ -59,6 +60,15 @@ func (p *PatternIndex) ObservedActionCredit(sources map[NodeID]float64, predicte
 // prior cue/context. History and experience counts remain intact. This is
 // numeric outcome feedback, never semantic contradiction recognition.
 func (p *PatternIndex) ApplyObservedPatternFeedback(credit map[PatternID]float64, actual map[NodeID]float64, errorSignal float64) {
+	p.applyObservedPatternFeedback(credit, actual, errorSignal, false)
+}
+
+// ApplyMeasuredPatternFeedback can revise only results with a measured discrepancy.
+func (p *PatternIndex) ApplyMeasuredPatternFeedback(credit map[PatternID]float64, discrepancy map[NodeID]float64, errorSignal float64) {
+	p.applyObservedPatternFeedback(credit, discrepancy, errorSignal, true)
+}
+
+func (p *PatternIndex) applyObservedPatternFeedback(credit map[PatternID]float64, actual map[NodeID]float64, errorSignal float64, scoped bool) {
 	if p == nil || errorSignal <= 0 || len(actual) == 0 {
 		return
 	}
@@ -75,10 +85,56 @@ func (p *PatternIndex) ApplyObservedPatternFeedback(credit map[PatternID]float64
 			continue
 		}
 		delta := ReconsolidationGain * clamp01(errorSignal) * clamp01(credit[id])
-		if actual[pattern.Result] <= 0 {
+		outcome, measured := actual[pattern.Result]
+		if scoped && !measured {
+			continue
+		}
+		if outcome <= 0 {
 			delta = -delta
 		}
 		pattern.Weight = clamp01(pattern.Weight + delta)
 		pattern.Confidence = clamp01(pattern.Confidence + delta*.5)
 	}
+}
+
+// ApplyScopedExperienceFeedback limits disconfirmation to prior hypotheses
+// with identical ordered evidence and an explicitly shared contradiction set.
+// Different or incomplete contextual evidence supplies no negative evidence
+// about another learned association.
+func (p *PatternIndex) ApplyScopedExperienceFeedback(trace *ObservationTrace, evidence ExperienceEvidence, confidence float64, now time.Time) {
+	if evidence.ContradictionSet == "" || evidence.Reliability <= 0 || len(trace.Stimulus) < 2 {
+		return
+	}
+	cue := &ObservationTrace{Stimulus: trace.Stimulus[:len(trace.Stimulus)-1], Context: trace.Context, Data: trace.Data}
+	credit := p.PredictRecurrent(cue, nil, now).Credit
+	actual := make(map[NodeID]float64, len(trace.Stimulus[len(trace.Stimulus)-1]))
+	for _, id := range trace.Stimulus[len(trace.Stimulus)-1] {
+		actual[id] = 1
+	}
+
+	p.mu.RLock()
+	for id := range credit {
+		pattern := p.patterns[id]
+		if pattern == nil || pattern.Observation == nil || len(pattern.Observation.Stimulus) < 2 || actual[pattern.Result] > 0 {
+			delete(credit, id)
+			continue
+		}
+		prior := pattern.Observation
+		if !samePopulationFrames(prior.Stimulus[:len(prior.Stimulus)-1], cue.Stimulus) ||
+			!samePopulationFrames(prior.Context, cue.Context) || !samePopulationFrames(prior.Data, cue.Data) {
+			delete(credit, id)
+			continue
+		}
+		if !slices.ContainsFunc(pattern.Evidence, func(previous ExperienceEvidence) bool {
+			return previous.ContradictionSet == evidence.ContradictionSet && previous.ExperienceID != evidence.ExperienceID
+		}) {
+			delete(credit, id)
+		}
+	}
+	p.mu.RUnlock()
+	p.ApplyObservedPatternFeedback(credit, actual, confidence*evidence.Reliability)
+}
+
+func samePopulationFrames(a, b [][]NodeID) bool {
+	return slices.EqualFunc(a, b, func(a, b []NodeID) bool { return slices.Equal(a, b) })
 }

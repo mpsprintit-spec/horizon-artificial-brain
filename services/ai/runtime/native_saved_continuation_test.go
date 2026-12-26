@@ -88,10 +88,29 @@ func TestNativeIntegrationSavedContinuation(t *testing.T) {
 	if e1.Accuracy != 35.0/36 || retention["C"].(*flexPolicyMetrics).Accuracy != 1 {
 		t.Fatal("learned choice regression")
 	}
+	// The PR69 oracle records the pre-continuation (unversioned) WAL
+	// transition. Verify it on a detached restored copy; do not change
+	// the old digest or disable the current live continuation.
+	restored.SetClock(NewFixedClock(flexAt(r)))
+	restored.mu.Lock()
+	_, legacyErr := restored.cognitiveThinkVersionAtLocked(1, restored.nowLocked(), false, 0)
+	restored.mu.Unlock()
+	if legacyErr != nil {
+		t.Fatal(legacyErr)
+	}
+	legacyContinued := continuationBytes(t, restored)
 	if _, err = r.CognitiveThink(1); err != nil {
 		t.Fatal(err)
 	}
 	continued := continuationBytes(t, r)
+	// Independent capture on the intact f61d963 research source with its
+	// original build tags. The cleaned default build must preserve that
+	// current transition as well as the historical PR69 transition.
+	const currentContinuationHash = "c09fb045dba092553d4b5f5e0e911e66c74d5ebf921035987a87d71afa6968a2"
+	if got := k.NativeDigest(json.RawMessage(continued)); got != currentContinuationHash {
+		t.Fatalf("current native continuation differs from f61d963 oracle: %s", got)
+	}
+	t.Logf("historical continuation hash=%s; current=%s", k.NativeDigest(json.RawMessage(legacyContinued)), currentContinuationHash)
 	suffix, err := RebuildRuntimeFromCheckpointAndJournal(wal, cp)
 	if err != nil || !bytes.Equal(continued, continuationBytes(t, suffix)) {
 		t.Fatal("thought suffix differs", err)
@@ -99,7 +118,7 @@ func TestNativeIntegrationSavedContinuation(t *testing.T) {
 	if owner != r.brain || r.activation.Memory != owner || r.learning.Kb != owner || r.dnf.Brain() != owner {
 		t.Fatal("owner changed on continuation")
 	}
-	actual := map[string]any{"initial": k.NativeDigest(json.RawMessage(initial)), "next_thought": k.NativeDigest(json.RawMessage(continued)), "retention": retention, "E1": e1, "sequence": uint64(75331), "native_updates": uint64(10752), "checksum": written.Checksum}
+	actual := map[string]any{"initial": k.NativeDigest(json.RawMessage(initial)), "next_thought": k.NativeDigest(json.RawMessage(legacyContinued)), "retention": retention, "E1": e1, "sequence": uint64(75331), "native_updates": uint64(10752), "checksum": written.Checksum}
 	encoded, err := json.MarshalIndent(actual, "", "  ")
 	if err != nil {
 		t.Fatal(err)

@@ -582,6 +582,7 @@ func (k *KnowledgeBase) load(path string, standalone bool) error {
 			continue
 		}
 		patternIndex.patterns[ps.ID] = ps
+		patternIndex.hasCredit = patternIndex.hasCredit || len(ps.Bindings) > 0
 		if ps.ID > maxPatternID {
 			maxPatternID = ps.ID
 		}

@@ -110,7 +110,7 @@ func (r *BrainRuntime) processInquiryOutcomeCommand(event Event, command Inquiry
 		}
 		predictionError := r.activation.PredictionError(*event.PredictionOverride, actual)
 		if r.dynamicsEncoding.HasObservedFeedback() {
-			r.activation.ApplyObservedActionFeedback(binding.TargetNodeIDs, *event.PredictionOverride, actual, event.Timestamp)
+			r.activation.ApplyObservedActionFeedbackWithDynamics(binding.TargetNodeIDs, *event.PredictionOverride, actual, event.Timestamp, r.dynamicsEncoding)
 		}
 		if absFloat(predictionError-cognitive.State.PredictionError) > 1e-9 {
 			return errors.New("inquiry prediction snapshot does not match cognitive prediction error")

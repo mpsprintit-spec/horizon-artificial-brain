@@ -248,7 +248,7 @@ func (e *Engine) ApplySparseObservedPlasticity(pre, post map[knowledge.NodeID]fl
 				}
 				if co >= activityPlasticityMinActive {
 					d := activityPlasticityLearningRate * co * elig
-					s.Dynamic.Weight = clamp(s.Dynamic.Weight+d, activityPlasticityMinWeight, activityPlasticityMaxWeight)
+					s.Dynamic.Weight = weightAfterPlasticity(s.Dynamic.Weight, d, activityPlasticityMinWeight, activityPlasticityMaxWeight, true)
 					s.Dynamic.LastModification = at
 					if !s.Inhibitory {
 						s.Dynamic.Confidence = clamp01(s.Dynamic.Confidence + d*.5)

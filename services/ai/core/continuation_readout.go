@@ -34,6 +34,9 @@ func (h *HorizonEngine) PulseWithContinuationPreview(input string, maxSteps int)
 		result = interpretations[len(interpretations)-1]
 		out.Sequence, out.At = result.State.Sequence, result.State.Timestamp
 		if result.Answer.Status != runtime.AnswerNeuralForecast {
+			if assessment := result.Answer.PredictionAssessment; assessment != nil && len(assessment.Alternatives) > 0 && assessment.EvidenceMass > 0 {
+				out.Status = runtime.ContinuationUncertain
+			}
 			return nil
 		}
 		if result.Answer.Confidence <= runtime.ContinuationConfidenceGate {

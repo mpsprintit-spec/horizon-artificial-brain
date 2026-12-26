@@ -19,6 +19,7 @@ type Observation struct {
 // Uncertainty describes limitations of the current neural state. It is not an
 // authorization signal and must not be converted into permission to act.
 type Uncertainty struct {
+	ErrorStatus     string `json:",omitempty"`
 	Level           float64
 	PredictionError float64
 	Reason          string
@@ -46,7 +47,7 @@ type Answer struct {
 
 // CognitiveInterpretation is the typed boundary between neural state and externally usable cognition. Grounding records how raw context/data entered the shared substrate; they do not assert semantic truth or authorization.
 type CognitiveInterpretation struct {
-	Composition *knowledge.CompositionReadout `json:"composition,omitempty"`
+	Composition             *knowledge.CompositionReadout   `json:"composition,omitempty"`
 	SensorBindings          []knowledge.SensoryFieldBinding `json:"sensor_bindings,omitempty"`
 	Observation             Observation
 	GroundedRepresentations []knowledge.GroundedRepresentation
@@ -78,6 +79,7 @@ func ToCognitiveInterpretation(observation Observation, interpretation Interpret
 			Status:     AnswerUninterpreted,
 			Confidence: bestInterpretationConfidence(interpretation),
 			Uncertainty: Uncertainty{
+				ErrorStatus:     interpretation.ErrorStatus,
 				Level:           1 - resonance,
 				PredictionError: predictionError,
 				Reason:          uncertaintyReason(resonance, predictionError),

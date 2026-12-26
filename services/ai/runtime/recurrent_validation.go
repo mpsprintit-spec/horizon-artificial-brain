@@ -11,8 +11,12 @@ import (
 
 func validateCheckpointContext(snapshot BrainSnapshot) error {
 	state := snapshot.Activation.ContextState
-	if state == nil {
+	thought := snapshot.Activation.ThoughtContinuation
+	if state == nil && thought == nil {
 		return nil
+	}
+	if thought != nil && (state == nil || snapshot.Activation.ObservationPrediction == nil) {
+		return errors.New("thought continuation is missing its observation anchor")
 	}
 	if snapshot.SchemaVersion < recurrentBrainSnapshotSchemaVersion {
 		return errors.New("legacy checkpoint cannot carry recurrent context")
@@ -29,7 +33,11 @@ func validateCheckpointContext(snapshot BrainSnapshot) error {
 	for _, neuron := range raw.Neurons {
 		known[neuron.ID] = true
 	}
-	return state.Validate(func(id knowledge.NodeID) bool { return known[id] })
+	exists := func(id knowledge.NodeID) bool { return known[id] }
+	if err := state.Validate(exists); err != nil {
+		return err
+	}
+	return thought.Validate(exists)
 }
 
 func validateEpisodeControls(event Event, dynamics knowledge.DynamicsEncoding) error {

@@ -1,0 +1,180 @@
+{
+  "brain_identity": "horizon-primary-brain",
+  "sequence": 89689,
+  "timestamp": "2026-11-17T01:43:18.6Z",
+  "lineage": "raw",
+  "source_commit": "f61d963aaa5c172b5ea58c88144c33541c249645",
+  "source_archive": "Horizon-Integrated-Neural-Validation.tar.zst",
+  "source_archive_sha256": "03618b164c1ad6c3d7e7ea6d557cff0026997a1631d87b1d56bb463295e68eed",
+  "source_member": "./new/raw/later.json",
+  "checkpoint_sha256": "8812a0bc1856a51927133af5623fa4d49244689576351f2261087b410a83dc85",
+  "gzip_sha256": "634dd8d425d840f7567faf34dc5fc44f9e3e49e856b6904ea91611fddc40b8da",
+  "checkpoint_bytes": 32922000,
+  "checkpoint_checksum": "3a55511ccc8f8fdac981a92246fc73e22506b7fac2e551eb7e6703ad5411337a",
+  "neural_units": 4884,
+  "synapses": 33739,
+  "patterns": 3559,
+  "native_updates": 10752,
+  "verified_replay": {
+    "start_sequence": 88718,
+    "transactions": 971,
+    "parent_sha256": "3471e4bf95f23309e6944e4ad4d5bc5a4ba1e67b862ea992f1462558e7b95b52",
+    "wal_sha256": "1b31993cb9f4d1761695d8ba9f010e59e53c286761725c13a389e0b9586f5921",
+    "result_sha256": "8812a0bc1856a51927133af5623fa4d49244689576351f2261087b410a83dc85"
+  },
+  "production_startup_status": "detached; original production journal contract remains unchanged; no fabricated journal prefix",
+  "recall_cases": [
+    {
+      "case": "iv00",
+      "cue": [
+        4617,
+        4618,
+        4619,
+        4620,
+        4621,
+        4622,
+        4623,
+        4624
+      ],
+      "expected": [
+        4613,
+        4614,
+        4615,
+        4616
+      ]
+    },
+    {
+      "case": "iv01",
+      "cue": [
+        4653,
+        4654,
+        4655,
+        4656,
+        4657,
+        4658,
+        4659,
+        4660
+      ],
+      "expected": [
+        4649,
+        4650,
+        4651,
+        4652
+      ]
+    },
+    {
+      "case": "iv02",
+      "cue": [
+        4689,
+        4690,
+        4691,
+        4692,
+        4693,
+        4694,
+        4695,
+        4696
+      ],
+      "expected": [
+        4685,
+        4686,
+        4687,
+        4688
+      ]
+    },
+    {
+      "case": "iv03",
+      "cue": [
+        4725,
+        4726,
+        4727,
+        4728,
+        4729,
+        4730,
+        4731,
+        4732
+      ],
+      "expected": [
+        4721,
+        4722,
+        4723,
+        4724
+      ]
+    },
+    {
+      "case": "iv04",
+      "cue": [
+        4761,
+        4762,
+        4763,
+        4764,
+        4765,
+        4766,
+        4767,
+        4768
+      ],
+      "expected": [
+        4757,
+        4758,
+        4759,
+        4760
+      ]
+    },
+    {
+      "case": "iv05",
+      "cue": [
+        4797,
+        4798,
+        4799,
+        4800,
+        4801,
+        4802,
+        4803,
+        4804
+      ],
+      "expected": [
+        4793,
+        4794,
+        4795,
+        4796
+      ]
+    },
+    {
+      "case": "iv06",
+      "cue": [
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840
+      ],
+      "expected": [
+        4829,
+        4830,
+        4831,
+        4832
+      ]
+    },
+    {
+      "case": "iv07",
+      "cue": [
+        4869,
+        4870,
+        4871,
+        4872,
+        4873,
+        4874,
+        4875,
+        4876
+      ],
+      "expected": [
+        4865,
+        4866,
+        4867,
+        4868
+      ]
+    }
+  ]
+}

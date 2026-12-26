@@ -1,8 +1,10 @@
 package knowledge
 
 import (
+	"fmt"
 	"math"
 	"reflect"
+	"slices"
 	"testing"
 	"time"
 )
@@ -82,7 +84,7 @@ func TestPredictionAssessmentWeakContextAndInvalidEvidenceRemainUncertain(t *tes
 
 func TestPredictionAssessmentOtherStrongContextCannotValidateWeakSelectedContext(t *testing.T) {
 	evidence := []populationEvidence{{[]NodeID{1}, 1000, .1}, {[]NodeID{2}, 1, 1}}
-	got := assessPopulationEvidence(evidence, map[NodeID]float64{1: 1, 2: .5})
+	got := assessPopulationEvidence(evidence, map[NodeID]float64{1: 1, 2: .5}, false)
 	if got.Confidence > .1 || got.ContextSupport != .1 {
 		t.Fatal("another alternative's context supplied false certainty to the selected forecast")
 	}
@@ -126,5 +128,52 @@ func TestPredictionAssessmentReadsActualTemporalTracesWithoutMutation(t *testing
 	}
 	if other := b.AssessObservedPrediction([]NodeID{x}, nil, map[NodeID]float64{a: 1}); other.Confidence != 0 {
 		t.Fatal("inferred reverse direction invented observed evidence")
+	}
+}
+
+func TestThoughtAssessmentAppliesEligibilityBeforeActivityRanking(t *testing.T) {
+	for _, correctedID := range []NodeID{2, 3} {
+		otherID := NodeID(5) - correctedID
+		for _, reverse := range []bool{false, true} {
+			t.Run(fmt.Sprintf("corrected-%d-reverse-%t", correctedID, reverse), func(t *testing.T) {
+				evidence := []populationEvidence{
+					{[]NodeID{correctedID}, 8, .95},
+					{[]NodeID{otherID}, 1, 1},
+				}
+				if reverse {
+					slices.Reverse(evidence)
+				}
+				for _, activity := range []float64{.02, 1.2} {
+					predicted := map[NodeID]float64{correctedID: activity, otherID: 1.6}
+					got := assessPopulationEvidence(evidence, predicted, true)
+					legacy := assessPopulationEvidence(evidence, predicted, false)
+					if !slices.Equal(got.NodeIDs, []NodeID{correctedID}) || got.Confidence <= PopulationContinuationConfidence {
+						t.Fatalf("eligible active alternative was lost: %+v", got)
+					}
+					if !reflect.DeepEqual(got.Alternatives, legacy.Alternatives) || got.UnknownProbability != legacy.UnknownProbability {
+						t.Fatal("eligibility changed evidence or removed a competitor from normalization")
+					}
+				}
+				if got := assessPopulationEvidence(evidence, map[NodeID]float64{otherID: 1}, true); len(got.NodeIDs) != 0 {
+					t.Fatal("eligible alternative with no activity was selected")
+				}
+			})
+		}
+	}
+}
+
+func TestThoughtAssessmentDoesNotReleaseAmbiguousOrThresholdEvidence(t *testing.T) {
+	for _, masses := range [][]float64{{1}, {8, 8}, {8, 8, 1}} {
+		var evidence []populationEvidence
+		predicted := map[NodeID]float64{}
+		for i, mass := range masses {
+			id := NodeID(2 + i)
+			evidence = append(evidence, populationEvidence{[]NodeID{id}, mass, 1})
+			predicted[id] = 1.5
+		}
+		got := assessPopulationEvidence(evidence, predicted, true)
+		if len(got.NodeIDs) != 0 || len(got.Alternatives) != len(masses) || got.UnknownProbability <= 0 {
+			t.Fatalf("unknown or balanced outcome should remain unresolved: %+v", got)
+		}
 	}
 }

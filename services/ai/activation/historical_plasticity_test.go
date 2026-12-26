@@ -216,11 +216,11 @@ func TestIndependentPlasticityMatchesHistoricalBytes(t *testing.T) {
 			now := at.Add(time.Duration(step) * 37 * time.Millisecond)
 			valence := rng.Float64()*2 - 1
 			old.referenceActivity(pre, post, now, local)
-			candidate.applyActivityPlasticity(pre, post, now, local)
+			candidate.applyActivityPlasticity(pre, post, now, local, false)
 			old.referencePrediction(pre, post, .5, now, local)
-			candidate.applyPredictionErrorPlasticity(pre, post, .5, now, local)
+			candidate.applyPredictionErrorPlasticity(pre, post, .5, now, local, false)
 			old.referenceConsequence(valence, .6, now, local)
-			candidate.applyConsequencePlasticity(valence, .6, now, local)
+			candidate.applyConsequencePlasticity(valence, .6, now, local, false)
 			a, _ := old.Memory.CanonicalJSON()
 			b, _ := candidate.Memory.CanonicalJSON()
 			if !bytes.Equal(a, b) {

@@ -48,19 +48,29 @@ func (r *BrainRuntime) RecoveryRequired() bool {
 }
 
 type Event struct {
-	EpisodeID       string                       `json:"episode_id,omitempty"`
-	ResetContext    bool                         `json:"reset_context,omitempty"`
-	NeuralTrace     *knowledge.ObservationTrace  `json:"neural_trace,omitempty"`
-	ID              string                       `json:"id"`
-	Stimulus        []string                     `json:"stimulus,omitempty"`
-	StimulusNodeIDs []knowledge.NodeID           `json:"stimulus_node_ids,omitempty"`
-	Context         map[knowledge.NodeID]float64 `json:"context,omitempty"`
-	ContextTokens   []string                     `json:"context_tokens,omitempty"`
-	DataTokens      []string                     `json:"data_tokens,omitempty"`
-	Source          string                       `json:"source,omitempty"`
-	Modality        string                       `json:"modality,omitempty"`
-	Cycles          int                          `json:"cycles"`
-	Timestamp       time.Time                    `json:"timestamp"`
+	stream, sample           string
+	measuredCorrection       bool
+	responses                map[knowledge.NodeID]float64
+	fields                   []knowledge.SensoryFieldBinding
+	observedMeasurements     []knowledge.ObservedMeasurement
+	ConsumedPopulation       []knowledge.NodeID           `json:"consumed_population,omitempty"`
+	LearnVerifiedConsequence bool                         `json:"learn_verified_consequence,omitempty"`
+	CreditVersion            int                          `json:"credit_version,omitempty"`
+	TrackContribution        string                       `json:"track_contribution,omitempty"`
+	ObservedFeedbackTo       string                       `json:"observed_feedback_to,omitempty"`
+	EpisodeID                string                       `json:"episode_id,omitempty"`
+	ResetContext             bool                         `json:"reset_context,omitempty"`
+	NeuralTrace              *knowledge.ObservationTrace  `json:"neural_trace,omitempty"`
+	ID                       string                       `json:"id"`
+	Stimulus                 []string                     `json:"stimulus,omitempty"`
+	StimulusNodeIDs          []knowledge.NodeID           `json:"stimulus_node_ids,omitempty"`
+	Context                  map[knowledge.NodeID]float64 `json:"context,omitempty"`
+	ContextTokens            []string                     `json:"context_tokens,omitempty"`
+	DataTokens               []string                     `json:"data_tokens,omitempty"`
+	Source                   string                       `json:"source,omitempty"`
+	Modality                 string                       `json:"modality,omitempty"`
+	Cycles                   int                          `json:"cycles"`
+	Timestamp                time.Time                    `json:"timestamp"`
 	// PredictionOverride is used only at an explicit causal boundary where
 	// the caller captured a prediction before an external action. It prevents
 	// outcome processing from silently substituting a newer recurrent state.
@@ -452,6 +462,30 @@ func (r *BrainRuntime) processWithPersistenceLocked(event Event, persist bool) (
 	if err := r.validateNeuralEventLocked(event); err != nil {
 		return activation.Result{}, r.seq, err
 	}
+	if event.ObservedFeedbackTo != "" && !r.replaying {
+		event.CreditVersion = 1
+	}
+	if event.LearnVerifiedConsequence && (event.SensorObservation == nil || event.EpisodeID == "" ||
+		(event.TrackContribution == "forecast") == (event.ObservedFeedbackTo != "") ||
+		(event.ObservedFeedbackTo != "" && !r.activation.ConfirmedEpisode(event.ObservedFeedbackTo, event.EpisodeID))) {
+		return activation.Result{}, r.seq, errors.New("invalid verified sensor consequence")
+	}
+	if event.CreditVersion < 0 || event.CreditVersion > 1 {
+		return activation.Result{}, r.seq, errors.New("unsupported credit version")
+	}
+	if event.TrackContribution != "" || event.ObservedFeedbackTo != "" {
+		if !r.dynamicsEncoding.HasEvidenceProvenance() || event.NeuralTrace == nil || len(event.NeuralTrace.Stimulus) == 0 ||
+			event.PredictionOverride != nil || event.ID == "" {
+			return activation.Result{}, r.seq, errors.New("contribution requires an identified real neural observation")
+		}
+		if event.ObservedFeedbackTo != "" && event.CreditVersion == 1 &&
+			!r.activation.ConfirmedConsumption(event.ObservedFeedbackTo, event.ConsumedPopulation) {
+			return activation.Result{}, r.seq, errors.New("missing receipt for emitted population")
+		}
+		if err := r.activation.CheckContribution(event.ID, event.TrackContribution, event.ObservedFeedbackTo, event.Timestamp); err != nil {
+			return activation.Result{}, r.seq, err
+		}
+	}
 	if persist {
 		if event.SensorObservation != nil {
 			return activation.Result{}, r.seq, errors.New("use the sensor observation boundary for sensor events")
@@ -470,10 +504,23 @@ func (r *BrainRuntime) processWithPersistenceLocked(event Event, persist bool) (
 	}
 	r.resetTemporalContextLocked(event)
 	nextSeq := r.seq + 1
+	if event.ObservedFeedbackTo != "" {
+		version := event.CreditVersion
+		if event.LearnVerifiedConsequence {
+			version = activation.VerifiedConsequenceVersion
+		}
+		if !r.activation.ApplyConsequenceWithDynamics(event.ObservedFeedbackTo, event.ID, event.NeuralTrace.Canonical(), event.Timestamp, version, r.dynamicsEncoding, event.observedMeasurements) {
+			return activation.Result{}, r.seq, errors.New("observed contribution no longer resolves")
+		}
+	}
 	result := r.activation.ActivateWith(activation.Request{
-		SurfaceEncoding:  &r.surfaceEncoding,
-		DynamicsEncoding: &r.dynamicsEncoding,
-		EpisodeID:        event.EpisodeID, ResetContext: event.ResetContext,
+		MeasuredCorrection: event.measuredCorrection, Stream: event.stream, Sample: event.sample, Responses: event.responses, Fields: event.fields, ObservedMeasurements: event.observedMeasurements,
+		ContributionID:           event.ID,
+		ContributionKind:         event.TrackContribution,
+		LearnVerifiedConsequence: event.LearnVerifiedConsequence,
+		SurfaceEncoding:          &r.surfaceEncoding,
+		DynamicsEncoding:         &r.dynamicsEncoding,
+		EpisodeID:                event.EpisodeID, ResetContext: event.ResetContext,
 		CarryPreviousContext: knowledge.CanonicalSurfaceModality(event.Modality) == "language",
 		NeuralTrace:          event.NeuralTrace.Clone(),
 		StimulusTokens:       append([]string(nil), event.Stimulus...),
@@ -562,11 +609,16 @@ func (r *BrainRuntime) LearnExperience(experience learning.Experience, now time.
 	if err = r.ensureWritableLocked(); err != nil {
 		return r.seq, err
 	}
+	r.stampExperienceLocked(&experience)
 	if err = r.validateExperienceLocked(experience); err != nil {
 		return r.seq, err
 	}
 	err = r.runJournalCommandLocked(LoggedEvent{Type: EventTypeLearn, Timestamp: now, Experience: &experience}, func() error {
-		r.learning.LearnExperienceWithDynamics(experience, now, r.surfaceEncoding, r.dynamicsEncoding)
+		var prior map[knowledge.NodeID]float64
+		if experience.LearningVersion >= 3 {
+			prior = r.activation.ExperienceSupport(experience.NeuralSequence, experience.NeuralContext, experience.NeuralData, experience.EpisodeID, now)
+		}
+		r.learning.LearnWithSupport(experience, now, r.surfaceEncoding, r.dynamicsEncoding, prior)
 		r.seq++
 		return nil
 	})
@@ -595,6 +647,10 @@ func (r *BrainRuntime) thinkAtWithContextLocked(cycles int, context map[knowledg
 }
 
 func (r *BrainRuntime) thinkAtWithContextPersistenceLocked(cycles int, context map[knowledge.NodeID]float64, timestamp time.Time, persist bool) (activation.ThoughtResult, uint64, error) {
+	return r.thinkAtWithContextTransitionLocked(cycles, context, timestamp, persist, 0)
+}
+
+func (r *BrainRuntime) thinkAtWithContextTransitionLocked(cycles int, context map[knowledge.NodeID]float64, timestamp time.Time, persist bool, continuationVersion int) (activation.ThoughtResult, uint64, error) {
 	if err := r.ensureWritableLocked(); err != nil {
 		return activation.ThoughtResult{}, r.seq, err
 	}
@@ -617,12 +673,24 @@ func (r *BrainRuntime) thinkAtWithContextPersistenceLocked(cycles int, context m
 		return thought, r.seq, err
 	}
 	nextSeq := r.seq + 1
-	thought := r.activation.ThinkWithContextDynamicsAt(cycles, context, now, r.dynamicsEncoding)
+	var thought activation.ThoughtResult
+	switch continuationVersion {
+	case thoughtContinuationVersion:
+		thought = r.activation.ThinkWithEligibilityAt(cycles, context, now, r.dynamicsEncoding)
+	case 2:
+		thought = r.activation.ThinkContinuingAt(cycles, context, now, r.dynamicsEncoding)
+	case legacyThoughtContinuationVersion:
+		thought = r.activation.ThinkContinuingV1At(cycles, context, now, r.dynamicsEncoding)
+	default:
+		thought = r.activation.ThinkWithContextDynamicsAt(cycles, context, now, r.dynamicsEncoding)
+	}
 	r.seq = nextSeq
 	return thought, r.seq, nil
 }
 
 type CognitiveOutput struct {
+	ThoughtAssessment    *knowledge.PredictionAssessment `json:"thought_assessment,omitempty"`
+	ThoughtSteps         int                             `json:"thought_steps,omitempty"`
 	Composition          *knowledge.CompositionReadout   `json:"composition,omitempty"`
 	PredictionAssessment *knowledge.PredictionAssessment `json:"prediction_assessment,omitempty"`
 	BrainIdentity        string
@@ -632,6 +700,7 @@ type CognitiveOutput struct {
 	Activations          map[knowledge.NodeID]float64
 	Confidence           map[knowledge.NodeID]float64
 	Resonance            float64
+	ErrorStatus          string `json:",omitempty"`
 	PredictionError      float64
 	Prediction           activation.Prediction
 	StateDelta           CognitiveStateDelta
@@ -703,7 +772,7 @@ func (r *BrainRuntime) cognitiveProcessWithPersistenceLocked(event Event, persis
 	}
 	output.Prediction = r.activation.PredictionSnapshot()
 	output.PredictionAssessment = r.activation.PredictionAssessment(event.Timestamp, r.dynamicsEncoding)
-	if !r.dynamicsEncoding.HasObservedFeedback() || result.ObservedInput {
+	if !r.dynamicsEncoding.HasObservedFeedback() || result.ObservedInput && result.ErrorStatus != "unverified" {
 		r.brain.RecordLearningSignal(output.PredictionError, event.Timestamp)
 	}
 	r.brain.ApplyMemoryDynamicsWithEncoding(event.Timestamp, r.dynamicsEncoding)
@@ -711,6 +780,11 @@ func (r *BrainRuntime) cognitiveProcessWithPersistenceLocked(event Event, persis
 	r.lastCognitiveState = output.State()
 	return output, nil
 }
+
+const (
+	legacyThoughtContinuationVersion = 1
+	thoughtContinuationVersion       = 3
+)
 
 func (r *BrainRuntime) CognitiveThink(cycles int) (CognitiveOutput, error) {
 	if r == nil || r.brain == nil || r.activation == nil {
@@ -722,15 +796,23 @@ func (r *BrainRuntime) CognitiveThink(cycles int) (CognitiveOutput, error) {
 }
 
 func (r *BrainRuntime) cognitiveThinkAtLocked(cycles int, now time.Time, persist bool) (CognitiveOutput, error) {
+	version := 0
+	if r.dynamicsEncoding.HasEvidenceProvenance() {
+		version = thoughtContinuationVersion
+	}
+	return r.cognitiveThinkVersionAtLocked(cycles, now, persist, version)
+}
+
+func (r *BrainRuntime) cognitiveThinkVersionAtLocked(cycles int, now time.Time, persist bool, continuationVersion int) (CognitiveOutput, error) {
 	if err := r.ensureWritableLocked(); err != nil {
 		return CognitiveOutput{}, err
 	}
 	if persist {
 		var output CognitiveOutput
 		event := Event{Cycles: cycles, Timestamp: now}
-		err := r.runJournalCommandLocked(LoggedEvent{Type: EventTypeCognitiveThink, Timestamp: now, Event: &event}, func() error {
+		err := r.runJournalCommandLocked(LoggedEvent{Type: EventTypeCognitiveThink, Timestamp: now, Event: &event, ThoughtContinuationVersion: continuationVersion}, func() error {
 			var err error
-			output, err = r.cognitiveThinkAtLocked(cycles, now, false)
+			output, err = r.cognitiveThinkVersionAtLocked(cycles, now, false, continuationVersion)
 			return err
 		})
 		if err != nil {
@@ -748,12 +830,14 @@ func (r *BrainRuntime) cognitiveThinkAtLocked(cycles int, now time.Time, persist
 		return CognitiveOutput{}, err
 	}
 	curiosityContext = compositionEvent.Context
-	thought, sequence, err := r.thinkAtWithContextPersistenceLocked(cycles, curiosityContext, now, false)
+	thought, sequence, err := r.thinkAtWithContextTransitionLocked(cycles, curiosityContext, now, false, continuationVersion)
 	if err != nil {
 		return CognitiveOutput{}, err
 	}
 	output := CognitiveOutput{BrainIdentity: BrainIdentity, Sequence: sequence, Timestamp: now, RankedNodeIDs: rankedNodeIDs(thought.RankedNodes), Activations: cloneNodeValues(thought.Activations), Confidence: cloneNodeValues(thought.Confidence), Resonance: thought.Resonance, PredictionError: thought.PredictionError, Prediction: thought.Prediction}
 	output.PredictionAssessment = r.activation.PredictionAssessment(now, r.dynamicsEncoding)
+	output.ThoughtAssessment = thought.ThoughtAssessment
+	output.ThoughtSteps = thought.ThoughtSteps
 	if composition != nil {
 		composition.Sequence = sequence
 		output.Composition = composition
@@ -1004,7 +1088,7 @@ func cognitiveOutputFromResult(identity string, sequence uint64, now time.Time, 
 		RankedNodeIDs: rankedNodeIDs(result.RankedNodes),
 		Activations:   cloneNodeValues(result.Activations),
 		Confidence:    cloneNodeValues(result.Confidence),
-		Resonance:     result.Resonance, PredictionError: result.PredictionError,
+		Resonance:     result.Resonance, ErrorStatus: result.ErrorStatus, PredictionError: result.PredictionError,
 	}
 }
 func rankedNodeIDs(nodes []*knowledge.ConceptNode) []knowledge.NodeID {
@@ -1043,6 +1127,7 @@ func clonePrediction(in *activation.Prediction) *activation.Prediction {
 	return &activation.Prediction{State: cloneNodeValues(in.State), Confidence: cloneNodeValues(in.Confidence)}
 }
 func cloneEvent(in Event) *Event {
+	in.ConsumedPopulation = append([]knowledge.NodeID(nil), in.ConsumedPopulation...)
 	out := in
 	out.NeuralTrace = in.NeuralTrace.Canonical()
 	out.Stimulus = append([]string(nil), in.Stimulus...)
